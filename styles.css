@@ -341,3 +341,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
   .intro img { max-height: 52vh; object-fit: cover; object-position: 50% 32%; }
   .about-page { margin-top: 20px; }
 }
+
+/* Keep the profile reachable even if the diary script fails to start. */
+#about:target { display: block !important; }
+#about:target ~ main { display: none !important; }
