@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-08",
+  "place": "大阪駅・アトリウム広場",
+  "place_id": "osaka-station",
+  "caption": "駅の中",
+  "alt": "丸いめがねと茶色のジャケットの旅人が、明るい大阪駅の広場を歩いています。",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Station_City_The_Atrium_Plaza_2025.jpg",
+  "author": "Fotoinjp",
+  "license": "CC BY 4.0",
+  "outfit": "brown-blazer",
+  "tag": "#駅さんぽ",
+  "original_hash": "8c7a406c3c20861f3dd17d5500ec5a5108979d267c40e4f5e961bc59d3abeb73",
+  "expression": "small-smile",
+  "action": "跟着附近的行人向左穿过中庭，挺直身体自然迈步",
+  "scene": {
+    "crop_y": 0.87,
+    "context": [
+      90,
+      56,
+      1114,
+      1080
+    ],
+    "edit": [
+      274,
+      532,
+      618,
+      1024
+    ],
+    "feather": 9
+  },
+  "from_place_id": "kobe-nunobiki-park",
+  "distance_km": 31.7,
+  "route": "布引公园入口至大阪站，驾车到景点入口",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.7055%2C135.1965%3B34.70182%2C135.49595",
+  "text_ja": "大阪駅に来ました。人がいっぱい！ 中はとても明るいです。",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.70202,
+    135.49588
+  ],
+  "readings": {
+    "N4": {
+      "ja": "大阪駅に着きました。広いところを人といっしょに歩きました。明日は大阪の町も歩きたいです。",
+      "en": "I got to Osaka Station and walked through the big hall with everyone else. Tomorrow I want to get out and explore Osaka on foot."
+    },
+    "N3": {
+      "ja": "大阪駅の広場を人の流れに沿って歩いた。今日はまず到着。明日は商店街で、いい匂いのする方へ歩いてみたい。",
+      "en": "I followed the crowd through the concourse at Osaka Station. I've made it here. Tomorrow I'm heading to a shopping street and following whatever smells good."
+    },
+    "N2": {
+      "ja": "大阪駅に着くと、広場を行き交う人の流れに入った。明日は長屋の残る空堀へ。商店街で昆布屋を探すところから始めよう。",
+      "en": "I arrived at Osaka Station and fell in with the crowd crossing the concourse. Tomorrow I'm heading to Karahori, where the old row houses are still standing. I'll start by finding a kombu shop."
+    },
+    "N1": {
+      "ja": "大阪駅の広場で人波に混じった。旅先に着いた実感は、明日あたり、空堀の路地で角を間違えたり、昆布屋の前で足を止めたりして、少しずつ湧いてくる気がする。",
+      "en": "I got swept up in the crowd at Osaka Station. I think it'll really hit me that I've arrived tomorrow, when I take a wrong turn in Karahori or stop outside a kombu shop."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "空堀の長屋と昆布屋",
+      "ja": "大阪駅に着いた次の日は、谷町六丁目から空堀商店街を歩きたい。魚屋や昆布屋など普段の買い物の店が並び、通りから少し入ると古い長屋を使った店もある。昆布を買う人がどんな料理に使うか、店先の品ぞろえから想像してみる。",
+      "source_name": "大阪観光局・空堀商店街",
+      "source": "https://osaka-info.jp/experience/ja/osaka/spot/520",
+      "title_en": "Old row houses and kombu shops in Karahori",
+      "en": "The day after arriving at Osaka Station, I'd like to walk along Karahori Shopping Street from Tanimachi Rokuchōme. Fishmongers and kombu shops are part of everyday shopping here. Head down a side lane to find businesses in old row houses. The kombu on the shelves is a good clue to what people here put in their dashi."
+    },
+    {
+      "title_ja": "会津屋でたこ焼きとラヂオ焼き",
+      "ja": "会津屋のたこ焼きは、生地にだしの味がついている。まずソースを足さずに食べると、その味が分かりやすい。店の来歴では、先に肉やこんにゃくを入れたラヂオ焼きがあった。見た目の似た二つを選んで、中身と生地の味を比べたい。",
+      "source_name": "会津屋・店の来歴",
+      "source": "https://www.aiduya.com/about/",
+      "title_en": "Takoyaki and rajio-yaki at Aizuya",
+      "en": "At Aizuya the dashi is already in the takoyaki batter. Try the first bite plain so you can taste it. The shop traces it back to rajio-yaki, made with meat and konjac. I'd order the two together to see how the fillings and batter taste side by side."
+    },
+    {
+      "title_ja": "もう一日は中之島の川沿い",
+      "ja": "梅田から中之島へ出たら、堂島川と土佐堀川の間を歩く。中央公会堂は1918年に完成した赤れんがの建物。川沿いの離れたところと建物の正面で見方を変えると、水辺と近代建築が近い大阪の街並みを写しやすい。",
+      "source_name": "大阪観光局・中之島の中央公会堂",
+      "source": "https://osaka-info.jp/images/uniquevenues_jp.pdf#page=4",
+      "title_en": "Another day by the river on Nakanoshima",
+      "en": "From Umeda, head to Nakanoshima and walk between the Dōjima and Tosabori rivers. Osaka City Central Public Hall is a red-brick building completed in 1918. See it first from farther along the river, then walk up to the front. The two views show how close the water and the city's modern architecture are."
+    }
+  ],
+  "text_en": "I made it to Osaka Station! It's packed, and the hall is so bright.",
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪",
+    "lens": "駅と街の日常"
+  }
+}

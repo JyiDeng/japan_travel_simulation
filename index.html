@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>旅のアルバム</title>
+  <link rel="stylesheet" href="assets/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data/entries.js"></script>
+  <script defer src="assets/leaflet/leaflet.js"></script>
+  <script defer src="map.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14.5" rx="3"/><path d="M5 11h14M12 4v7M8 18l-2 3m10-3 2 3"/><path d="M8.5 14.5h.01m7 0h.01" stroke-width="2.5"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="m4 16 4.5-4.5 3.8 3.8 3.1-3.1 5.6 5.6"/><circle cx="15.5" cy="9" r="1"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M7.5 3.5v4m9-4v4m-13 3h17m-13 4h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3.5 6 5.5-2.5 6 2.5 5.5-2.5v14L15 20l-6-2.5L3.5 20zM9 3.5v14m6-11.5v14"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m-5-5 5 5 5-5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-5 5 5-5 5 5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5 4.35 13a5.05 5.05 0 1 1 7.14-7.14l.51.51.51-.51A5.05 5.05 0 0 1 19.65 13Z"/></symbol>
+  </svg>
+
+  <div class="app">
+    <header class="masthead">
+      <a class="brand" href="#day" aria-label="旅のアルバムの最新の写真" data-zh-label="返回最新旅行照片">
+        <span class="brand-mark"><svg class="icon"><use href="#i-train"/></svg></span>
+        <span class="brand-name" data-zh="旅行相册">旅のアルバム</span>
+      </a>
+      <nav class="tabs" aria-label="アルバムの表示" data-zh-label="相册视图">
+        <a id="feed-tab" href="#day"><svg class="icon"><use href="#i-photo"/></svg><span data-zh="照片">写真</span></a>
+        <a id="calendar-tab" href="#calendar"><svg class="icon"><use href="#i-calendar"/></svg><span data-zh="月历">カレンダー</span></a>
+        <a id="map-tab" href="#map"><svg class="icon"><use href="#i-map"/></svg><span data-zh="地图">地図</span></a>
+      </nav>
+    </header>
+
+    <main class="feed" id="feed">
+            <div class="post-theme" id="post-theme" hidden>
+              <img id="post-theme-icon" alt="" width="96" height="96">
+              <div class="theme-text">
+                <span id="post-theme-area"></span>
+                <span id="post-theme-lens"></span>
+              </div>
+            </div>
+      <article class="post" aria-labelledby="caption">
+        <header class="post-head">
+          <div class="post-author">
+            <img class="avatar" id="post-avatar" src="assets/avatar.webp" alt="" width="52" height="52">
+            <div>
+              <h1 id="caption"></h1>
+              <span id="post-place" class="location"></span>
+            </div>
+          </div>
+          <div class="post-meta">
+            <time id="post-date"></time>
+          </div>
+        </header>
+
+        <figure class="post-photo">
+          <img id="post-image" width="1920" height="1080" alt="">
+        </figure>
+
+        <footer class="post-footer">
+          <div class="post-actions">
+            <button class="like-button" id="like" type="button" aria-label="いいね" aria-pressed="false" title="いいね" data-zh-label="点赞"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            <span class="hashtag" id="hashtag"></span>
+            <span class="study-level" id="study-level" hidden></span>
+            <select class="reading-level" id="reading-level" aria-label="読むレベル" data-zh-label="阅读等级" hidden></select>
+            <button class="translation-toggle" id="translation-toggle" type="button" aria-controls="post-translation" aria-expanded="false" hidden>英訳を見る</button>
+            <button class="translation-toggle" id="post-guide" type="button" aria-haspopup="dialog" data-zh="旅行笔记" hidden>旅のメモ</button>
+          </div>
+          <p class="post-copy" id="post-copy" hidden></p>
+          <p class="post-translation" id="post-translation" lang="en" hidden></p>
+          <div class="credit">AI合成 · <a id="source"></a> · <a id="license"></a></div>
+        </footer>
+        <nav class="day-nav" aria-label="写真の日付を選ぶ" data-zh-label="按日期翻看">
+          <button id="older-day" aria-label="前の写真" title="前の写真" data-zh-label="前一天"><svg class="icon"><use href="#i-up"/></svg></button>
+          <button id="newer-day" aria-label="次の写真" title="次の写真" data-zh-label="后一天"><svg class="icon"><use href="#i-down"/></svg></button>
+        </nav>
+      </article>
+    </main>
+
+    <main class="calendar" id="calendar" hidden>
+      <header class="calendar-head">
+        <h1 id="month-title"></h1>
+        <div class="month-nav" aria-label="月を選ぶ" data-zh-label="选择月份">
+          <button id="previous-month" aria-label="前の月" type="button" data-zh-label="上个月"><svg class="icon"><use href="#i-left"/></svg></button>
+          <button id="current-month" type="button" data-zh="本月">今月</button>
+          <button id="next-month" aria-label="次の月" type="button" data-zh-label="下个月"><svg class="icon"><use href="#i-right"/></svg></button>
+        </div>
+      </header>
+      <div class="weekdays" aria-hidden="true">
+        <span data-zh="周一">月</span><span data-zh="周二">火</span><span data-zh="周三">水</span><span data-zh="周四">木</span><span data-zh="周五">金</span><span data-zh="周六">土</span><span data-zh="周日">日</span>
+      </div>
+      <div id="month-grid" class="month-grid" aria-labelledby="month-title"></div>
+    </main>
+
+    <main class="journey" id="map" hidden>
+      <header class="journey-head">
+        <h1 data-zh="中国旅行地图">旅の地図</h1>
+        <button class="translation-toggle" id="map-scale" type="button" aria-pressed="false" data-zh="查看全图">日本全体</button>
+      </header>
+      <div class="journey-layout">
+        <div class="map-frame">
+          <div id="journey-map" class="journey-map" role="region" aria-label="日本の地図と訪れた場所" data-zh-label="中国地图和已到地点"></div>
+          <div class="map-credit"><span data-zh="虚线连接到访顺序">点線は訪問順</span><a id="map-source" href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院・地理院タイル</a></div>
+          <p id="map-empty" class="map-empty" hidden data-zh="地图还没有可显示的旅行照片。">地図に表示できる写真はまだありません。</p>
+          <p id="map-tile-error" class="map-empty" role="status" hidden data-zh="地图底图暂时无法加载。">背景地図を読み込めませんでした。</p>
+        </div>
+        <aside class="journey-sidebar" aria-label="訪れた場所" data-zh-label="已到地点">
+          <ol id="map-stops" class="map-stops"></ol>
+          <div class="map-actions">
+            <a id="map-photo" class="translation-toggle" href="#day" data-zh="看照片">写真を見る</a>
+            <button id="map-guide" class="translation-toggle" type="button" aria-haspopup="dialog" data-zh="旅行笔记">旅のメモ</button>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <div>
+        <h2 id="guide-title"></h2>
+        <p id="guide-level"></p>
+      </div>
+      <div class="guide-actions">
+        <button class="translation-toggle" id="guide-language" type="button" aria-pressed="false" data-zh="英文">英語</button>
+        <button class="translation-toggle" id="guide-close" type="button" autofocus data-zh="关闭">閉じる</button>
+      </div>
+    </header>
+    <div class="guide-sections" id="guide-sections"></div>
+  </dialog>
+</body>
+</html>

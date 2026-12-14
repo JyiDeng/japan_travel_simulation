@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "place": "法善寺横丁",
+  "place_id": "osaka-hozenji-yokocho",
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・なんば",
+    "lens": "石畳と横丁"
+  },
+  "coordinates": [
+    34.6679,
+    135.5028
+  ],
+  "caption": "提灯の列",
+  "alt": "灰色のコートの旅人が法善寺の提灯を見上げています。",
+  "action": "灰色のコートの旅人が法善寺の提灯を見上げています。",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%96%84%E5%AF%BA169.jpg",
+  "author": "mariemon",
+  "license": "CC BY 3.0",
+  "original_hash": "e3d081e18a38231f1f8998ed3a3a191bb2aa4f52906c47f0735438d81470814e",
+  "ai_scene": true,
+  "tag": "#法善寺",
+  "japanese_level": "N5",
+  "text_ja": "ちょうちんがたくさんあります。字がちがいますね。",
+  "text_en": "So many lanterns! The writing is different on each one.",
+  "readings": {
+    "N4": {
+      "ja": "ちょうちんの字を一つずつ読んでみました。難しいです。",
+      "en": "I tried reading the lanterns one by one. That was hard!"
+    },
+    "N3": {
+      "ja": "同じように見えた提灯も、よく見ると少しずつ字が違う。",
+      "en": "The lanterns looked alike until I noticed the different lettering."
+    },
+    "N2": {
+      "ja": "軒下に並ぶ提灯の字を読もうとして、角を曲がる手前で足が止まった。",
+      "en": "I stopped just before the corner to try to read the lanterns under the eaves."
+    },
+    "N1": {
+      "ja": "軒をぐるりと囲む提灯の筆跡を見比べていたら、首が少し痛くなった。",
+      "en": "I compared the brushwork on the lanterns all around the eaves until my neck started to ache."
+    }
+  },
+  "from_place_id": "osaka-kuromon-market",
+  "route": "黒門市場から法善寺横丁まで徒歩",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.6654%2C135.5066%3B34.6679%2C135.5028",
+  "distance_km": 0.62,
+  "guide": [
+    {
+      "title_ja": "法善寺の軒下",
+      "title_en": "Under the eaves",
+      "ja": "石畳の横丁から境内へ。提灯の列は建物の角を曲がった先まで続く。",
+      "en": "Walk from the stone lane into the temple grounds. The lanterns wrap around the corner of the building.",
+      "source_name": "Wikipedia · 法善寺横丁",
+      "source": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA%E6%A8%AA%E4%B8%81"
+    },
+    {
+      "title_ja": "夫婦善哉",
+      "title_en": "Meoto zenzai",
+      "ja": "法善寺の夫婦善哉は甘く炊いた小豆のぜんざいを一人分ずつ二つのお椀に分けて出す。",
+      "en": "At Hōzenji, one serving of this sweet azuki bean soup comes in two bowls.",
+      "source_name": "Wikipedia · 夫婦善哉_(ぜんざい)",
+      "source": "https://ja.wikipedia.org/wiki/%E5%A4%AB%E5%A9%A6%E5%96%84%E5%93%89_%28%E3%81%9C%E3%82%93%E3%81%96%E3%81%84%29"
+    }
+  ]
+}

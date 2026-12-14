@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "place": "黒門市場",
+  "place_id": "osaka-kuromon-market",
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・日本橋",
+    "lens": "市場の朝"
+  },
+  "coordinates": [
+    34.6654,
+    135.5066
+  ],
+  "caption": "のれんの先",
+  "alt": "黒門市場の入口の前で旅人が通りを眺めています。",
+  "action": "黒門市場の入口の前で旅人が通りを眺めています。",
+  "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4_2024%281%29.jpg",
+  "author": "ほっきー",
+  "license": "CC0 1.0",
+  "original_hash": "8d19276b7b91de29dded89792591d2e79efaf2e3295d1b15cc580306031832e1",
+  "ai_scene": true,
+  "tag": "#市場さんぽ",
+  "japanese_level": "N5",
+  "text_ja": "市場に来ました。中は少し暗いです。",
+  "text_en": "I’m at the market. It looks a little dark inside.",
+  "readings": {
+    "N4": {
+      "ja": "外は明るいのに、市場の中はあまり見えません。",
+      "en": "It’s bright out here, but I can barely see inside the market."
+    },
+    "N3": {
+      "ja": "道の向こうからだと、のれんの下に小さな明かりだけが見えた。",
+      "en": "From across the street I could just make out little lights under the curtain."
+    },
+    "N2": {
+      "ja": "日なたからのれんの奥に目を凝らすと、店の明かりが一つずつ見えてきた。",
+      "en": "I peered in from the sunny street and the shop lights came into focus one by one."
+    },
+    "N1": {
+      "ja": "日差しのまぶしさに慣れた目には、のれんの奥でともる明かりがやけに小さく見えた。",
+      "en": "My eyes were used to the bright sun. The lights beyond the curtain looked tiny."
+    }
+  },
+  "from_place_id": "osaka-karahori-shotengai",
+  "route": "空堀商店街から黒門市場まで徒歩",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.6768%2C135.5157%3B34.6654%2C135.5066",
+  "distance_km": 2.01,
+  "guide": [
+    {
+      "title_ja": "市場の入口",
+      "title_en": "Market entrance",
+      "ja": "黒門市場の看板には日本語の下に英語も書いてある。横断歩道の手前からなら、のれんと看板が一緒に見える。",
+      "en": "The English name sits under the Japanese lettering. From across the road you can see both the sign and the curtain.",
+      "source_name": "Wikipedia · 黒門市場",
+      "source": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4"
+    },
+    {
+      "title_ja": "まぐろ丼",
+      "title_en": "Tuna bowl",
+      "ja": "まぐろの刺身をご飯にのせる。市場で見つけたら、わさびを少し添えて食べたい。",
+      "en": "Slices of raw tuna go over rice. If I find a bowl here, I’ll try it with a dab of wasabi.",
+      "source_name": "Wikipedia · 鉄火丼",
+      "source": "https://ja.wikipedia.org/wiki/%E9%89%84%E7%81%AB%E4%B8%BC"
+    }
+  ]
+}

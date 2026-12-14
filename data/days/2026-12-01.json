@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-01",
+  "place": "吉備路・備中国分寺",
+  "place_id": "soja-bitchu-kokubunji",
+  "caption": "田んぼの道",
+  "tag": "#吉備路",
+  "alt": "茶色のコートを着た旅人が、吉備路の田んぼの道を歩いています。左に五重塔が見えます。",
+  "action": "穿驼色大衣走过田间小路，侧脸望向五重塔。",
+  "outfit": "camel-coat-cuffed-jeans",
+  "expression": "serene",
+  "source": "https://commons.wikimedia.org/wiki/File:Bitchu_Kokubunji%2C_zenkei.jpg",
+  "author": "Saigen Jiro",
+  "license": "CC0 1.0",
+  "scene": {
+    "crop_y": 0.9,
+    "context": [
+      896,
+      56,
+      1920,
+      1080
+    ],
+    "edit": [
+      360,
+      391,
+      727,
+      1015
+    ],
+    "feather": 7
+  },
+  "original_hash": "91253b465386064c446e9a6c9c67e17d48f21b2d799bd2e84806ac90848b3ec7",
+  "text_ja": "空が青い！ 田んぼの道をゆっくり歩きました。あそこにおてらがあります。",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.666411,
+    133.782158
+  ],
+  "readings": {
+    "N4": {
+      "ja": "田んぼの道を歩いていると、向こうにお寺の塔が見えました。空が青くて、もう少し歩きたくなりました。",
+      "en": "I spotted the temple tower while walking through the rice fields. With a sky this blue, I wanted to keep going a little longer."
+    },
+    "N3": {
+      "ja": "五重塔を目印に、田んぼの間の道をのんびり歩いた。急がなくていい日は、道そのものが楽しい。",
+      "en": "I took the path between the rice fields and kept the five-story pagoda in sight. With nowhere to rush off to, the walk itself was the fun part."
+    },
+    "N2": {
+      "ja": "田んぼの間を抜けるにつれて、五重塔の屋根が一段ずつはっきり見えてきた。今日は着く時間を気にせず、この道を最後まで歩きたい。",
+      "en": "The farther I walked through the rice fields, the clearer each tier of the pagoda's roof became. I wanted to walk this path to the end with no arrival time in mind."
+    },
+    "N1": {
+      "ja": "広々とした田んぼの先に、小さく五重塔が浮かんでいた。近づくごとに形が変わるのを眺めているうちに、いつもよりずいぶん歩幅が小さくなっていた。",
+      "en": "The five-story pagoda looked tiny beyond the rice fields. I kept watching its shape change as I got closer and realized I'd been taking much smaller steps than usual."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "田んぼから見る五重塔",
+      "ja": "備中国分寺の五重塔は約34メートル。吉備路では田んぼの先に塔が立つので、境内に入る前から姿が見える。写真のように離れた場所から眺めて、道を進むたびに塔と畑の距離がどう見えるか比べたい。県の自転車道は造山古墳や吉備津神社にもつながる。",
+      "source_name": "岡山県観光連盟・吉備路自転車道",
+      "source": "https://www.okayama-kanko.jp/hareiro-cycling/route/route07.html",
+      "title_en": "A pagoda across the rice fields",
+      "en": "Bitchū Kokubun-ji's five-story pagoda stands about 34 meters tall. You can see it across the fields long before you enter the temple grounds. Start from a distance, as in the photo, and see how the view changes as you walk. The prefectural bike route also reaches the Tsukuriyama burial mound and Kibitsu Shrine."
+    },
+    {
+      "title_ja": "総社のパンを一つ",
+      "ja": "総社では「パンわーるど総社」として地元のパン屋を紹介している。備中国分寺の近くなら、サンロード吉備路にもベーカリーがある。大きな食事を急いで探す前に、歩く途中で好きなパンを一つ選ぶのもこの辺りらしい寄り道。",
+      "source_name": "岡山観光WEB・総社のパン屋",
+      "source": "https://www.okayama-kanko.jp/okatabi/1183/page",
+      "title_en": "A bread stop in Sōja",
+      "en": "The Pan World Sōja project introduces the city's local bakeries. Near Bitchū Kokubun-ji, Sun Road Kibiji has one of its own. Pick up something that looks good as you walk by. It's an easy way to make the afternoon's walk feel like a day out in Sōja."
+    }
+  ],
+  "text_en": "That sky is so blue! I took my time walking through the rice fields. There's a temple up ahead.",
+  "theme": {
+    "icon": "setouchi",
+    "region": "瀬戸内",
+    "area": "岡山・吉備路",
+    "lens": "田園と五重塔"
+  }
+}

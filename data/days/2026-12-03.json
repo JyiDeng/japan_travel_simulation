@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-03",
+  "place": "備前・日生港",
+  "place_id": "bizen-hinase-port",
+  "caption": "港でひと休み",
+  "tag": "#港さんぽ",
+  "alt": "日生港の木の休けい所で、旅人がカップを持って笑っています。後ろに船が見えます。",
+  "action": "在港边凉亭里端着热饮，朝同伴笑起来。",
+  "outfit": "argyle-vest-pleats",
+  "expression": "laugh",
+  "source": "https://commons.wikimedia.org/wiki/File:Hinase-ekimae_Port_Bizen_Okayama_pref_Japan06n.jpg",
+  "author": "663highland",
+  "license": "CC BY 2.5",
+  "scene": {
+    "crop_y": 0.94,
+    "context": [
+      600,
+      56,
+      1624,
+      1080
+    ],
+    "edit": [
+      604,
+      234,
+      913,
+      1024
+    ],
+    "feather": 7
+  },
+  "original_hash": "dce55b1c873375a3f83ebaef8eb6869c82cee88b1670f0449512a4d5bdccac33",
+  "from_place_id": "okayama-korakuen",
+  "distance_km": 43.8,
+  "route": "冈山后乐园至日生港，驾车到景点入口",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.667778%2C133.935%3B34.73462%2C134.273954",
+  "text_ja": "船がいっぱい！ 海のそばで、あたたかいお茶を飲みました。おいしい！",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.733318,
+    134.274082
+  ],
+  "readings": {
+    "N4": {
+      "ja": "港の小さな休けい所で、あたたかいお茶を飲みました。船を見ながら、友だちと少し話しました。",
+      "en": "I had hot tea in the little harbor shelter and chatted with a friend while we watched the boats."
+    },
+    "N3": {
+      "ja": "港の休憩所でお茶を飲みながら、並んだ船を眺めた。友だちと笑っていたら、もう少しここにいたくなった。",
+      "en": "I watched the boats from the harbor shelter with a cup of tea. We got to laughing, and I wanted to stay a little longer."
+    },
+    "N2": {
+      "ja": "日生の港で、海を見渡せる休憩所に入った。船を眺めながら温かいお茶を飲んでいると、次の予定を立てる気がすっかりなくなった。",
+      "en": "I found a shelter overlooking the water at Hinase Harbor. A cup of hot tea and a view of the boats were enough to make me forget about planning my next stop."
+    },
+    "N1": {
+      "ja": "日生の港では、屋根の下で立ち止まるだけで海がぐっと近くなる。船の話から脱線して笑い合っているうちに、手に持ったお茶はぬるくなっていた。",
+      "en": "The sea feels closer when you stop under the roof at Hinase Harbor. We started out talking about the boats and got so sidetracked laughing that my tea went lukewarm."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "港の市場、五味の市",
+      "ja": "日生は島の間に船が出入りする港町。五味の市は日生町漁協が営む市場で、地元の魚介が季節で入れ替わる。港の船を見たあとに市場へ寄ると、その日に人が買っていくものまで見られる。冬はカキに注目したい。",
+      "source_name": "備前観光協会・五味の市",
+      "source": "https://bizen-kanko.com/member/gominoichi/",
+      "title_en": "From the boats to Gomi Market",
+      "en": "Boats come and go between the islands around Hinase. The local fishing cooperative runs Gomi Market, where the catch changes with the seasons. After watching the boats, stop by to see what people are taking home. In winter, look for oysters."
+    },
+    {
+      "title_ja": "冬の日生カキオコ",
+      "ja": "カキオコはカキを入れて鉄板で焼く日生のお好み焼き。冬に港へ来たら、鉄板の前でカキが生地に入るところを見られる店を探すと楽しい。甘いものなら、五味の市の観光案内にカキフライを添えたソフトクリームも載っている。",
+      "source_name": "備前観光協会・日生の食",
+      "source": "https://bizen-kanko.com/course-hinasefood/",
+      "title_en": "Oyster okonomiyaki in winter",
+      "en": "Hinase's kakioko is okonomiyaki cooked on a griddle with oysters in the batter. In winter, try a spot where you can watch the oysters go onto the griddle. The Gomi Market guide also lists fried oysters served with soft-serve ice cream."
+    }
+  ],
+  "text_en": "There are boats everywhere! I had hot tea by the water and it hit the spot.",
+  "theme": {
+    "icon": "setouchi",
+    "region": "瀬戸内",
+    "area": "備前・日生",
+    "lens": "牡蠣と漁港"
+  }
+}

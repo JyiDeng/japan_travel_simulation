@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-14",
+  "place": "大阪木津卸売市場",
+  "place_id": "osaka-kizu-market",
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・敷津",
+    "lens": "卸売市場の朝"
+  },
+  "coordinates": [
+    34.6579,
+    135.5
+  ],
+  "caption": "朝の市場",
+  "alt": "茶色のコートの旅人と木津卸売市場の三角屋根。",
+  "action": "茶色のコートの旅人と木津卸売市場の三角屋根。",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Kizu_Wholesale_Market_2018-01-07_%2841186542061%29.jpg",
+  "author": "m-louis .®",
+  "license": "CC BY-SA 2.0",
+  "original_hash": "2b338084e877da3c2f6526c15f5a470d2e9f3ebea286e9e312511a5316314775",
+  "ai_scene": true,
+  "tag": "#朝さんぽ",
+  "japanese_level": "N5",
+  "text_ja": "朝、市場に来ました。屋根が三角です。",
+  "text_en": "I came to the market this morning. The roof is a triangle.",
+  "readings": {
+    "N4": {
+      "ja": "市場の前に立ちました。三角の屋根がよく見えます。",
+      "en": "I stood outside the market and got a good look at the triangular roof."
+    },
+    "N3": {
+      "ja": "広い市場だけど、三角の屋根のおかげですぐに入口が分かった。",
+      "en": "It’s a big market, but the triangular roof made the entrance easy to spot."
+    },
+    "N2": {
+      "ja": "横に長い建物の真ん中に三角屋根があって、遠くからでも入口が分かった。",
+      "en": "The triangular roof halfway along the wide building showed me the entrance from a distance."
+    },
+    "N1": {
+      "ja": "間口の広さにどこから入ろうかと迷いかけたところで、中央の三角屋根が目に留まった。",
+      "en": "I was wondering where to enter that long building when I spotted the triangular roof in the middle."
+    }
+  },
+  "from_place_id": "osaka-namba-yasaka",
+  "route": "難波八阪神社から大阪木津卸売市場まで徒歩",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.6606%2C135.4968%3B34.6579%2C135.5",
+  "distance_km": 0.63,
+  "guide": [
+    {
+      "title_ja": "木津の朝市",
+      "title_en": "Morning market",
+      "ja": "木津卸売市場では一般客も楽しめる朝市が開かれる。朝市の日程を確認してから出かけよう。",
+      "en": "Kizu holds morning market events open to the public. Check the event dates before visiting.",
+      "source_name": "OSAKA-INFO · 木津市場",
+      "source": "https://osaka-info.jp/spot/gastronomy-kizuichiba/"
+    },
+    {
+      "title_ja": "海鮮丼",
+      "title_en": "Seafood rice bowl",
+      "ja": "ご飯の上に魚介の刺身を盛る。次に市場で朝ご飯を食べるなら、その日の魚を聞いてから注文したい。",
+      "en": "Sliced seafood tops a bowl of rice. Next time I have breakfast at the market I’ll ask which fish are on offer.",
+      "source_name": "Wikipedia · 海鮮丼",
+      "source": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%AE%AE%E4%B8%BC"
+    }
+  ]
+}

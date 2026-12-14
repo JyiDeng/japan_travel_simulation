@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "place": "空堀商店街",
+  "place_id": "osaka-karahori-shotengai",
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・中央区",
+    "lens": "商店街と昆布"
+  },
+  "coordinates": [
+    34.6768,
+    135.5157
+  ],
+  "caption": "坂の入口",
+  "alt": "紺の上着の旅人が空堀商店街の屋根を見上げています。",
+  "action": "紺の上着の旅人が空堀商店街の屋根を見上げています。",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Karahori_20110626.jpg",
+  "author": "Kyoww",
+  "license": "CC BY-SA 3.0",
+  "original_hash": "f4af3c0e968ce602230c9d8c0bc61cc132ddb00d544bd211a9d82e8a9cad334a",
+  "ai_scene": true,
+  "tag": "#商店街",
+  "japanese_level": "N5",
+  "text_ja": "長い屋根ですね。どこまでありますか。",
+  "text_en": "What a long roof! How far does it go?",
+  "readings": {
+    "N4": {
+      "ja": "屋根の下に明かりがたくさんあります。奥まで歩いてみたいです。",
+      "en": "There are so many lights under the roof. I want to walk to the end."
+    },
+    "N3": {
+      "ja": "入口で見上げたら、明かりがずっと奥まで続いていた。",
+      "en": "I looked up at the entrance and saw the lights stretching way back."
+    },
+    "N2": {
+      "ja": "入口から明かりを目で追ってみたけれど、屋根の終わりまでは見えなかった。",
+      "en": "I followed the lights with my eyes but couldn’t see where the roof ended."
+    },
+    "N1": {
+      "ja": "どこまで続くのかと軒下の明かりをたどるうちに、いつの間にかあごが上がっていた。",
+      "en": "I was tracing the lights under the roof, wondering how far they went, and caught myself craning my neck."
+    }
+  },
+  "from_place_id": "osaka-station",
+  "route": "大阪駅・アトリウム広場から空堀商店街まで徒歩",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.70202%2C135.49588%3B34.6768%2C135.5157",
+  "distance_km": 4.15,
+  "guide": [
+    {
+      "title_ja": "坂の商店街",
+      "title_en": "A sloping arcade",
+      "ja": "空堀商店街では屋根の下でも道に勾配がある。入口から店先の高さを見比べてみよう。",
+      "en": "The street slopes under the arcade. Compare the shopfronts as you walk.",
+      "source_name": "OSAKA-INFO · 空堀商店街",
+      "source": "https://osaka-info.jp/experience/ja/osaka/spot/520"
+    },
+    {
+      "title_ja": "昆布だし",
+      "title_en": "Kombu stock",
+      "ja": "空堀には昆布を扱う店がある。次はだし用の昆布を買って、水に浸してから弱火で温めてみたい。",
+      "en": "Karahori has a kombu shop. I’d like to buy some kelp, soak it in water and warm it gently for stock.",
+      "source_name": "Wikipedia · 昆布",
+      "source": "https://ja.wikipedia.org/wiki/%E6%98%86%E5%B8%83"
+    }
+  ]
+}

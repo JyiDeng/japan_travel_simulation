@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "place": "姫路城・入城口",
+  "place_id": "himeji-castle-entrance",
+  "caption": "姫路城",
+  "tag": "#お城さんぽ",
+  "alt": "ピンクのカーディガンを着た旅人が、ほかの人たちと姫路城の前の道を歩いています。",
+  "action": "穿粉色开衫，和姬路城入口的游客一起沿碎石路走。",
+  "outfit": "dusty-pink-cardigan",
+  "expression": "small-smile",
+  "source": "https://commons.wikimedia.org/wiki/File:Path_in_front_of_entrance_of_Himeji_Castle.jpg",
+  "author": "そらみみ",
+  "license": "CC BY-SA 4.0",
+  "scene": {
+    "crop_y": 0.78,
+    "context": [
+      382,
+      56,
+      1406,
+      1080
+    ],
+    "edit": [
+      684,
+      379,
+      1012,
+      1017
+    ],
+    "feather": 7
+  },
+  "original_hash": "76ee509d2242f43bd580b0b5efbd4b47ce33790e2a199d72a13a71d7aa2d9652",
+  "from_place_id": "ako-history-museum",
+  "distance_km": 40.4,
+  "route": "赤穗历史博物馆至姬路城，驾车到景点入口",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.745%2C134.3896%3B34.836146%2C134.69331",
+  "text_ja": "おしろまで歩きました。人がたくさんいます。大きい！",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.836903,
+    134.692642
+  ],
+  "readings": {
+    "N4": {
+      "ja": "姫路城の前の道をみんなといっしょに歩きました。後ろにお城の白い屋根が見えました。",
+      "en": "I walked with everyone along the path in front of Himeji Castle. I could see its white roof behind me."
+    },
+    "N3": {
+      "ja": "姫路城の前で人の流れに入った。振り返るたびに、白い屋根が木の間に見えた。",
+      "en": "I joined the crowd outside Himeji Castle. Every time I looked back, I could see the white roof between the trees."
+    },
+    "N2": {
+      "ja": "姫路城の前を人の流れに合わせて歩いた。少し離れると白い屋根が木の間に見え隠れして、今度はもっと近くで見上げたくなった。",
+      "en": "I went with the flow of people past Himeji Castle. Once I'd walked a little farther, its white roof kept peeking through the trees. Next time I want to stand close enough to look straight up."
+    },
+    "N1": {
+      "ja": "姫路城の前を人の流れに身を任せて歩いた。白い屋根が見え隠れするたびに振り返ってしまい、城から離れる道のりまで妙に名残惜しかった。",
+      "en": "I let the crowd carry me past Himeji Castle. The white roof kept slipping in and out of view, and I kept turning back. I was oddly reluctant to leave, right down to the walk away."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "白さは壁と屋根にある",
+      "ja": "姫路城は、白い姿から白鷺城とも呼ばれる。白漆喰は壁だけでなく、屋根瓦の継ぎ目にも使われている。入口から白い天守を見て、近づいたら黒っぽい瓦の間に白い線が入るところを探すと、遠くから城全体が白く見える理由が分かる。",
+      "source_name": "姫路観光ナビ・姫路城のしっくい",
+      "source": "https://www.himeji-kanko.jp/content/BW5w9q#page=10",
+      "title_en": "The white walls and roof of Himeji Castle",
+      "en": "Himeji Castle is also called White Heron Castle. White plaster covers the walls and fills the joints between the roof tiles. Look at the keep from the entrance, then get closer and find the white lines between the darker tiles. Those details help make the whole castle look white from a distance."
+    },
+    {
+      "title_ja": "生姜醤油の姫路おでん",
+      "ja": "姫路おでんの特徴は、具を生姜醤油で食べること。大根のようにだしを含む具を選んで、先にそのまま、次に生姜醤油を少しつけて食べると味の変化が分かる。城の入口を歩いたあと、温かいものを一皿頼みたいときに覚えておきたい。",
+      "source_name": "姫路観光ナビ・姫路おでん",
+      "source": "https://himeji-kanko.jp/gourmet/5/",
+      "title_en": "Himeji oden with ginger soy sauce",
+      "en": "The local way to eat Himeji oden is with ginger soy sauce. Pick a piece of daikon that has soaked up the broth. Try it plain first, then add a little ginger soy sauce and taste the difference. It's a good hot dish after a walk to the castle."
+    }
+  ],
+  "text_en": "I walked up to Himeji Castle. There are so many people here, and the castle is huge!",
+  "theme": {
+    "icon": "setouchi",
+    "region": "関西",
+    "area": "播磨・姫路",
+    "lens": "城と石垣"
+  }
+}

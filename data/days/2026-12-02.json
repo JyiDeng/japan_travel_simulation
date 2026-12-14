@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "place": "岡山後楽園",
+  "place_id": "okayama-korakuen",
+  "caption": "池の向こう",
+  "tag": "#庭さんぽ",
+  "alt": "緑の服の旅人と、池に映る木々、奥に見える岡山城。",
+  "action": "緑の服の旅人と、池に映る木々、奥に見える岡山城。",
+  "outfit": "olive-ribbed-plaid",
+  "expression": "curious",
+  "source": "https://commons.wikimedia.org/wiki/File:Okayama_Korakuen_Garden01.jpg",
+  "author": "Fjkelfeimvvn",
+  "license": "CC BY 3.0",
+  "original_hash": "ab999890dac6e71262e75cf5f129307f153a43425fb3c517c8c2a9dc94ceb15a",
+  "from_place_id": "soja-bitchu-kokubunji",
+  "distance_km": 17.4,
+  "route": "吉备路至冈山后乐园，驾车到景点入口",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.666411%2C133.782158%3B34.667778%2C133.935",
+  "text_ja": "池を見ました。水の中にも木があります！",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.667778,
+    133.935
+  ],
+  "readings": {
+    "N4": {
+      "ja": "池に木が映っていました。上と下に同じ木が見えます。",
+      "en": "I could see each tree twice, once above the pond and once in it."
+    },
+    "N3": {
+      "ja": "池に映った木を見ていたら、向こうにお城が見えた。",
+      "en": "I was watching the trees in the pond when I spotted the castle beyond them."
+    },
+    "N2": {
+      "ja": "水面に映る木の先まで目をやると、木々の間からお城がのぞいていた。",
+      "en": "I followed the reflections across the pond and saw the castle peeking through the trees."
+    },
+    "N1": {
+      "ja": "水面の木々に見入っていたせいか、顔を上げるまで、あの立派な天守が目に入らなかった。",
+      "en": "I was so taken with the reflections that I missed the whole castle keep until I looked up."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "沢の池と唯心山",
+      "ja": "岡山後楽園は江戸時代の大名庭園。園の中央に沢の池があり、唯心山に上がると水辺を歩くときとは違う高さから芝生と池を見られる。飛び石のような足元の景色を見たあと、少し高いところから庭全体を眺めると動線の面白さが分かる。",
+      "source_name": "岡山後楽園・園内のみどころ",
+      "source": "https://okayama-korakuen.jp/midokoro/midokoro.html",
+      "title_en": "Sawa-no-Ike Pond and Yūishinzan Hill",
+      "en": "Okayama Kōrakuen is an Edo-period garden built for a feudal lord. From Yūishinzan Hill, you see the central pond and lawns from above. Walk by the water first, then head uphill to see how much the same garden changes with your point of view."
+    },
+    {
+      "title_ja": "祝いの日の岡山ばらずし",
+      "ja": "岡山ばらずしは、魚介や季節の野菜をすし飯に合わせる郷土料理。「まつりずし」とも呼ばれ、祭りや祝い事、来客をもてなす日に作られてきた。海老や穴子など、店や季節ごとにどんな具が乗るかを見るところから楽しめる。",
+      "source_name": "農林水産省・岡山ばらずし",
+      "source": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_1_okayama.html",
+      "title_en": "Okayama's festival sushi",
+      "en": "Okayama bara-zushi brings seafood and seasonal vegetables together with vinegared rice. Locals also call it matsuri-zushi, and it's been served at festivals, celebrations, and when people come to visit. Look for toppings like shrimp and conger eel, which can vary by shop and season."
+    }
+  ],
+  "text_en": "I looked at the pond. There are trees in the water too!",
+  "theme": {
+    "icon": "setouchi",
+    "region": "瀬戸内",
+    "area": "岡山",
+    "lens": "庭園の自然"
+  },
+  "ai_scene": true
+}

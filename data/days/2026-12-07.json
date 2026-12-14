@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-07",
+  "place": "神戸・布引の滝公園",
+  "place_id": "kobe-nunobiki-park",
+  "caption": "森のはし",
+  "tag": "#森さんぽ",
+  "alt": "布引の滝公園の橋で、帽子をかぶった旅人が立って手をふっています。",
+  "action": "在神户布引的林间桥上回身，举手向同伴打招呼。",
+  "outfit": "charcoal-coat-checkered-hat",
+  "expression": "small-smile",
+  "source": "https://commons.wikimedia.org/wiki/File:Bridge_in_Nunobiki_Falls_Park%2C_Kobe.jpg",
+  "author": "Bernie Ongewe",
+  "license": "CC BY-SA 4.0",
+  "scene": {
+    "crop_y": 0.94,
+    "context": [
+      440,
+      56,
+      1464,
+      1080
+    ],
+    "edit": [
+      405,
+      143,
+      727,
+      992
+    ],
+    "feather": 7
+  },
+  "original_hash": "7680bc3772b772908ed199ce5a3873de8eb6654ba8d292a3ef7407acba1095ac",
+  "from_place_id": "kobe-maiko-park",
+  "distance_km": 19.8,
+  "route": "舞子公园至布引公园入口，驾车到景点入口",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.631%2C135.035%3B34.7055%2C135.1965",
+  "text_ja": "木がいっぱい！ はしの上で友だちに手をふりました。",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.705424,
+    135.196301
+  ],
+  "readings": {
+    "N4": {
+      "ja": "木が多いところに小さな橋がありました。橋の上で後ろを向いて、友だちに手をふりました。",
+      "en": "I found a little bridge among the trees. I turned around on it and waved to my friend."
+    },
+    "N3": {
+      "ja": "森の橋まで来て振り返ったら、友だちが少し後ろにいた。先に行かず、橋の上から手を振った。",
+      "en": "I reached the bridge in the woods and looked back. My friend was a little behind, so I waited on the bridge and waved."
+    },
+    "N2": {
+      "ja": "木立の間を進むにつれて、街の音が遠くなっていった。橋の上で振り返ると、友だちがこちらへ歩いてきたので、小さく手を振った。",
+      "en": "The city got quieter as I walked farther into the trees. I turned around on the bridge, saw my friend coming, and gave a little wave."
+    },
+    "N1": {
+      "ja": "橋の上で振り返るまで、すぐそばに駅があることを忘れていた。木々の間から友だちの姿が見えて手を振ると、街からここまで、ほんの少しの道をずいぶん遠くまで来た気がした。",
+      "en": "I'd forgotten how close the station was until I stopped on the bridge. As I waved to my friend through the trees, that short walk from the city seemed to have taken us surprisingly far."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "新神戸駅の山側に四つの滝",
+      "ja": "布引の滝は一か所の名前ではなく、雌滝、鼓滝、夫婦滝、雄滝を合わせた呼び名。新神戸駅から山側へ入って、手前の雌滝から順に上がると、街の近くで水が落ちる音の変化を楽しめる。写真は公園の橋。滝の姿は次の散歩で見たい。",
+      "source_name": "神戸観光局・布引の滝の歩き方",
+      "source": "https://www.feel-kobe.jp/column/nunobikifalls_morning/",
+      "title_en": "Four waterfalls behind Shin-Kobe Station",
+      "en": "Nunobiki Falls is the name for four cascades, from Mentaki up to Ontaki, with Tsuzumigataki and Meotodaki along the way. Take the trail from the mountain side of Shin-Kobe Station and listen as the sound of the water changes. The photo is of a bridge in the park. I'm saving the falls themselves for another walk."
+    },
+    {
+      "title_ja": "旧教会でミミパイを探す",
+      "ja": "山から街に戻ったら、生田町のフロインドリーブへ。店とカフェは旧神戸ユニオン教会の建物にある。焼き菓子なら、ミミパイを探したい。薄い層が重なったパイを一枚、山道のあとにゆっくり食べる。",
+      "source_name": "フロインドリーブ・教会カフェとミミパイ",
+      "source": "https://h-freundlieb.com/pages/cafe",
+      "title_en": "A flaky pastry in an old church",
+      "en": "On the way back into town, stop at Freundlieb in Ikuta. The shop and café are inside the former Kobe Union Church. Look for their Mimi Pie, a pastry with thin, flaky layers. It sounds like a good thing to sit down with after the trail."
+    }
+  ],
+  "text_en": "There are trees everywhere! I waved to my friend from the bridge.",
+  "theme": {
+    "icon": "rokko",
+    "region": "関西",
+    "area": "神戸・布引",
+    "lens": "山の自然"
+  }
+}

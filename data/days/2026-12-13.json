@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "place": "難波八阪神社",
+  "place_id": "osaka-namba-yasaka",
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・難波",
+    "lens": "獅子殿"
+  },
+  "coordinates": [
+    34.6606,
+    135.4968
+  ],
+  "caption": "大きな口",
+  "alt": "白いセーターの旅人が難波八阪神社の獅子殿を見上げています。",
+  "action": "白いセーターの旅人が難波八阪神社の獅子殿を見上げています。",
+  "source": "https://commons.wikimedia.org/wiki/File:Namba-yasaka-jinja_shishibutai.jpg",
+  "author": "KENPEI",
+  "license": "CC BY-SA 3.0",
+  "original_hash": "b2ada15edc49f6263c1055cf90df471ec9277d6dd225f575cf38ad587e50ccf1",
+  "ai_scene": true,
+  "tag": "#神社さんぽ",
+  "japanese_level": "N5",
+  "text_ja": "大きな口ですね！ 歯も大きいです。",
+  "text_en": "What a huge mouth! The teeth are huge too.",
+  "readings": {
+    "N4": {
+      "ja": "下から見ると、上の歯がとても大きく見えます。",
+      "en": "From down here the top teeth look enormous."
+    },
+    "N3": {
+      "ja": "獅子の口の中に舞台があると気づいて、もう一度見上げた。",
+      "en": "I realized there was a stage inside the lion’s mouth and looked up again."
+    },
+    "N2": {
+      "ja": "最初は金色の歯に気を取られて、口の奥に舞台があることに気づかなかった。",
+      "en": "I was so busy looking at the gold teeth that I missed the stage inside."
+    },
+    "N1": {
+      "ja": "金色の牙に目を奪われたあとで、ようやくその奥にしつらえた舞台に気がついた。",
+      "en": "The golden fangs held my attention for a while before I noticed the stage set behind them."
+    }
+  },
+  "from_place_id": "osaka-dotonbori-ebisubashi",
+  "route": "道頓堀・戎橋から難波八阪神社まで徒歩",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.669%2C135.5012%3B34.6606%2C135.4968",
+  "distance_km": 1.22,
+  "guide": [
+    {
+      "title_ja": "獅子殿",
+      "title_en": "The lion stage",
+      "ja": "境内の獅子殿は大きく開いた口が舞台になっている。正面からは上下の歯の間に舞台の床が見える。",
+      "en": "The open mouth forms a stage. Look between the teeth to see the stage floor.",
+      "source_name": "Wikipedia · 難波八阪神社",
+      "source": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE"
+    },
+    {
+      "title_ja": "きつねうどん",
+      "title_en": "Kitsune udon",
+      "ja": "甘辛く煮た油揚げをうどんにのせる。難波を歩いた後は、だしを吸った油揚げを味わいたい。",
+      "en": "Sweet and savory fried tofu tops this noodle soup. After walking around Namba I’d like to try the broth-soaked tofu.",
+      "source_name": "Wikipedia · きつね_(麺類)",
+      "source": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%81%A4%E3%81%AD_%28%E9%BA%BA%E9%A1%9E%29"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "place": "赤穂市立歴史博物館",
+  "place_id": "ako-history-museum",
+  "caption": "赤穂の町",
+  "tag": "#赤穂",
+  "alt": "旅人が赤穂の博物館の前に座って、紙の地図を見ています。",
+  "action": "在博物馆外坐直身子，展开纸地图看路。",
+  "outfit": "polka-dot-beret",
+  "expression": "neutral",
+  "source": "https://commons.wikimedia.org/wiki/File:Ako_city_museum_of_history_in_the_Ako_castle_ruins.jpg",
+  "author": "Twilight2640",
+  "license": "CC BY-SA 3.0",
+  "scene": {
+    "crop_y": 0.9,
+    "context": [
+      485,
+      56,
+      1509,
+      1080
+    ],
+    "edit": [
+      115,
+      549,
+      459,
+      1024
+    ],
+    "feather": 7
+  },
+  "original_hash": "813ac86d121c4b7edcd5c8492c10d9af33cb8b7990572c136c9ca7cd68da9c0d",
+  "from_place_id": "bizen-hinase-port",
+  "distance_km": 14.9,
+  "route": "日生港至赤穗历史博物馆，驾车到景点入口",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.73462%2C134.273954%3B34.745%2C134.3896",
+  "text_ja": "ここで少し休みました。地図を見ました。次はどこ？",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.74499,
+    134.3896
+  ],
+  "readings": {
+    "N4": {
+      "ja": "博物館の前で休んで、地図を開きました。次はどの道を歩くか、ゆっくり考えました。",
+      "en": "I took a break outside the museum and unfolded my map. I gave myself time to pick which road to take next."
+    },
+    "N3": {
+      "ja": "博物館の前の段に座って、赤穂の地図を広げた。次の場所だけ決めるつもりが、気になる道が増えてしまった。",
+      "en": "I sat down on the steps outside the museum and spread out my map of Akō. I only meant to pick one stop, and now I've got a few more streets I want to see."
+    },
+    "N2": {
+      "ja": "赤穂の博物館の前でひと息ついた。地図を広げてみると、まっすぐ行くには遠回りになる道も、歩いてみたくなる。",
+      "en": "I took a breather outside the Akō museum. Once I opened the map, even the streets that would take me the long way around looked worth a walk."
+    },
+    "N1": {
+      "ja": "次の行き先を決めるはずが、博物館の前で地図を眺める時間が長くなった。地図の上では何気ない曲がり角ほど、その先にどんな町並みがあるのか気にかかる。",
+      "en": "I meant to pick my next stop and ended up studying the map outside the museum for ages. The more ordinary a turn looks on paper, the more I want to see what the street looks like beyond it."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "塩と城下町を一緒に見る",
+      "ja": "写真の赤穂市立歴史博物館は「塩と義士の館」とも呼ばれ、塩づくり、城下町、義士、旧上水道を扱う。先に塩と町の展示を見てから城跡の周辺を歩くと、この場所が武家の町であると同時に、塩と水で暮らしを支えた町だったことをたどれる。",
+      "source_name": "赤穂市・赤穂市立歴史博物館",
+      "source": "https://www.city.ako.lg.jp/mobile/edu/shougai/shisetsu/bunka/rekishi.html",
+      "title_en": "How salt shaped a castle town",
+      "en": "Akō's history museum, pictured here, covers saltmaking and the old castle town. It also tells the story of the Akō retainers and the old water supply. Start with the salt exhibits, then walk around the castle ruins with a better sense of how people here earned a living and got their water."
+    },
+    {
+      "title_ja": "塩味饅頭の小豆あん",
+      "ja": "赤穂の塩味饅頭は、小豆あんに地元の塩を使う和菓子。落雁に似たほろりとした皮で包むものがある。一口目に皮、次にあんを味わうと、塩が甘さの中にどう残るか分かりやすい。",
+      "source_name": "赤穂市日本遺産ガイド・塩味饅頭",
+      "source": "https://www.smartguide.name/akocity.salt-sg/guide/guide_detail.cfm?voice_data_id=38",
+      "title_en": "Red bean sweets with a pinch of Akō salt",
+      "en": "Akō's shio-mi manjū are filled with sweet red bean paste seasoned with local salt. Some have a crumbly shell like rakugan, a pressed Japanese sweet. Try the shell first, then the filling. The salt comes through after the sweetness."
+    }
+  ],
+  "text_en": "I stopped for a bit and checked the map. Where should I go next?",
+  "theme": {
+    "icon": "setouchi",
+    "region": "関西",
+    "area": "播磨・赤穂",
+    "lens": "塩と町の歴史"
+  }
+}

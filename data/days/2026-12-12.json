@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "place": "道頓堀・戎橋",
+  "place_id": "osaka-dotonbori-ebisubashi",
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・道頓堀",
+    "lens": "川と劇場街"
+  },
+  "coordinates": [
+    34.669,
+    135.5012
+  ],
+  "caption": "黄色い船",
+  "alt": "旅人が手すりから道頓堀川の黄色い船を見下ろしています。",
+  "action": "旅人が手すりから道頓堀川の黄色い船を見下ろしています。",
+  "source": "https://commons.wikimedia.org/wiki/File:Ebisubashi2017.jpg",
+  "author": "Takesi0705",
+  "license": "CC BY-SA 4.0",
+  "original_hash": "0e441c83cd325086af4ae99c62b178342c59218c691c35de410e5256b89512d6",
+  "ai_scene": true,
+  "tag": "#道頓堀",
+  "japanese_level": "N5",
+  "text_ja": "川に黄色い船がいます。小さいですね！",
+  "text_en": "There’s a yellow boat on the river. It looks tiny!",
+  "readings": {
+    "N4": {
+      "ja": "橋の近くで下を見たら、黄色い船が見えました。",
+      "en": "I looked down by the bridge and spotted a yellow boat."
+    },
+    "N3": {
+      "ja": "看板を見ていたのに、いつの間にか黄色い船を目で追っていた。",
+      "en": "I was looking at the signs and somehow ended up watching a yellow boat."
+    },
+    "N2": {
+      "ja": "大きな看板が並ぶ中で、いちばん気になったのは川に浮かぶ小さな黄色い船だった。",
+      "en": "With all those giant signs around me, it was the little yellow boat that caught my eye."
+    },
+    "N1": {
+      "ja": "視界を埋め尽くす看板をよそに、手すりにもたれたまま、黄色い船の行方を追っていた。",
+      "en": "I leaned against the railing and followed the yellow boat, oblivious to the signs filling my view."
+    }
+  },
+  "from_place_id": "osaka-hozenji-yokocho",
+  "route": "法善寺横丁から道頓堀・戎橋まで徒歩",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.6679%2C135.5028%3B34.669%2C135.5012",
+  "distance_km": 0.28,
+  "guide": [
+    {
+      "title_ja": "川沿いから見る橋",
+      "title_en": "From the riverwalk",
+      "ja": "戎橋の近くでは川沿いの遊歩道まで下りられる。下から見ると橋の上を行く人の足元に看板が重なる。",
+      "en": "Near Ebisu Bridge you can go down to the riverwalk and see the signs behind people crossing the bridge.",
+      "source_name": "Wikipedia · 戎橋",
+      "source": "https://ja.wikipedia.org/wiki/%E6%88%8E%E6%A9%8B"
+    },
+    {
+      "title_ja": "たこ焼き",
+      "title_en": "Takoyaki",
+      "ja": "くぼみのある鉄板に生地を流し、たこを入れて丸く焼く。道頓堀で焼き手が返すところを見てみたい。",
+      "en": "Cooks pour batter into round molds, add octopus and turn each ball as it cooks. I’d like to watch them do it in Dōtonbori.",
+      "source_name": "Wikipedia · たこ焼き",
+      "source": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D"
+    }
+  ]
+}

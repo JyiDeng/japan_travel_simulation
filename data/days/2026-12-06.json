@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "place": "舞子公園・明石海峡",
+  "place_id": "kobe-maiko-park",
+  "caption": "海のそば",
+  "tag": "#海さんぽ",
+  "alt": "黒いコートを着た旅人が、明石海峡のそばでカメラを持っています。",
+  "action": "在明石海峡边举起相机取景，海风吹动黑色大衣。",
+  "outfit": "black-overcoat-striped-knit",
+  "expression": "surprised",
+  "source": "https://commons.wikimedia.org/wiki/File:Akashi_Strait_near_Science_Museum_of_Bridge.jpg",
+  "author": "そらみみ",
+  "license": "CC BY-SA 4.0",
+  "scene": {
+    "crop_y": 0.97,
+    "context": [
+      50,
+      56,
+      1074,
+      1080
+    ],
+    "edit": [
+      0,
+      406,
+      508,
+      1024
+    ],
+    "feather": 7
+  },
+  "original_hash": "c0911ef13e0a7ee1b66e6d00a6704193bef50ef1545596ba4d6d2fb54764a052",
+  "from_place_id": "himeji-castle-entrance",
+  "distance_km": 45.9,
+  "route": "姬路城至舞子公园，驾车到景点入口",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.836146%2C134.69331%3B34.631%2C135.035",
+  "text_ja": "海の風がつめたい！ 写真を一まいとりました。",
+  "japanese_level": "N5",
+  "coordinates": [
+    34.631,
+    135.032439
+  ],
+  "readings": {
+    "N4": {
+      "ja": "舞子の海で写真をとりました。風が強くて、カメラを両手で持ちました。",
+      "en": "I took a photo by the water in Maiko. The wind was strong enough that I held the camera with both hands."
+    },
+    "N3": {
+      "ja": "海にカメラを向けると、風でコートがふくらんだ。水平線をまっすぐ入れたくて、何度か構え直した。",
+      "en": "I pointed my camera at the sea and the wind caught my coat. It took a few tries to get the horizon straight."
+    },
+    "N2": {
+      "ja": "舞子の海沿いは、立ち止まると風の強さがよく分かる。コートの裾が落ち着くのを待って、水平線がまっすぐ収まるところでシャッターを切った。",
+      "en": "You really feel the wind once you stop on the Maiko waterfront. I waited for my coat to settle and took the shot as soon as the horizon was level."
+    },
+    "N1": {
+      "ja": "明石海峡を前に、風にあおられながらカメラを構えた。帰って波の写真を見返すたび、このときの指の冷たさまでよみがえりそうだ。",
+      "en": "I raised my camera into the wind at the Akashi Strait. When I look back at that photo of the waves, I bet I'll remember exactly how cold my fingers were."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "橋の下から海の上へ",
+      "ja": "写真は舞子公園の海沿い。明石海峡大橋の神戸側には舞子海上プロムナードがあり、海面からおよそ47メートルの遊歩道に上がれる。まず海岸から橋の下を見上げて、それから遊歩道の高さで潮の流れを見下ろすと同じ海峡が違って見える。",
+      "source_name": "舞子公園・舞子海上プロムナード",
+      "source": "https://hyogo-maikopark.jp/facility/f01/",
+      "title_en": "Under the bridge and above the water",
+      "en": "This photo was taken along the waterfront in Maiko Park. On the Kobe side of the Akashi Kaikyō Bridge, the Maiko Marine Promenade sits about 47 meters above the sea. Look up from the shore first, then head onto the promenade and look down at the current."
+    },
+    {
+      "title_ja": "隣の明石で玉子焼",
+      "ja": "舞子は神戸市。西隣の明石へ足を延ばすと、地元で「玉子焼」と呼ぶ明石焼がある。卵やだしを使った生地にタコを入れて焼き、つけだしに浸して食べる。大阪でたこ焼きも食べるなら、だしの味わい方を比べると旅の続きになる。",
+      "source_name": "農林水産省・明石焼／玉子焼",
+      "source": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/40_2_hyogo.html",
+      "title_en": "Tamago-yaki in neighboring Akashi",
+      "en": "Maiko is in Kobe. Just west in Akashi, look for Akashi-yaki, which locals call tamago-yaki. These soft octopus bites are made with egg and dashi and dipped in more broth. Try them before you get to Osaka and see how the two cities bring out the flavor of dashi."
+    }
+  ],
+  "text_en": "The sea breeze is freezing! I snapped a photo.",
+  "theme": {
+    "icon": "kobe",
+    "region": "関西",
+    "area": "神戸・舞子",
+    "lens": "海峡と海辺"
+  }
+}

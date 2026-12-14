@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+assets/china/
+data/china*
+中国篇*
+assets/themes/huangpu.webp
+assets/themes/qingpu.webp
+assets/themes/xuhui.webp
+assets/wardrobe/
+assets/expressions/
+assets/outfits/
+scripts/install_web_autostart.sh
+data/.publish.lock
+assets/photos/2026-12-02-scene*
+assets/photos/2026-12-08.jpg
+assets/photos/2026-12-08-thumb.webp
