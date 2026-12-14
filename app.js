@@ -81,7 +81,8 @@ function loadReadingPreference() {
 function showLike() {
   const liked = likedDates.has(displayedDate);
   like.setAttribute("aria-pressed", String(liked));
-  like.title = liked ? label("いいねを取り消す", "取消点赞") : label("いいね", "点赞");
+  like.title = liked ? label("このブラウザのお気に入りから外す", "取消收藏") : label("このブラウザに保存", "收藏到本浏览器");
+  like.setAttribute("aria-label", like.title);
 }
 
 function showTranslation(visible) {
@@ -126,7 +127,7 @@ function dateKey(year, month, day) {
 }
 
 function markView(view) {
-  for (const name of ["feed", "calendar", "map"]) {
+  for (const name of ["feed", "about", "calendar", "map"]) {
     byId(name).hidden = view !== name;
     const tab = byId(name + "-tab");
     if (view === name) tab.setAttribute("aria-current", "page");
@@ -339,10 +340,33 @@ function stepMonth(offset) {
   location.hash = monthLink(dateKey(target.getFullYear(), target.getMonth() + 1, 1).slice(0, 7));
 }
 
+const sampleTips = {
+  N5: "短い文で、目の前にあるものを伝えます。",
+  N4: "動作をつないで、そのあとどうなったかを伝えます。",
+  N3: "何かをしているうちに気持ちが変わる様子を描きます。",
+  N2: "気持ちが変わった瞬間を、細かな描写とともに伝えます。",
+  N1: "言葉の選び方や言い回しで、迷いの微妙な変化を表します。"
+};
+const sampleButtons = document.querySelectorAll(".level-options button");
+function showSample(level) {
+  const day = entriesByDate.get("2026-12-10");
+  if (!day) return;
+  const reading = day.readings[level] || { ja: day.text_ja, en: day.text_en };
+  sampleButtons.forEach(b => b.setAttribute("aria-pressed", b.textContent === level));
+  byId("level-tip").textContent = sampleTips[level];
+  byId("sample-ja").textContent = reading.ja;
+  byId("sample-en").textContent = reading.en;
+}
+sampleButtons.forEach(b => b.addEventListener("click", () => showSample(b.textContent)));
+showSample("N5");
+
 function route() {
   if (guideDialog.open) guideDialog.close();
   const [view, requested] = location.hash.slice(1).split("/");
-  if (view === "calendar") {
+  if (view === "about") {
+    markView("about");
+    byId("about").scrollTop = 0;
+  } else if (view === "calendar") {
     showMonth(/^20[0-9]{2}-(0[1-9]|1[0-2])$/.test(requested || "") ? requested : currentMonth);
   } else if (view === "map") {
     showMap(requested);

@@ -33,10 +33,52 @@
       </a>
       <nav class="tabs" aria-label="アルバムの表示" data-zh-label="相册视图">
         <a id="feed-tab" href="#day"><svg class="icon"><use href="#i-photo"/></svg><span data-zh="照片">写真</span></a>
+        <a id="about-tab" href="#about"><svg class="icon" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg><span>この旅について</span></a>
         <a id="calendar-tab" href="#calendar"><svg class="icon"><use href="#i-calendar"/></svg><span data-zh="月历">カレンダー</span></a>
         <a id="map-tab" href="#map"><svg class="icon"><use href="#i-map"/></svg><span data-zh="地图">地図</span></a>
       </nav>
     </header>
+
+    <main id="about" class="about" hidden>
+      <div class="about-page">
+        <section class="intro">
+          <figure>
+            <img src="assets/minori.webp" alt="御堂筋の銀杏並木で赤い手帳を持つみのり" loading="lazy">
+            <figcaption class="credit">大阪・御堂筋　AI合成 · <a href="https://commons.wikimedia.org/wiki/File:Autumn_in_Mido-suji_Osaka02n.jpg">663highland</a> · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a></figcaption>
+          </figure>
+          <div>
+            <span class="eyebrow">大阪暮らしの旅日記</span>
+            <h1>はじめまして、<br>みのりです。</h1>
+            <p>大阪で暮らしています。日本の暮らしや文化が好きで、休みの日はよく商店街を歩きます。古い喫茶店のマッチ箱を集めていたら、いつの間にか紅茶の缶がいっぱいになりました。</p>
+            <p>一日一枚、旅の写真に短い日記を添えています。地図を開くと、私がどこを歩いてきたか分かります。</p>
+            <dl>
+              <dt>めがね</dt><dd>右 −4.25 D、左 −4.75 D。朝はスマホのカメラを使ってめがねを探します。</dd>
+              <dt>赤い手帳</dt><dd>初めて聞いた大阪弁と、次に食べたいものを書きます。食べ物のページだけ、もう二冊目です。</dd>
+              <dt>弱点</dt><dd>焼きたての看板。電車を一本逃したことがあります。</dd>
+            </dl>
+          </div>
+        </section>
+        <section class="levels">
+          <span class="eyebrow">日本語で読んでみよう</span>
+          <h2>ひとつの日記、五つの読み方</h2>
+          <p>写真の下で N5 から N1 まで選べます。どれを選んでも、同じ日に私が体験したことです。選んだレベルはこのブラウザに保存されます。「英訳を見る」を押すと、そのレベルの英文も読めます。</p>
+          <p>ここで黒門市場の日記を読み比べてみてください。ここでの切り替えは、いつもの設定には影響しません。</p>
+          <div class="sample">
+            <div class="level-options" role="group" aria-label="例文の難しさ">
+              <button type="button">N5</button><button type="button">N4</button><button type="button">N3</button><button type="button">N2</button><button type="button">N1</button>
+            </div>
+            <div aria-live="polite">
+              <strong id="level-tip"></strong>
+              <p id="sample-ja"></p>
+              <p id="sample-en" lang="en"></p>
+            </div>
+          </div>
+          <p class="fine">難しさは<a href="https://www.jlpt.jp/about/levelsummary.html">日本語能力試験（JLPT）</a>を参考にした目安です。試験の公式例文ではありません。</p>
+          <a class="about-link" href="#day/2026-12-10">黒門市場の写真を見る ↗</a>
+        </section>
+        <footer><p>写真のハートは、このブラウザだけに残るお気に入りです。もう一度押すと外せます。ほかの人には見えません。</p>みのりは架空の旅人です。実際の街の写真をもとに AI で人物や風景を合成しています。看板の文字や店先の様子など、現地と異なる部分があります。</footer>
+      </div>
+    </main>
 
     <main class="feed" id="feed">
             <div class="post-theme" id="post-theme" hidden>
