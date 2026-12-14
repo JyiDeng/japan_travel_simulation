@@ -12,9 +12,9 @@
     34.6606,
     135.4968
   ],
-  "caption": "大きな口",
-  "alt": "白いセーターの旅人が難波八阪神社の獅子殿を見上げています。",
-  "action": "白いセーターの旅人が難波八阪神社の獅子殿を見上げています。",
+  "caption": "画面に入るかな",
+  "alt": "旅人がスマホを横に構えて獅子殿を撮っています。",
+  "action": "旅人がスマホを横に構えて獅子殿を撮っています。",
   "source": "https://commons.wikimedia.org/wiki/File:Namba-yasaka-jinja_shishibutai.jpg",
   "author": "KENPEI",
   "license": "CC BY-SA 3.0",
@@ -22,24 +22,24 @@
   "ai_scene": true,
   "tag": "#神社さんぽ",
   "japanese_level": "N5",
-  "text_ja": "大きな口ですね！ 歯も大きいです。",
-  "text_en": "What a huge mouth! The teeth are huge too.",
+  "text_ja": "大きいですね！ 少し後ろに行って、写真を撮りました。",
+  "text_en": "It’s huge! I stepped back a little to take a picture.",
   "readings": {
     "N4": {
-      "ja": "下から見ると、上の歯がとても大きく見えます。",
-      "en": "From down here the top teeth look enormous."
+      "ja": "獅子の耳まで撮りたくて、少し後ろに下がりました。",
+      "en": "I stepped back a little to get the lion’s ears in the photo."
     },
     "N3": {
-      "ja": "獅子の口の中に舞台があると気づいて、もう一度見上げた。",
-      "en": "I realized there was a stage inside the lion’s mouth and looked up again."
+      "ja": "耳が切れそうだったので、一歩下がってスマホを横にした。",
+      "en": "I was about to cut off the ears, so I stepped back and turned my phone sideways."
     },
     "N2": {
-      "ja": "最初は金色の歯に気を取られて、口の奥に舞台があることに気づかなかった。",
-      "en": "I was so busy looking at the gold teeth that I missed the stage inside."
+      "ja": "大きな口に気を取られて、もう少しで両耳を入れずに撮るところだった。",
+      "en": "I was so focused on the mouth I nearly cropped both ears out."
     },
     "N1": {
-      "ja": "金色の牙に目を奪われたあとで、ようやくその奥にしつらえた舞台に気がついた。",
-      "en": "The golden fangs held my attention for a while before I noticed the stage set behind them."
+      "ja": "口元に気を取られるあまり、画面の端からはみ出した耳に、シャッターを切る寸前まで気づかなかった。",
+      "en": "I was so intent on the mouth that I only noticed the ears outside the frame just before I took the shot."
     }
   },
   "from_place_id": "osaka-dotonbori-ebisubashi",

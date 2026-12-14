@@ -12,34 +12,34 @@
     34.6579,
     135.5
   ],
-  "caption": "朝の市場",
-  "alt": "茶色のコートの旅人と木津卸売市場の三角屋根。",
-  "action": "茶色のコートの旅人と木津卸売市場の三角屋根。",
-  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Kizu_Wholesale_Market_2018-01-07_%2841186542061%29.jpg",
+  "caption": "水たまりをひとまたぎ",
+  "alt": "木津市場の通路で旅人が足元を見ながら水たまりをまたいでいます。",
+  "action": "木津市場の通路で旅人が足元を見ながら水たまりをまたいでいます。",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Kizu_Wholesale_Market_%2840473538664%29.jpg",
   "author": "m-louis .®",
   "license": "CC BY-SA 2.0",
-  "original_hash": "2b338084e877da3c2f6526c15f5a470d2e9f3ebea286e9e312511a5316314775",
+  "original_hash": "6dc8fd0355bbbef6bc5cbfb8fc0af9370e606cb968eb06263c290ae3f91b9e05",
   "ai_scene": true,
   "tag": "#朝さんぽ",
   "japanese_level": "N5",
-  "text_ja": "朝、市場に来ました。屋根が三角です。",
-  "text_en": "I came to the market this morning. The roof is a triangle.",
+  "text_ja": "下に水がありました。大きく一歩！ 靴はぬれませんでした。",
+  "text_en": "Water on the floor! One big step and my shoes stayed dry.",
   "readings": {
     "N4": {
-      "ja": "市場の前に立ちました。三角の屋根がよく見えます。",
-      "en": "I stood outside the market and got a good look at the triangular roof."
+      "ja": "市場の通路に水がたまっていました。大きな一歩で渡れました。",
+      "en": "There was a puddle in the market aisle. I made it across in one big step."
     },
     "N3": {
-      "ja": "広い市場だけど、三角の屋根のおかげですぐに入口が分かった。",
-      "en": "It’s a big market, but the triangular roof made the entrance easy to spot."
+      "ja": "市場の通路で水たまりを見つけて、靴がぬれないように大股でまたいだ。",
+      "en": "I spotted a puddle in the market aisle and took a long stride to keep my shoes dry."
     },
     "N2": {
-      "ja": "横に長い建物の真ん中に三角屋根があって、遠くからでも入口が分かった。",
-      "en": "The triangular roof halfway along the wide building showed me the entrance from a distance."
+      "ja": "水たまりに天井の明かりが映っていたおかげで、踏み込む前に気づいてまたげた。",
+      "en": "The ceiling light reflected in a puddle. I spotted it just in time to step over it."
     },
     "N1": {
-      "ja": "間口の広さにどこから入ろうかと迷いかけたところで、中央の三角屋根が目に留まった。",
-      "en": "I was wondering where to enter that long building when I spotted the triangular roof in the middle."
+      "ja": "薄暗い通路で足元にちらりと光が映らなければ、危うく水たまりに足を突っ込むところだった。",
+      "en": "If I hadn’t caught that glint on the dim aisle floor, I’d have stepped right into the puddle."
     }
   },
   "from_place_id": "osaka-namba-yasaka",

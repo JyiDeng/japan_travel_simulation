@@ -12,9 +12,9 @@
     34.6768,
     135.5157
   ],
-  "caption": "坂の入口",
-  "alt": "紺の上着の旅人が空堀商店街の屋根を見上げています。",
-  "action": "紺の上着の旅人が空堀商店街の屋根を見上げています。",
+  "caption": "紙袋を片手に",
+  "alt": "紺の上着の旅人が紙袋を持って空堀商店街へ歩いていきます。",
+  "action": "紺の上着の旅人が紙袋を持って空堀商店街へ歩いていきます。",
   "source": "https://commons.wikimedia.org/wiki/File:Osaka_Karahori_20110626.jpg",
   "author": "Kyoww",
   "license": "CC BY-SA 3.0",
@@ -22,24 +22,24 @@
   "ai_scene": true,
   "tag": "#商店街",
   "japanese_level": "N5",
-  "text_ja": "長い屋根ですね。どこまでありますか。",
-  "text_en": "What a long roof! How far does it go?",
+  "text_ja": "紙のふくろを持って、商店街に入りました。中は明るいです。",
+  "text_en": "I walked into the bright arcade with a paper bag in my hand.",
   "readings": {
     "N4": {
-      "ja": "屋根の下に明かりがたくさんあります。奥まで歩いてみたいです。",
-      "en": "There are so many lights under the roof. I want to walk to the end."
+      "ja": "紙袋を持って、明るい商店街に入りました。少し早く歩きました。",
+      "en": "I picked up my pace as I walked into the bright arcade carrying my paper bag."
     },
     "N3": {
-      "ja": "入口で見上げたら、明かりがずっと奥まで続いていた。",
-      "en": "I looked up at the entrance and saw the lights stretching way back."
+      "ja": "商店街の明かりが見えたら、紙袋を揺らしながらつい早足になった。",
+      "en": "I saw the arcade lights and quickened my pace, my paper bag swinging along."
     },
     "N2": {
-      "ja": "入口から明かりを目で追ってみたけれど、屋根の終わりまでは見えなかった。",
-      "en": "I followed the lights with my eyes but couldn’t see where the roof ended."
+      "ja": "屋根の下にずらりと並ぶ明かりに誘われて、紙袋を揺らしながら横断歩道を渡った。",
+      "en": "Drawn by the rows of lights under the roof, I crossed the street with my paper bag swinging."
     },
     "N1": {
-      "ja": "どこまで続くのかと軒下の明かりをたどるうちに、いつの間にかあごが上がっていた。",
-      "en": "I was tracing the lights under the roof, wondering how far they went, and caught myself craning my neck."
+      "ja": "横断歩道を渡るころには、手に提げた紙袋の振れ幅で、自分がずいぶん早足になっているのに気づいた。",
+      "en": "Halfway across the street, the swing of my paper bag gave away how eager I was to get inside."
     }
   },
   "from_place_id": "osaka-station",

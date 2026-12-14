@@ -12,9 +12,9 @@
     34.6679,
     135.5028
   ],
-  "caption": "提灯の列",
-  "alt": "灰色のコートの旅人が法善寺の提灯を見上げています。",
-  "action": "灰色のコートの旅人が法善寺の提灯を見上げています。",
+  "caption": "小さなお願い",
+  "alt": "法善寺の提灯の前で旅人が目を閉じて手を合わせています。",
+  "action": "法善寺の提灯の前で旅人が目を閉じて手を合わせています。",
   "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%96%84%E5%AF%BA169.jpg",
   "author": "mariemon",
   "license": "CC BY 3.0",
@@ -22,24 +22,24 @@
   "ai_scene": true,
   "tag": "#法善寺",
   "japanese_level": "N5",
-  "text_ja": "ちょうちんがたくさんあります。字がちがいますね。",
-  "text_en": "So many lanterns! The writing is different on each one.",
+  "text_ja": "お寺で目を閉じました。手を合わせました。",
+  "text_en": "I closed my eyes and put my hands together at the temple.",
   "readings": {
     "N4": {
-      "ja": "ちょうちんの字を一つずつ読んでみました。難しいです。",
-      "en": "I tried reading the lanterns one by one. That was hard!"
+      "ja": "お寺のちょうちんの下で、目を閉じて手を合わせました。",
+      "en": "I closed my eyes and put my hands together beneath the temple lanterns."
     },
     "N3": {
-      "ja": "同じように見えた提灯も、よく見ると少しずつ字が違う。",
-      "en": "The lanterns looked alike until I noticed the different lettering."
+      "ja": "提灯の前で手を合わせて、明日も元気に歩けますようにと願った。",
+      "en": "I put my hands together by the lanterns and wished for another good day of walking."
     },
     "N2": {
-      "ja": "軒下に並ぶ提灯の字を読もうとして、角を曲がる手前で足が止まった。",
-      "en": "I stopped just before the corner to try to read the lanterns under the eaves."
+      "ja": "提灯のそばで、明日も元気に歩けるようにと、目を閉じてそっと手を合わせた。",
+      "en": "By the lanterns I closed my eyes, brought my hands together and quietly wished for another good walk tomorrow."
     },
     "N1": {
-      "ja": "軒をぐるりと囲む提灯の筆跡を見比べていたら、首が少し痛くなった。",
-      "en": "I compared the brushwork on the lanterns all around the eaves until my neck started to ache."
+      "ja": "いざ手を合わせてみると、思い浮かんだ願いは、明日もこうして歩けますようにというささやかなものだった。",
+      "en": "When I put my hands together, the wish that came to mind was a small one. Let me walk like this again tomorrow."
     }
   },
   "from_place_id": "osaka-kuromon-market",

@@ -12,34 +12,34 @@
     34.6654,
     135.5066
   ],
-  "caption": "のれんの先",
-  "alt": "黒門市場の入口の前で旅人が通りを眺めています。",
-  "action": "黒門市場の入口の前で旅人が通りを眺めています。",
-  "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4_2024%281%29.jpg",
-  "author": "ほっきー",
-  "license": "CC0 1.0",
-  "original_hash": "8d19276b7b91de29dded89792591d2e79efaf2e3295d1b15cc580306031832e1",
+  "caption": "どの串にしよう",
+  "alt": "旅人が黒門市場の店先で身をかがめ、並んだ串を指さしています。",
+  "action": "旅人が黒門市場の店先で身をかがめ、並んだ串を指さしています。",
+  "source": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market%2C_Osaka_on_June_7th%2C_2017.jpg",
+  "author": "Choi2451",
+  "license": "CC BY-SA 3.0",
+  "original_hash": "4fd42df259f02c3a947beba9031fcdcf1cfc80273ace820ec0e7965b50a363ba",
   "ai_scene": true,
   "tag": "#市場さんぽ",
   "japanese_level": "N5",
-  "text_ja": "市場に来ました。中は少し暗いです。",
-  "text_en": "I’m at the market. It looks a little dark inside.",
+  "text_ja": "このくし、おいしそうです。どれにしましょうか。",
+  "text_en": "These skewers look delicious. Which one should I get?",
   "readings": {
     "N4": {
-      "ja": "外は明るいのに、市場の中はあまり見えません。",
-      "en": "It’s bright out here, but I can barely see inside the market."
+      "ja": "お店の前で少しかがんで、一本ずつ見ました。まだ決まりません。",
+      "en": "I bent down for a closer look at each skewer. I still can’t decide."
     },
     "N3": {
-      "ja": "道の向こうからだと、のれんの下に小さな明かりだけが見えた。",
-      "en": "From across the street I could just make out little lights under the curtain."
+      "ja": "串を一本ずつ見比べていたら、隣のもおいしそうに見えてきた。",
+      "en": "As I compared the skewers, the one next to my pick started looking good too."
     },
     "N2": {
-      "ja": "日なたからのれんの奥に目を凝らすと、店の明かりが一つずつ見えてきた。",
-      "en": "I peered in from the sunny street and the shop lights came into focus one by one."
+      "ja": "これにしようと指をさした途端、隣の串の焼き色が気になってきた。",
+      "en": "Just as I pointed to my pick, I noticed how nicely browned the next skewer was."
     },
     "N1": {
-      "ja": "日差しのまぶしさに慣れた目には、のれんの奥でともる明かりがやけに小さく見えた。",
-      "en": "My eyes were used to the bright sun. The lights beyond the curtain looked tiny."
+      "ja": "一本に絞ったつもりで指をさしたものの、隣の串の香ばしそうな焼き色に早くも心が揺らいだ。",
+      "en": "I thought I’d settled on one, but even as I pointed, the golden edges of the next skewer made me reconsider."
     }
   },
   "from_place_id": "osaka-karahori-shotengai",
@@ -48,12 +48,12 @@
   "distance_km": 2.01,
   "guide": [
     {
-      "title_ja": "市場の入口",
-      "title_en": "Market entrance",
-      "ja": "黒門市場の看板には日本語の下に英語も書いてある。横断歩道の手前からなら、のれんと看板が一緒に見える。",
-      "en": "The English name sits under the Japanese lettering. From across the road you can see both the sign and the curtain.",
-      "source_name": "Wikipedia · 黒門市場",
-      "source": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4"
+      "title_ja": "黒門市場の串",
+      "title_en": "Skewers at Kuromon",
+      "ja": "黒門市場の店先には、串に刺した魚介が種類ごとに並んでいる。手前の値札と奥の焼き色を見比べてみよう。",
+      "en": "At this Kuromon stall, seafood skewers are grouped by kind. Look for the price cards along the edge and the grill marks farther back.",
+      "source_name": "Choi2451 · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market%2C_Osaka_on_June_7th%2C_2017.jpg"
     },
     {
       "title_ja": "まぐろ丼",

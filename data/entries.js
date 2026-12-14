@@ -2,31 +2,31 @@ window.TRAVEL_DAYS = [
   {
     "date": "2026-12-14",
     "place": "大阪木津卸売市場",
-    "caption": "朝の市場",
-    "alt": "茶色のコートの旅人と木津卸売市場の三角屋根。",
+    "caption": "水たまりをひとまたぎ",
+    "alt": "木津市場の通路で旅人が足元を見ながら水たまりをまたいでいます。",
     "tag": "#朝さんぽ",
     "author": "m-louis .®",
     "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Kizu_Wholesale_Market_2018-01-07_%2841186542061%29.jpg",
-    "text_ja": "朝、市場に来ました。屋根が三角です。",
-    "text_en": "I came to the market this morning. The roof is a triangle.",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Kizu_Wholesale_Market_%2840473538664%29.jpg",
+    "text_ja": "下に水がありました。大きく一歩！ 靴はぬれませんでした。",
+    "text_en": "Water on the floor! One big step and my shoes stayed dry.",
     "japanese_level": "N5",
     "readings": {
       "N4": {
-        "ja": "市場の前に立ちました。三角の屋根がよく見えます。",
-        "en": "I stood outside the market and got a good look at the triangular roof."
+        "ja": "市場の通路に水がたまっていました。大きな一歩で渡れました。",
+        "en": "There was a puddle in the market aisle. I made it across in one big step."
       },
       "N3": {
-        "ja": "広い市場だけど、三角の屋根のおかげですぐに入口が分かった。",
-        "en": "It’s a big market, but the triangular roof made the entrance easy to spot."
+        "ja": "市場の通路で水たまりを見つけて、靴がぬれないように大股でまたいだ。",
+        "en": "I spotted a puddle in the market aisle and took a long stride to keep my shoes dry."
       },
       "N2": {
-        "ja": "横に長い建物の真ん中に三角屋根があって、遠くからでも入口が分かった。",
-        "en": "The triangular roof halfway along the wide building showed me the entrance from a distance."
+        "ja": "水たまりに天井の明かりが映っていたおかげで、踏み込む前に気づいてまたげた。",
+        "en": "The ceiling light reflected in a puddle. I spotted it just in time to step over it."
       },
       "N1": {
-        "ja": "間口の広さにどこから入ろうかと迷いかけたところで、中央の三角屋根が目に留まった。",
-        "en": "I was wondering where to enter that long building when I spotted the triangular roof in the middle."
+        "ja": "薄暗い通路で足元にちらりと光が映らなければ、危うく水たまりに足を突っ込むところだった。",
+        "en": "If I hadn’t caught that glint on the dim aisle floor, I’d have stepped right into the puddle."
       }
     },
     "coordinates": [
@@ -63,31 +63,31 @@ window.TRAVEL_DAYS = [
   {
     "date": "2026-12-13",
     "place": "難波八阪神社",
-    "caption": "大きな口",
-    "alt": "白いセーターの旅人が難波八阪神社の獅子殿を見上げています。",
+    "caption": "画面に入るかな",
+    "alt": "旅人がスマホを横に構えて獅子殿を撮っています。",
     "tag": "#神社さんぽ",
     "author": "KENPEI",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Namba-yasaka-jinja_shishibutai.jpg",
-    "text_ja": "大きな口ですね！ 歯も大きいです。",
-    "text_en": "What a huge mouth! The teeth are huge too.",
+    "text_ja": "大きいですね！ 少し後ろに行って、写真を撮りました。",
+    "text_en": "It’s huge! I stepped back a little to take a picture.",
     "japanese_level": "N5",
     "readings": {
       "N4": {
-        "ja": "下から見ると、上の歯がとても大きく見えます。",
-        "en": "From down here the top teeth look enormous."
+        "ja": "獅子の耳まで撮りたくて、少し後ろに下がりました。",
+        "en": "I stepped back a little to get the lion’s ears in the photo."
       },
       "N3": {
-        "ja": "獅子の口の中に舞台があると気づいて、もう一度見上げた。",
-        "en": "I realized there was a stage inside the lion’s mouth and looked up again."
+        "ja": "耳が切れそうだったので、一歩下がってスマホを横にした。",
+        "en": "I was about to cut off the ears, so I stepped back and turned my phone sideways."
       },
       "N2": {
-        "ja": "最初は金色の歯に気を取られて、口の奥に舞台があることに気づかなかった。",
-        "en": "I was so busy looking at the gold teeth that I missed the stage inside."
+        "ja": "大きな口に気を取られて、もう少しで両耳を入れずに撮るところだった。",
+        "en": "I was so focused on the mouth I nearly cropped both ears out."
       },
       "N1": {
-        "ja": "金色の牙に目を奪われたあとで、ようやくその奥にしつらえた舞台に気がついた。",
-        "en": "The golden fangs held my attention for a while before I noticed the stage set behind them."
+        "ja": "口元に気を取られるあまり、画面の端からはみ出した耳に、シャッターを切る寸前まで気づかなかった。",
+        "en": "I was so intent on the mouth that I only noticed the ears outside the frame just before I took the shot."
       }
     },
     "coordinates": [
@@ -185,31 +185,31 @@ window.TRAVEL_DAYS = [
   {
     "date": "2026-12-11",
     "place": "法善寺横丁",
-    "caption": "提灯の列",
-    "alt": "灰色のコートの旅人が法善寺の提灯を見上げています。",
+    "caption": "小さなお願い",
+    "alt": "法善寺の提灯の前で旅人が目を閉じて手を合わせています。",
     "tag": "#法善寺",
     "author": "mariemon",
     "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%96%84%E5%AF%BA169.jpg",
-    "text_ja": "ちょうちんがたくさんあります。字がちがいますね。",
-    "text_en": "So many lanterns! The writing is different on each one.",
+    "text_ja": "お寺で目を閉じました。手を合わせました。",
+    "text_en": "I closed my eyes and put my hands together at the temple.",
     "japanese_level": "N5",
     "readings": {
       "N4": {
-        "ja": "ちょうちんの字を一つずつ読んでみました。難しいです。",
-        "en": "I tried reading the lanterns one by one. That was hard!"
+        "ja": "お寺のちょうちんの下で、目を閉じて手を合わせました。",
+        "en": "I closed my eyes and put my hands together beneath the temple lanterns."
       },
       "N3": {
-        "ja": "同じように見えた提灯も、よく見ると少しずつ字が違う。",
-        "en": "The lanterns looked alike until I noticed the different lettering."
+        "ja": "提灯の前で手を合わせて、明日も元気に歩けますようにと願った。",
+        "en": "I put my hands together by the lanterns and wished for another good day of walking."
       },
       "N2": {
-        "ja": "軒下に並ぶ提灯の字を読もうとして、角を曲がる手前で足が止まった。",
-        "en": "I stopped just before the corner to try to read the lanterns under the eaves."
+        "ja": "提灯のそばで、明日も元気に歩けるようにと、目を閉じてそっと手を合わせた。",
+        "en": "By the lanterns I closed my eyes, brought my hands together and quietly wished for another good walk tomorrow."
       },
       "N1": {
-        "ja": "軒をぐるりと囲む提灯の筆跡を見比べていたら、首が少し痛くなった。",
-        "en": "I compared the brushwork on the lanterns all around the eaves until my neck started to ache."
+        "ja": "いざ手を合わせてみると、思い浮かんだ願いは、明日もこうして歩けますようにというささやかなものだった。",
+        "en": "When I put my hands together, the wish that came to mind was a small one. Let me walk like this again tomorrow."
       }
     },
     "coordinates": [
@@ -246,31 +246,31 @@ window.TRAVEL_DAYS = [
   {
     "date": "2026-12-10",
     "place": "黒門市場",
-    "caption": "のれんの先",
-    "alt": "黒門市場の入口の前で旅人が通りを眺めています。",
+    "caption": "どの串にしよう",
+    "alt": "旅人が黒門市場の店先で身をかがめ、並んだ串を指さしています。",
     "tag": "#市場さんぽ",
-    "author": "ほっきー",
-    "license": "CC0 1.0",
-    "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4_2024%281%29.jpg",
-    "text_ja": "市場に来ました。中は少し暗いです。",
-    "text_en": "I’m at the market. It looks a little dark inside.",
+    "author": "Choi2451",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market%2C_Osaka_on_June_7th%2C_2017.jpg",
+    "text_ja": "このくし、おいしそうです。どれにしましょうか。",
+    "text_en": "These skewers look delicious. Which one should I get?",
     "japanese_level": "N5",
     "readings": {
       "N4": {
-        "ja": "外は明るいのに、市場の中はあまり見えません。",
-        "en": "It’s bright out here, but I can barely see inside the market."
+        "ja": "お店の前で少しかがんで、一本ずつ見ました。まだ決まりません。",
+        "en": "I bent down for a closer look at each skewer. I still can’t decide."
       },
       "N3": {
-        "ja": "道の向こうからだと、のれんの下に小さな明かりだけが見えた。",
-        "en": "From across the street I could just make out little lights under the curtain."
+        "ja": "串を一本ずつ見比べていたら、隣のもおいしそうに見えてきた。",
+        "en": "As I compared the skewers, the one next to my pick started looking good too."
       },
       "N2": {
-        "ja": "日なたからのれんの奥に目を凝らすと、店の明かりが一つずつ見えてきた。",
-        "en": "I peered in from the sunny street and the shop lights came into focus one by one."
+        "ja": "これにしようと指をさした途端、隣の串の焼き色が気になってきた。",
+        "en": "Just as I pointed to my pick, I noticed how nicely browned the next skewer was."
       },
       "N1": {
-        "ja": "日差しのまぶしさに慣れた目には、のれんの奥でともる明かりがやけに小さく見えた。",
-        "en": "My eyes were used to the bright sun. The lights beyond the curtain looked tiny."
+        "ja": "一本に絞ったつもりで指をさしたものの、隣の串の香ばしそうな焼き色に早くも心が揺らいだ。",
+        "en": "I thought I’d settled on one, but even as I pointed, the golden edges of the next skewer made me reconsider."
       }
     },
     "coordinates": [
@@ -279,12 +279,12 @@ window.TRAVEL_DAYS = [
     ],
     "guide": [
       {
-        "title_ja": "市場の入口",
-        "title_en": "Market entrance",
-        "ja": "黒門市場の看板には日本語の下に英語も書いてある。横断歩道の手前からなら、のれんと看板が一緒に見える。",
-        "en": "The English name sits under the Japanese lettering. From across the road you can see both the sign and the curtain.",
-        "source_name": "Wikipedia · 黒門市場",
-        "source": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4"
+        "title_ja": "黒門市場の串",
+        "title_en": "Skewers at Kuromon",
+        "ja": "黒門市場の店先には、串に刺した魚介が種類ごとに並んでいる。手前の値札と奥の焼き色を見比べてみよう。",
+        "en": "At this Kuromon stall, seafood skewers are grouped by kind. Look for the price cards along the edge and the grill marks farther back.",
+        "source_name": "Choi2451 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market%2C_Osaka_on_June_7th%2C_2017.jpg"
       },
       {
         "title_ja": "まぐろ丼",
@@ -307,31 +307,31 @@ window.TRAVEL_DAYS = [
   {
     "date": "2026-12-09",
     "place": "空堀商店街",
-    "caption": "坂の入口",
-    "alt": "紺の上着の旅人が空堀商店街の屋根を見上げています。",
+    "caption": "紙袋を片手に",
+    "alt": "紺の上着の旅人が紙袋を持って空堀商店街へ歩いていきます。",
     "tag": "#商店街",
     "author": "Kyoww",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Osaka_Karahori_20110626.jpg",
-    "text_ja": "長い屋根ですね。どこまでありますか。",
-    "text_en": "What a long roof! How far does it go?",
+    "text_ja": "紙のふくろを持って、商店街に入りました。中は明るいです。",
+    "text_en": "I walked into the bright arcade with a paper bag in my hand.",
     "japanese_level": "N5",
     "readings": {
       "N4": {
-        "ja": "屋根の下に明かりがたくさんあります。奥まで歩いてみたいです。",
-        "en": "There are so many lights under the roof. I want to walk to the end."
+        "ja": "紙袋を持って、明るい商店街に入りました。少し早く歩きました。",
+        "en": "I picked up my pace as I walked into the bright arcade carrying my paper bag."
       },
       "N3": {
-        "ja": "入口で見上げたら、明かりがずっと奥まで続いていた。",
-        "en": "I looked up at the entrance and saw the lights stretching way back."
+        "ja": "商店街の明かりが見えたら、紙袋を揺らしながらつい早足になった。",
+        "en": "I saw the arcade lights and quickened my pace, my paper bag swinging along."
       },
       "N2": {
-        "ja": "入口から明かりを目で追ってみたけれど、屋根の終わりまでは見えなかった。",
-        "en": "I followed the lights with my eyes but couldn’t see where the roof ended."
+        "ja": "屋根の下にずらりと並ぶ明かりに誘われて、紙袋を揺らしながら横断歩道を渡った。",
+        "en": "Drawn by the rows of lights under the roof, I crossed the street with my paper bag swinging."
       },
       "N1": {
-        "ja": "どこまで続くのかと軒下の明かりをたどるうちに、いつの間にかあごが上がっていた。",
-        "en": "I was tracing the lights under the roof, wondering how far they went, and caught myself craning my neck."
+        "ja": "横断歩道を渡るころには、手に提げた紙袋の振れ幅で、自分がずいぶん早足になっているのに気づいた。",
+        "en": "Halfway across the street, the swing of my paper bag gave away how eager I was to get inside."
       }
     },
     "coordinates": [
