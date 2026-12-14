@@ -10,8 +10,12 @@ import os
 import random
 import re
 import tempfile
+import xml.etree.ElementTree as ET
 from contextlib import contextmanager
-from datetime import date
+from datetime import date, datetime
+from email.utils import format_datetime
+from html import escape
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -239,6 +243,58 @@ def photo_stem(day):
     return day["date"] + ("-scene" if "scene" in day else "")
 
 
+SITE = "https://jyideng.github.io/japan_travel_simulation/"
+
+
+def post_html(entry):
+    photo = SITE + entry["image"]
+    parts = [
+        f'<p><img src="{photo}" alt="{escape(entry["alt"])}" style="max-width:100%;height:auto"></p>',
+        f'<p>{escape(entry["place"])}　{escape(entry["tag"])}</p>',
+    ]
+    readings = dict(entry["readings"])
+    readings[entry["japanese_level"]] = {"ja": entry["text_ja"], "en": entry["text_en"]}
+    for level in sorted(READING_LEVELS, reverse=True):
+        text = readings[level]
+        parts.append(f'<p><strong>{level}</strong><br>{escape(text["ja"])}'
+                     f'<br><span lang="en">{escape(text["en"])}</span></p>')
+
+    license_name = entry["license"]
+    if license_name.startswith("CC0"):
+        path = "publicdomain/zero/1.0"
+    else:
+        _, kind, version = license_name.split()
+        path = f"licenses/{kind.lower()}/{version}"
+    parts.append(f'<p><small>AI合成 · 原写真 <a href="{escape(entry["source"])}">{escape(entry["author"])}</a>'
+                 f' · <a href="https://creativecommons.org/{escape(path)}/">{escape(license_name)}</a></small></p>')
+    parts.append(f'<p><a href="{SITE}#day/{entry["date"]}">旅のアルバムでこの日を見る</a></p>')
+    return "".join(parts)
+
+
+def rss_feed(entries):
+    rss = ET.Element("rss", version="2.0", **{"xmlns:atom": "http://www.w3.org/2005/Atom"})
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = "旅のアルバム · みのり"
+    ET.SubElement(channel, "link").text = SITE
+    ET.SubElement(channel, "atom:link", href=SITE + "feed.xml", rel="self", type="application/rss+xml")
+    ET.SubElement(channel, "description").text = "架空の旅人みのりの写真日記。N5からN1までの日本語と英訳で読めます。"
+    ET.SubElement(channel, "language").text = "ja"
+    today = diary_today().isoformat()
+    for entry in entries:
+        if entry["date"] > today:
+            continue
+        link = SITE + "#day/" + entry["date"]
+        published = datetime.fromisoformat(entry["date"]).replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+        item = ET.SubElement(channel, "item")
+        ET.SubElement(item, "title").text = entry["caption"]
+        ET.SubElement(item, "link").text = link
+        ET.SubElement(item, "guid", isPermaLink="true").text = link
+        ET.SubElement(item, "pubDate").text = format_datetime(published)
+        ET.SubElement(item, "description").text = post_html(entry)
+    ET.indent(rss)
+    return ET.tostring(rss, encoding="unicode", xml_declaration=True) + "\n"
+
+
 def rebuild(history):
     notes = ["# 旅行照片来源", "",
              "这里记录背景实拍的出处，以及从上一站到这一站的行程。", ""]
@@ -256,7 +312,9 @@ def rebuild(history):
             notes += [f'{day["route"]}，约 {day["distance_km"]:g} 公里。'
                       f' [查看路线资料]({day["route_source"]})', ""]
     write_text(ROOT / "照片来源.md", "\n".join(notes))
-    rendered = json.dumps([public_entry(day) for day in reversed(history)], ensure_ascii=False, indent=2)
+    entries = [public_entry(day) for day in reversed(history)]
+    write_text(ROOT / "feed.xml", rss_feed(entries))
+    rendered = json.dumps(entries, ensure_ascii=False, indent=2)
     write_text(DATA / "entries.js", "window.TRAVEL_DAYS = " + rendered + ";\n")
 
 

@@ -345,3 +345,23 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
 /* Keep the profile reachable even if the diary script fails to start. */
 #about:target { display: block !important; }
 #about:target ~ main { display: none !important; }
+
+#rss-link {
+  grid-row: 1; grid-column: 3; justify-self: end; display: flex; align-items: center;
+  gap: 5px; padding: 8px; border-radius: 7px; color: var(--muted); font-weight: 600;
+}
+#rss-link:hover { background: var(--hover); color: var(--ink); }
+#rss-link .icon { width: 16px; height: 16px; color: #c6530b; }
+#rss-dialog { width: min(420px, 92vw); color: var(--ink); padding: 22px; border: 0; border-radius: 14px; }
+#rss-dialog::backdrop { background: #17202965; }
+#rss-dialog h2 { margin: 0; font-size: 19px; }
+#rss-dialog p { line-height: 1.8; }
+#rss-dialog form { float: right; font-size: 21px; }
+#rss-dialog input { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 6px; }
+#rss-dialog div { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 16px; }
+#rss-dialog a { text-decoration: underline; }
+#rss-copy { background: var(--ink); color: white; border-radius: 7px; padding: 9px 12px; }
+@media (max-width: 680px) {
+  #rss-link, .masthead .brand { grid-column: 1; grid-row: 1; }
+  #rss-link { font-size: 12px; }
+}

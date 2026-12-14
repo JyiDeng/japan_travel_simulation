@@ -430,3 +430,25 @@ window.addEventListener("keydown", (event) => {
 window.addEventListener("hashchange", route);
 setStoryLanguage();
 route();
+
+const rssDialog = byId("rss-dialog");
+const rssUrl = byId("rss-url");
+const rssCopy = byId("rss-copy");
+byId("rss-link").addEventListener("click", event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !rssDialog.showModal) return;
+  event.preventDefault();
+  rssUrl.value = event.currentTarget.href;
+  rssCopy.textContent = "URL をコピー";
+  rssDialog.showModal();
+});
+rssUrl.addEventListener("click", () => rssUrl.select());
+rssCopy.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(rssUrl.value);
+    rssCopy.textContent = "コピーしました";
+  } catch {
+    rssUrl.focus();
+    rssUrl.select();
+    rssCopy.textContent = "手動でコピーしてください";
+  }
+});
