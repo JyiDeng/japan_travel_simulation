@@ -1,5 +1,66 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-15",
+    "place": "新世界・ジャンジャン横丁",
+    "caption": "青い看板を見上げて",
+    "alt": "ジャンジャン横丁の入り口で、みのりが足を止めて頭上の青い看板を見上げています。",
+    "tag": "#新世界さんぽ",
+    "author": "そらみみ",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Janjan-Yokocho_Shopping_Street_20190203.jpg",
+    "text_ja": "ジャンジャン横丁で、上を見ました。青い看板に絵がありました。おもしろくて、少し止まりました。",
+    "text_en": "I looked up in Janjan Alley. There was a picture on the blue sign, and I stopped for a closer look.",
+    "japanese_level": "N5",
+    "readings": {
+      "N4": {
+        "ja": "ジャンジャン横丁の入り口で、青い看板を見上げました。絵の中のキャラクターが楽器をひいています。何の楽器か気になって、少し立ち止まりました。",
+        "en": "I looked up at the blue sign at the entrance to Janjan Alley. The little character was playing something, so I stopped to see what instrument it was."
+      },
+      "N3": {
+        "ja": "ジャンジャン横丁の入り口で足を止めた。青い看板では、通天閣みたいなキャラクターが三味線を弾いている。横丁の「ジャンジャン」って、こんな音だったのかな。",
+        "en": "I stopped at the entrance to Janjan Alley. On the blue sign, a little character shaped like Tsutenkaku Tower is playing a shamisen. I wonder if that’s the sound the alley is named for."
+      },
+      "N2": {
+        "ja": "ジャンジャン横丁に入る手前で、青い看板に目が留まった。三味線を構えたキャラクターを見て、名前の「ジャンジャン」は楽器の音なのかも、と頭の中で鳴らしてみた。",
+        "en": "The blue sign caught my eye just before I went into Janjan Alley. I saw the little character holding a shamisen and tried to hear the ‘jan-jan’ in the name in my head."
+      },
+      "N1": {
+        "ja": "ジャンジャン横丁の入り口でふと見上げると、青い看板で通天閣の形をしたキャラクターが三味線を弾いていた。昔は客を呼ぶ三味線の音がこの路地に響いたそうだ。足を止めて、店先からどんなふうに聞こえたのか想像した。",
+        "en": "I glanced up at the entrance to Janjan Alley and spotted a little Tsutenkaku playing shamisen on the blue sign. Apparently, shopkeepers used to play to draw people in. I stood there wondering what it would’ve sounded like from the street."
+      }
+    },
+    "coordinates": [
+      34.650642,
+      135.506469
+    ],
+    "guide": [
+      {
+        "title_ja": "北口の青い看板と三味線",
+        "ja": "看板に描かれているのは、通天閣が三味線を弾くキャラクター、ジャンジャン来太郎。かつて客を呼び込む三味線の音がこの横丁の通称の由来といわれている。北口では看板の下から、細長いアーケードが南へ続く様子を見渡せる。",
+        "title_en": "The shamisen on the blue sign",
+        "en": "Look up at the north entrance for Janjan Raitaro, a little Tsutenkaku Tower playing a shamisen. The alley is said to take its nickname from the sound of shamisen players calling in customers. From under the sign you can see the narrow covered passage stretching south.",
+        "source": "https://osaka-info.jp/experience/ja/osaka/spot/331",
+        "source_name": "大阪観光局 OSAKA-INFO"
+      },
+      {
+        "title_ja": "揚げたての串カツを一本",
+        "ja": "新世界の串カツは、肉や野菜などを串に刺し、衣をつけて揚げたもの。ソースをみんなで使う店では、食べる前に一度だけつける。横丁には串カツ店のほか、立ち飲み屋やうどん店も並んでいる。",
+        "title_en": "Try a freshly fried skewer",
+        "en": "Shinsekai’s kushikatsu are battered, deep-fried skewers of things like meat and vegetables. If a shop serves a shared pot of sauce, dip once before taking a bite. The alley also has standing bars and udon shops.",
+        "source": "https://osaka-info.jp/spot/janjan-yokocho-alley/",
+        "source_name": "大阪観光局 OSAKA-INFO"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "大阪・新世界",
+      "lens": "横丁と串カツ"
+    },
+    "image": "assets/photos/2026-12-15-scene.jpg",
+    "thumb": "assets/photos/2026-12-15-scene-thumb.webp"
+  },
+  {
     "date": "2026-12-14",
     "place": "大阪木津卸売市場",
     "caption": "水たまりをひとまたぎ",
