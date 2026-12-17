@@ -1,5 +1,66 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-17",
+    "place": "四天王寺",
+    "caption": "石に書いてある字",
+    "alt": "四天王寺の石鳥居のそばで、みのりが眼鏡に手を添えて石に彫られた文字を見ています。",
+    "tag": "#天王寺さんぽ",
+    "author": "そらみみ",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stone_torii_of_Shitennoji_Temple.jpg",
+    "text_ja": "四天王寺へ行きました。大きな石に字がありました。めがねを直して、ゆっくり読みました。",
+    "text_en": "I went to Shitennoji and saw writing on a big stone pillar. I adjusted my glasses and read it slowly.",
+    "japanese_level": "N5",
+    "readings": {
+      "N4": {
+        "ja": "四天王寺の入り口に、字が書いてある大きな石がありました。めがねを直して読みました。いちばん下に「四天王寺」の字が見えました。",
+        "en": "There was a big stone pillar with writing at the entrance to Shitennoji. I nudged my glasses into place and read it. I could make out ‘Shitennoji’ at the bottom."
+      },
+      "N3": {
+        "ja": "石の鳥居をくぐる前に、右に立つ石柱が気になった。眼鏡を直して、知っている漢字を一文字ずつ拾っていった。",
+        "en": "Before I went through the stone gate, the pillar on the right caught my eye. I adjusted my glasses and picked out the kanji I knew, one by one."
+      },
+      "N2": {
+        "ja": "四天王寺の西門で、石柱に刻まれた文字を読みたくなって立ち止まった。眼鏡を掛け直し、上から順に追っていくと、最後に見覚えのある寺の名前が出てきた。",
+        "en": "I stopped at Shitennoji’s west entrance to read the inscription. I adjusted my glasses and worked my way down the pillar until I got to the temple’s name."
+      },
+      "N1": {
+        "ja": "石鳥居の手前で眼鏡を押し上げ、参道脇の石柱に刻まれた文字をたどった。初めは読めそうな字を拾っていただけだったが、末尾の「四天王寺」まで来ると、来る途中で地図を見ながら覚えた名前がすっと読めた。",
+        "en": "I pushed up my glasses and followed the inscription beside the temple path. At first I was just picking out characters I recognized. When I got to the bottom, I read ‘Shitennoji’ straight away. I’d learned the name looking at the map on the way over."
+      }
+    },
+    "coordinates": [
+      34.653794,
+      135.514939
+    ],
+    "guide": [
+      {
+        "title_ja": "西門の石鳥居を見上げる",
+        "ja": "四天王寺の西入口に立つ鳥居は1294年の建立。石の柱をつなぐ横材の一部には、木の芯を銅板で包んだものがある。少し離れて見ると、横材の中央に掛かる額と、その奥に立つ朱色の極楽門を一緒に見られる。",
+        "title_en": "Look up at the stone torii",
+        "en": "The torii at Shitennoji’s west entrance dates to 1294. Some of the crosspieces between the stone pillars are wooden at the core and sheathed in copper. Step back to see the plaque at the center and the red Gokurakumon gate beyond it.",
+        "source": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673993/12.pdf",
+        "source_name": "大阪市教育委員会"
+      },
+      {
+        "title_ja": "天王寺かぶらの浅漬け",
+        "ja": "天王寺かぶらは、この辺りが発祥とされるなにわの伝統野菜。根を薄く切り、刻んだ葉と一緒に塩で漬けると、白いかぶと青い葉の食感を一口で楽しめる。四天王寺の参道を歩いたら、漬物屋で地元のかぶを探してみたい。",
+        "title_en": "Lightly pickled Tennoji turnip",
+        "en": "Tennoji turnip is a traditional Osaka vegetable thought to come from this area. Slice the white root and pickle it lightly with its chopped leaves to taste both textures in one bite. The pickle shops on the temple approach are a place to look for it.",
+        "source": "https://www.pref.osaka.lg.jp/documents/24544/dentoyasairesipi.pdf#page=10",
+        "source_name": "大阪府 なにわの伝統野菜レシピ集"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "大阪・天王寺",
+      "lens": "石の鳥居と境内"
+    },
+    "image": "assets/photos/2026-12-17-scene.jpg",
+    "thumb": "assets/photos/2026-12-17-scene-thumb.webp"
+  },
+  {
     "date": "2026-12-16",
     "place": "天王寺公園・慶沢園",
     "caption": "池をノートに",
