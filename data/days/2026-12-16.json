@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-16",
+  "place_id": "osaka-keitakuen",
+  "place": "天王寺公園・慶沢園",
+  "caption": "池をノートに",
+  "alt": "慶沢園の四阿で、みのりが池を前に座り、開いたノートに絵を描いています。",
+  "source": "https://commons.wikimedia.org/wiki/File:A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg",
+  "author": "Laitche",
+  "license": "CC BY-SA 3.0",
+  "from_place_id": "osaka-janjan-yokocho",
+  "distance_km": 0.63,
+  "route": "ジャンジャン横丁の北口から天王寺公園へ歩き、慶沢園の園路を通って池のそばの四阿へ",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.650642%2C135.506469%3B34.649289%2C135.511501",
+  "coordinates": [
+    34.649289,
+    135.511501
+  ],
+  "action": "四阿の陰に腰掛け、池に面して、膝の上に開いたノートに鉛筆で庭の絵を描く。",
+  "outfit": "olive-ribbed-plaid",
+  "expression": "serene",
+  "tag": "#庭さんぽ",
+  "japanese_level": "N5",
+  "text_ja": "池のそばにすわりました。ノートに池と木の絵をかきました。ここはしずかでした。",
+  "text_en": "I sat by the pond and sketched it and the trees in my notebook. It was quiet here.",
+  "readings": {
+    "N4": {
+      "ja": "慶沢園の池のそばで休みました。屋根の下から見ると、池の向こうに木がよく見えました。ノートを開いて、少し絵をかきました。",
+      "en": "I took a break by the pond at Keitakuen. I could see the trees across the water from under the roof, so I opened my notebook and drew for a bit."
+    },
+    "N3": {
+      "ja": "慶沢園の休憩所で、池を眺めながら絵を描いた。どの木から始めようか迷ったので、先に池のふちを一本の線で描いてみた。",
+      "en": "I sketched the pond from the shelter at Keitakuen. I couldn’t pick a tree to start with, so I drew one line for the edge of the water first."
+    },
+    "N2": {
+      "ja": "休憩所の窓枠で区切られた景色を眺めていたら、池の向こうの木を描きたくなった。膝の上でノートを開き、まずいちばん低く伸びた枝を鉛筆でなぞった。",
+      "en": "Looking out through the wooden frames made me want to draw the trees across the pond. I opened my notebook on my lap and started with the lowest branch."
+    },
+    "N1": {
+      "ja": "慶沢園の四阿に腰を下ろすと、暗い柱の間から池と松が見えた。枝を一本ずつ写しているうちに、窓から眺めるだけでは気づかなかった、幹から水面へ向かう枝の曲がり方が見えてきた。",
+      "en": "I sat down in the pavilion and looked out at the pond and pines between the dark posts. Sketching one branch at a time, I started to notice how the branches curved from the trunk toward the water."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "四阿の横から池を眺める",
+      "ja": "慶沢園では池のまわりを歩きながら、松や石を違う角度から眺められる。窓のある四阿で休んだら、横の飛び石にも目を向けてみよう。小島へ続く沢渡に、臼に似た形の石が使われている。写真の背景は2013年に撮影された。",
+      "title_en": "A pond view from the pavilion",
+      "en": "The path around Keitakuen’s pond gives you several angles on the pines and rocks. Take a break in the pavilion, then look at the stepping stones beside it. One on the way to the little island is shaped like a mortar. The background photo was taken in 2013.",
+      "source": "https://www.keitakuen-garden.jp/main-spot",
+      "source_name": "慶沢園公式サイト"
+    },
+    {
+      "title_ja": "天王寺で釣鐘まんじゅう",
+      "ja": "釣鐘まんじゅうは四天王寺の大きな鐘にちなんだお菓子。カステラ生地の中に、なめらかなこしあんが入っている。庭園を出たら、天王寺公園のてんしばにある産直市場でも探せる。",
+      "title_en": "A bell-shaped sweet in Tennoji",
+      "en": "Tsurigane manju are shaped like the big bell at Shitennoji Temple. The soft castella sponge hides a smooth red bean filling. After the garden, look for them at the produce shop in Tenshiba, inside Tennoji Park.",
+      "source": "https://tsuriganeya.jp/company/",
+      "source_name": "総本家釣鐘屋"
+    }
+  ],
+  "scene": {
+    "crop_y": 0.77,
+    "context": [
+      0,
+      56,
+      1024,
+      1080
+    ],
+    "edit": [
+      10,
+      535,
+      489,
+      1024
+    ],
+    "feather": 8
+  },
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・天王寺",
+    "lens": "池と庭園"
+  },
+  "original_hash": "a50185be5153a62d3e567eb186a7aa44dd84f9a7f7a97c69eb013c586f02c638"
+}
