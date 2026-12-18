@@ -1,5 +1,66 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-18",
+    "place": "生野・御幸通商店街",
+    "caption": "どのキムチにしよう？",
+    "alt": "大阪コリアタウンのキムチ店で、みのりが小銭入れを開き、銀色のトレーに並ぶキムチを見ています。",
+    "tag": "#生野さんぽ",
+    "author": "Naokijp",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Ikuno_Korea_Town_002.jpg",
+    "text_ja": "生野でキムチの店に行きました。キムチがたくさんありました。さいふを開けました。どれを買いましょうか。",
+    "text_en": "Went to a kimchi shop in Ikuno today. So much kimchi! Wallet’s open. Which one should I get?",
+    "japanese_level": "N5",
+    "readings": {
+      "N4": {
+        "ja": "生野の店にいろいろなキムチが並んでいました。さいふを開けてから、どれを買うか迷いました。",
+        "en": "The shop in Ikuno had all kinds of kimchi lined up. I opened my wallet and then realized I had no idea which one to get."
+      },
+      "N3": {
+        "ja": "御幸通のキムチ屋で小銭入れを開いた。赤いキムチが何種類も並んでいて、トレーを見比べるうちに、どれにするか分からなくなった。",
+        "en": "I opened my coin purse at a kimchi shop on Miyuki-dori. So many trays of red kimchi. The more I looked, the harder it got to choose."
+      },
+      "N2": {
+        "ja": "御幸通の店先で小銭入れを開いた。買うものはすぐに決まると思っていたけれど、葉っぱのキムチの隣に角切りのキムチまで並んでいて、つい見入ってしまった。",
+        "en": "I opened my coin purse at a shop on Miyuki-dori, thinking this would be a quick pick. Then I saw the trays of leafy kimchi and the diced kind next to them and just kept looking."
+      },
+      "N1": {
+        "ja": "御幸通のキムチ屋で小銭入れを開いたまま、銀色のトレーを端から目でたどった。葉ものにするか、歯ごたえのありそうな角切りにするか。店の人が手際よく盛りつけるのを横目に、私はまだ最初の一品を選べずにいた。",
+        "en": "Coin purse open, I looked down the row of silver trays at a kimchi shop on Miyuki-dori. Leafy kimchi or those crunchy-looking cubes? The shopkeeper was already scooping away while I was still trying to pick my first one."
+      }
+    },
+    "coordinates": [
+      34.6609,
+      135.5348
+    ],
+    "guide": [
+      {
+        "title_ja": "昔の市場の写真を見る",
+        "ja": "御幸通から一条通りを北へ約50メートル入ると、大阪コリアタウン歴史資料館がある。常設展では、1960年代の朝鮮市場の写真や、路地にあった市場が表通りへ広がっていった経緯を見られる。",
+        "title_en": "See the market in the 1960s",
+        "en": "Turn north off Miyuki-dori onto Ichijo-dori and walk about 50 metres to the Osaka Korea Town History Museum. Its permanent exhibit has photos of the Korean market in the 1960s and shows how it grew from the back lanes onto the main street.",
+        "source": "https://oktmuseum.or.jp/wp-content/themes/teasersite/assets/pdf/flyer230429.pdf#page=2",
+        "source_name": "大阪コリアタウン歴史資料館"
+      },
+      {
+        "title_ja": "山芋のキムチ",
+        "ja": "桃谷の北田商店には、白菜だけでなく山芋を使ったキムチもある。シャキッとした歯ごたえと山芋のねばりに、ヤンニョンの辛みが合う。",
+        "title_en": "Try mountain yam kimchi",
+        "en": "Kitada Shoten in Momodani sells mountain yam kimchi alongside the familiar napa cabbage kind. The yam is crisp and a little slippery, with a kick from the chili seasoning.",
+        "source": "https://www.kitada-kimchi.com/?pid=61104371",
+        "source_name": "北田商店"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "大阪・生野",
+      "lens": "食と移住の歴史"
+    },
+    "image": "assets/photos/2026-12-18-scene.jpg",
+    "thumb": "assets/photos/2026-12-18-scene-thumb.webp"
+  },
+  {
     "date": "2026-12-17",
     "place": "四天王寺",
     "caption": "石に書いてある字",
