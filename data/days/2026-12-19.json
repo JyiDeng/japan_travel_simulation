@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "place_id": "osaka-hachikenyahama",
+  "place": "天満橋・八軒家浜船着場",
+  "caption": "川にうつる光",
+  "alt": "八軒家浜の遊歩道で、みのりが両手を口元に寄せ、川に映る橋の明かりを見ています。",
+  "source": "https://commons.wikimedia.org/wiki/File:Chuo_Ward%2C_Osaka%2C_Osaka_Prefecture%2C_Japan_-_panoramio_%281%29.jpg",
+  "author": "Nagono",
+  "license": "CC BY-SA 3.0",
+  "coordinates": [
+    34.690518,
+    135.516456
+  ],
+  "from_place_id": "osaka-ikuno-miyukidori",
+  "distance_km": 5.3,
+  "route": "御幸通商店街から谷町六丁目まで約3.2キロ歩き、Osaka Metro谷町線で天満橋へ1.9キロ。駅から八軒家浜の遊歩道まで約170メートル歩く。",
+  "route_source": "https://www.jorudan.co.jp/norikae/route/%E8%B0%B7%E7%94%BA%E5%85%AD%E4%B8%81%E7%9B%AE_%E5%A4%A9%E6%BA%80%E6%A9%8B.html",
+  "action": "川沿いの柵の手前で背筋を伸ばして立ち止まる。冷えた両手を口元に寄せ、橋の明かりが水に映るのを見る。",
+  "outfit": "charcoal-coat-checkered-hat",
+  "expression": "serene",
+  "tag": "#大川の夜",
+  "japanese_level": "N5",
+  "text_ja": "夜、川のそばを歩きました。手がとても冷たかったです。橋の光が水の上に見えました。きれいでした。",
+  "text_en": "Went for a walk by the river tonight. My hands were freezing. The bridge lights looked so pretty on the water.",
+  "readings": {
+    "N4": {
+      "ja": "八軒家浜で手が冷たくなって、両手を口の近くに持ってきました。橋の光が水に映っていたので、少し立ち止まって見ました。",
+      "en": "My hands got cold at Hachikenyahama, so I held them close to my mouth. Then I stopped for a bit to watch the bridge lights on the water."
+    },
+    "N3": {
+      "ja": "八軒家浜で冷えた手に息を吹きかけながら、川に映る橋の明かりを眺めた。水が動くたびに、黄色い光もゆれていた。",
+      "en": "I breathed into my hands to warm them up at Hachikenyahama and watched the bridge lights on the river. Every little ripple made the yellow light move."
+    },
+    "N2": {
+      "ja": "手が冷えきっていたので、口元に寄せて息を吹きかけた。橋の下から伸びる光が波に合わせて細かくゆれるのを見ていたら、もう少しここにいたくなった。",
+      "en": "My hands were so cold I held them up to my mouth and blew on them. I watched the light from under the bridge shiver with the ripples and decided to stay a little longer."
+    },
+    "N1": {
+      "ja": "指先が冷えて、両手を口元に寄せたまま、八軒家浜の柵の手前で足を止めた。橋の明かりが水の上で細く伸びては途切れる。その繰り返しを見ているうちに、帰りの電車を一本遅らせてもいい気がしてきた。",
+      "en": "My fingertips were freezing, so I stopped by the railing at Hachikenyahama with my hands cupped near my mouth. The bridge lights stretched out across the water, broke up, then came together again. I figured I could catch the next train home."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "船着場の石灯籠",
+      "ja": "八軒家浜の遊歩道には、昔の図面をもとに復元した石灯籠が立つ。地元の町人が、夜に船を乗り降りする人のために設けた明かりだ。遊歩道を歩きながら探してみたい。",
+      "title_en": "Look for the stone lantern",
+      "en": "The stone lantern on the Hachikenyahama promenade was rebuilt from an old drawing. Local townspeople originally put up a lantern here to help passengers get on and off boats safely after dark. Look for it as you walk past the docks.",
+      "source": "https://osakamania.jp/mania/night-view/",
+      "source_name": "Osaka Metro オオサカマニア"
+    },
+    {
+      "title_ja": "まぐろをまぶした昆布",
+      "ja": "天満橋駅の向かいにある永田屋昆布の「黒潮」は、北海道道南の肉厚な真昆布を直火で炊き、鹿児島産のまぐろ節を使ったでんぶをまぶした品。温かいご飯にのせたり、お茶漬けにしたりして食べられる。",
+      "title_en": "Kelp with flaked tuna",
+      "en": "Nagataya Konbu, across from Temmabashi Station, makes a kelp dish called Kuroshio. They simmer thick kelp from southern Hokkaido over direct heat and coat it with fine flakes made from dried tuna from Kagoshima. Try it on hot rice or in ochazuke, rice with tea poured over it.",
+      "source": "https://www.nagatayakonbu.jp/",
+      "source_name": "永田屋昆布本店"
+    }
+  ],
+  "scene": {
+    "crop_y": 0.8,
+    "context": [
+      0,
+      56,
+      1024,
+      1080
+    ],
+    "edit": [
+      98,
+      415,
+      354,
+      950
+    ],
+    "feather": 6
+  },
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・天満橋",
+    "lens": "船着場と川の交通"
+  },
+  "original_hash": "8a286f33ea7f9b2a8897950fb6485b038602700cffd77ca5c853d6d967ed80aa"
+}
