@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-20",
+  "place_id": "osaka-sakuranomiya-riverside",
+  "place": "毛馬桜之宮公園・桜ノ宮側",
+  "caption": "砂浜に小さな鳥",
+  "alt": "毛馬桜之宮公園の砂浜を、茶色いコートを着たみのりが歩きながら、水際に集まる小さな鳥を見ています。",
+  "source": "https://www.flickr.com/photos/m-louis/53509845968/",
+  "author": "m-louis .®",
+  "license": "CC BY-SA 2.0",
+  "coordinates": [
+    34.70215,
+    135.52142
+  ],
+  "from_place_id": "osaka-hachikenyahama",
+  "distance_km": 2.0,
+  "route": "八軒家浜から天満橋を渡り、川沿いに歩く。桜宮橋で東岸に渡り、遊歩道を北へ進んで桜ノ宮ビーチへ。",
+  "route_source": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=34.690518%2C135.516456%3B34.691139%2C135.517444%3B34.697573%2C135.522790%3B34.70215%2C135.52142",
+  "action": "砂浜の乾いたところをゆっくり歩く。足を進めながら、水際に集まる小さな鳥の方へ顔を向ける。",
+  "outfit": "camel-coat-cuffed-jeans",
+  "expression": "curious",
+  "tag": "#桜ノ宮さんぽ",
+  "japanese_level": "N5",
+  "text_ja": "川のそばを歩きました。砂の上に小さい鳥がいました。鳥を見ながら、ゆっくり歩きました。",
+  "text_en": "Went for a walk by the river. There were little birds on the sand, so I slowed down to watch.",
+  "readings": {
+    "N4": {
+      "ja": "桜ノ宮で砂浜を歩いていると、水の近くに小さい鳥が何羽もいました。鳥が逃げないように、少し離れて歩きました。",
+      "en": "I spotted a bunch of little birds near the water at Sakuranomiya Beach. I kept a bit of distance so I wouldn’t scare them off."
+    },
+    "N3": {
+      "ja": "桜ノ宮の砂浜を歩いていたら、水際に小さな鳥が集まっていた。鳥のそばを通らないように、乾いた砂の方をゆっくり歩いた。",
+      "en": "A little flock had gathered at the water’s edge at Sakuranomiya Beach. I took the long way round across the dry sand to give them some space."
+    },
+    "N2": {
+      "ja": "桜ノ宮の砂浜で、波が引いたばかりのところに鳥が集まっていた。追い立てないよう足を緩めて歩いたら、遠くに雲のかかった山まで見えた。",
+      "en": "A flock was hanging out on the wet sand at Sakuranomiya Beach. I slowed down so I wouldn’t startle them, then looked up and saw clouds on the distant mountain."
+    },
+    "N1": {
+      "ja": "桜ノ宮の砂浜を歩いていると、色の濃い湿った砂に、小さな鳥が点々と集まっていた。驚かせないよう乾いた方へ少し回り込み、そのまま歩幅を緩めた。水際を横目に歩いていたら、ビルの向こうで生駒山に雲がかかっているのが見えた。",
+      "en": "I was walking along Sakuranomiya Beach when I noticed a little flock scattered across the dark, wet sand. I slowed right down and curved inland to give them room. When I looked up past the buildings, there was Mount Ikoma with clouds hanging over it."
+    }
+  },
+  "guide": [
+    {
+      "title_ja": "かつての貯木場にできた砂浜",
+      "ja": "大川の東岸にある桜ノ宮ビーチは、かつて木材を置いていた場所に淀川の砂を運んで造った。岸に沿って約140メートル続く。遊歩道から見ると、淡い砂と水で濃くなった砂の境目が分かりやすい。",
+      "title_en": "A river beach on a former timber yard",
+      "en": "Sakuranomiya Beach was built on a former timber storage site using sand from the Yodo River. It runs along roughly 140 metres of the east bank. From the promenade, look for the line where the pale, dry sand meets the darker wet sand.",
+      "source": "https://www.pref.osaka.lg.jp/o130350/nishiosaka/shore/shore-oriver.html",
+      "source_name": "大阪府 大阪ふれあいの水辺"
+    },
+    {
+      "title_ja": "都島の蕪村もなか",
+      "ja": "都島の和菓子店・冨久屋には、近くの毛馬で生まれた俳人の与謝蕪村にちなんだ「蕪村もなか」がある。かぶの形をした薄い皮の中に、あんとやわらかい求肥が入っている。",
+      "title_en": "Buson monaka in Miyakojima",
+      "en": "Fukuya in Miyakojima makes a sweet named after the haiku poet Yosa Buson, who was born in nearby Kema. The thin, turnip-shaped wafers hold sweet bean paste and a soft piece of chewy rice dough.",
+      "source": "https://osakapoint.com/shop/shop-list/2243/",
+      "source_name": "Osaka Metro 冨久屋都島本店紹介"
+    }
+  ],
+  "scene": {
+    "crop_y": 1,
+    "context": [
+      50,
+      568,
+      562,
+      1080
+    ],
+    "edit": [
+      86,
+      341,
+      158,
+      432
+    ],
+    "feather": 5
+  },
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "大阪・大川",
+    "lens": "川辺の自然"
+  },
+  "original_hash": "bbae230aa75aa0f9fe098b03012064594a29e46de7adf1278af72c8f5f4d87e9"
+}
