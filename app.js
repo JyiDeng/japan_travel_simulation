@@ -91,7 +91,7 @@ function showTranslation(visible) {
   setJapanese(translationToggle, visible ? label("英訳を閉じる", "收起英译") : label("英訳を見る", "查看英译"));
 }
 
-function showReading(day) {
+function showReading(day, preference = readingPreference) {
   const readings = { ...day.readings };
   const authorLevel = day[levelField];
   const baseText = day["text_" + nativeLanguage];
@@ -99,7 +99,7 @@ function showReading(day) {
     readings[authorLevel || levels[0]] = { [nativeLanguage]: baseText, en: day.text_en };
   }
   const options = levels.filter(level => readings[level]);
-  const level = options.includes(readingPreference) ? readingPreference : authorLevel || options[0];
+  const level = options.includes(preference) ? preference : authorLevel || options[0];
   readingLevel.replaceChildren(...options.map(value => new Option(value, value)));
   readingLevel.value = level || "";
   readingLevel.hidden = options.length < 2;
@@ -127,7 +127,7 @@ function dateKey(year, month, day) {
 }
 
 function markView(view) {
-  for (const name of ["feed", "about", "calendar", "map"]) {
+  for (const name of ["feed", "about", "calendar", "map", "words"]) {
     byId(name).hidden = view !== name;
     const tab = byId(name + "-tab");
     if (view === name) tab.setAttribute("aria-current", "page");
@@ -363,8 +363,11 @@ showSample("N5");
 
 function route() {
   if (guideDialog.open) guideDialog.close();
-  const [view, requested] = location.hash.slice(1).split("/");
-  if (view === "about") {
+  const [view, requested, section] = location.hash.slice(1).split("/");
+  if (view === "words") {
+    markView("words");
+    showWords(entries);
+  } else if (view === "about") {
     markView("about");
     byId("about").scrollTop = 0;
   } else if (view === "calendar") {
@@ -373,7 +376,17 @@ function route() {
     showMap(requested);
   } else {
     const day = entriesByDate.get(requested) || entries[0];
-    if (day) showDay(day);
+    if (day) {
+      showDay(day);
+      if (levels.includes(section)) showReading(day, section);
+      if (/^(guide|title)\d+$/.test(section)) {
+        const index = Number(section.slice(5));
+        if (day.guide?.[index]) {
+          openGuide(day);
+          byId("guide-sections").children[index].scrollIntoView({block:"nearest"});
+        }
+      }
+    }
     else showMonth(currentMonth);
   }
 }

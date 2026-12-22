@@ -22,6 +22,7 @@ from urllib.parse import urlsplit
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 from route_plan import diary_today, planned_stop
 from furigana import validate_furigana
+from vocabulary import vocabulary
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -237,6 +238,7 @@ def public_entry(day):
     stem = photo_stem(day)
     entry["image"] = f'assets/photos/{stem}.jpg'
     entry["thumb"] = f'assets/photos/{stem}-thumb.webp'
+    entry["vocabulary"] = vocabulary(day)
     return entry
 
 
@@ -360,6 +362,7 @@ def publish(day, original, edited, history, replace=False):
     choices = [tag for tag in TAGS if not earlier or tag != earlier[-1]["tag"]]
     day["tag"] = day.get("tag") or random.Random(key + ":tag").choice(choices)
     validate_furigana(day)
+    vocabulary(day)
     photo = render_photo(day, original, edited)
     stem = photo_stem(day)
     write_image(PHOTO / f"{stem}.jpg", photo, "JPEG", quality=93, subsampling=0, optimize=True)

@@ -7,12 +7,13 @@
   <title>旅のアルバム</title>
   <link rel="alternate" type="application/rss+xml" title="旅のアルバム · みのり" href="feed.xml">
   <link rel="stylesheet" href="assets/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20261222-2">
-  <script defer src="data/entries.js?v=20261222-1"></script>
+  <link rel="stylesheet" href="styles.css?v=20261222-3">
+  <script defer src="data/entries.js?v=20261222-3"></script>
   <script defer src="assets/leaflet/leaflet.js"></script>
   <script defer src="map.js"></script>
-  <script defer src="furigana.js?v=20261222-1"></script>
-  <script defer src="app.js?v=20261222-1"></script>
+  <script defer src="furigana.js?v=20261222-3"></script>
+  <script defer src="vocabulary.js?v=20261222-3"></script>
+  <script defer src="app.js?v=20261222-3"></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -36,6 +37,7 @@
       <nav class="tabs" aria-label="アルバムの表示" data-zh-label="相册视图">
         <a id="feed-tab" href="#day"><svg class="icon"><use href="#i-photo"/></svg><span data-zh="照片">写真</span></a>
         <a id="about-tab" href="#about"><svg class="icon" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg><span>この旅について</span></a>
+        <a id="words-tab" href="#words"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>単語帳</span></a>
         <a id="calendar-tab" href="#calendar"><svg class="icon"><use href="#i-calendar"/></svg><span data-zh="月历">カレンダー</span></a>
         <a id="map-tab" href="#map"><svg class="icon"><use href="#i-map"/></svg><span data-zh="地图">地図</span></a>
       </nav>
@@ -52,6 +54,24 @@
       <div><button id="rss-copy" type="button" aria-live="polite">URL をコピー</button><a href="feed.xml">RSS を開く ↗</a></div>
     </dialog>
 
+    <main id="words" hidden>
+      <header class="word-head">
+        <h1>旅の単語帳</h1>
+        <output id="word-count" aria-live="polite"></output>
+        <input type="search" id="word-search" aria-label="ことばをさがす" placeholder="ことば・よみかた">
+        <select id="word-level" aria-label="レベル">
+          <option value="">すべて</option>
+          <option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option>
+          <option value="guide">メモ</option>
+        </select>
+      </header>
+      <div id="word-groups" role="group" aria-label="ことばのしゅるい"></div>
+      <div class="word-panels">
+        <div id="word-list" aria-label="ことば"></div>
+        <section id="word-examples" aria-live="polite"></section>
+      </div>
+    </main>
+
     <main id="about" class="about" hidden>
       <div class="about-page">
         <section class="intro">
@@ -66,7 +86,7 @@
             <p>一日一枚、旅の写真に短い日記を添えています。地図を開くと、私がどこを歩いてきたか分かります。</p>
             <dl>
               <dt>めがね</dt><dd>右 −4.25 D、左 −4.75 D。朝はスマホのカメラを使ってめがねを探します。</dd>
-              <dt>赤い手帳</dt><dd>初めて聞いた大阪弁と、次に食べたいものを書きます。食べ物のページだけ、もう二冊目です。</dd>
+              <dt>赤い手帳</dt><dd>初めて聞いたことばと、次に食べたいものを書きます。食べ物のページだけ、もう二冊目です。</dd>
               <dt>弱点</dt><dd>焼きたての看板。電車を一本逃したことがあります。</dd>
             </dl>
           </div>

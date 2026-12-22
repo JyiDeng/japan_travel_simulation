@@ -440,3 +440,55 @@ rt { font: 500 .56em/1.1 var(--sans); letter-spacing: 0; }
 @media (min-width: 601px) and (max-width: 680px) and (min-height: 451px) {
   .post { width: calc(100% - 104px); }
 }
+
+#words {
+  display: grid; grid-template-rows: auto auto minmax(0, 1fr);
+  width: min(1080px, 96%); min-height: 0; margin: 0 auto;
+  padding-block: clamp(12px, 3vh, 32px); gap: 16px;
+}
+.word-head, #word-groups, #word-groups button, #word-list button { display: flex; align-items: center; gap: 9px; }
+.word-head h1 { margin: 0; font-size: 23px; }
+.word-head input, .word-head select {
+  font: inherit; color: inherit; background: white; min-width: 0; padding: 9px;
+  border: 1px solid var(--line); border-radius: 8px;
+}
+.word-head input { margin-left: auto; width: min(34%, 270px); }
+#word-groups { flex-wrap: wrap; gap: 5px; }
+#word-groups button { padding: 8px 11px; border-radius: 8px; font-size: 13px; }
+#words small, #word-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+#word-groups button:hover, #word-list button:hover { background: var(--hover); }
+#word-groups button[aria-pressed=true] { background: var(--ink); color: white; }
+#word-groups button[aria-pressed=true] small { color: #ddd; }
+.word-panels { display: grid; grid-template-columns: 34% minmax(0,1fr); min-height: 0; border: 1px solid var(--line); border-radius: 12px; }
+#word-list, #word-examples { min-height: 0; overflow: auto; overscroll-behavior: contain; }
+#word-list { padding: 6px; border-right: 1px solid var(--line); }
+#word-list button { justify-content: space-between; width: 100%; padding: 11px 14px; border-radius: 7px; }
+#word-list button[aria-pressed=true] { background: #eef3f9; color: #214a79; }
+#word-list strong { font-size: 16px; font-weight: 550; }
+#word-examples { padding: clamp(16px, 3vw, 36px); }
+#word-examples h2 { margin: 14px 0 18px; font-size: 28px; }
+#word-examples article { border-top: 1px solid var(--line); padding: 16px 0; }
+#word-examples article a { font-size: 13px; color: #325c89; }
+#word-examples article a:hover { text-decoration: underline; }
+#word-examples p { margin: 9px 0; font-size: 16px; line-height: 2; }
+#word-examples p:lang(en) { font-size: 14px; line-height: 1.55; color: var(--muted); }
+#word-examples :is(mark,.matched) { color: #174f8d; background: #e7f1ff; font-weight: 650; }
+@media (max-width: 1050px) {
+  .tabs a { padding-inline: 5px; }
+  .tabs .icon { display: none; }
+}
+@media (max-width: 760px) {
+  .tabs { font-size: 12px; gap: 0; }
+  .tabs a { padding-inline: 3px; }
+  #words { padding: 10px 4px; gap: 8px; }
+  .word-head h1 { font-size: 17px; white-space: nowrap; }
+  .word-head { gap: 5px; }
+  .word-head :is(input,select) { padding: 6px; font-size: 12px; }
+  #word-groups { flex-wrap: nowrap; overflow-x: auto; }
+  #word-groups button { flex: none; }
+  .word-panels { grid-template-columns: 38% minmax(0,1fr); }
+  #word-list button { padding: 9px 5px; display: grid; text-align: left; overflow-wrap: anywhere; }
+  #word-list strong, #word-examples p { font-size: 14px; }
+  #word-examples { padding: 12px; }
+  #word-examples h2 { font-size: 21px; }
+}

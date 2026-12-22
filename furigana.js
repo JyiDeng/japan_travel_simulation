@@ -2,6 +2,7 @@
 
 const setJapanese = (() => {
   const labels = [
+    "単語帳《たんごちょう》", "旅《たび》の単語帳《たんごちょう》",
     "旅《たび》のアルバム",
     "写真《しゃしん》",
     "この旅《たび》について",
@@ -15,7 +16,7 @@ const setJapanese = (() => {
     "一日一枚《いちにちいちまい》、旅《たび》の写真《しゃしん》に短《みじか》い日記《にっき》を添《そ》えています。地図《ちず》を開《ひら》くと、私《わたし》がどこを歩《ある》いてきたか分《わ》かります。",
     "右《みぎ》 −4.25 D、左《ひだり》 −4.75 D。朝《あさ》はスマホのカメラを使《つか》ってめがねを探《さが》します。",
     "赤《あか》い手帳《てちょう》",
-    "初《はじ》めて聞《き》いた大阪弁《おおさかべん》と、次《つぎ》に食《た》べたいものを書《か》きます。食《た》べ物《もの》のページだけ、もう二冊目《にさつめ》です。",
+    "初《はじ》めて聞《き》いたことばと、次《つぎ》に食《た》べたいものを書《か》きます。食《た》べ物《もの》のページだけ、もう二冊目《にさつめ》です。",
     "弱点《じゃくてん》",
     "焼《や》きたての看板《かんばん》。電車《でんしゃ》を一本《いっぽん》逃《のが》したことがあります。",
     "日本語《にほんご》で読《よ》んでみよう",
@@ -86,11 +87,11 @@ const setJapanese = (() => {
     return ui.has(base) ? ui.get(base) + text.slice(base.length) : text;
   }
 
-  function render(node, day) {
+  function render(node, day, annotated) {
     const raw = node.data;
     const text = raw.trim();
     if (!/\p{Script=Han}/u.test(text)) return;
-    const line = raw.replace(text, () => marked(text, day));
+    const line = raw.replace(text, () => annotated || marked(text, day));
     const fragment = document.createDocumentFragment();
     let offset = 0;
     for (const match of line.matchAll(/((?<!\d)(?:[1-9]|10|14|20|24)日|[\p{Script=Han}々〇]+)《([ぁ-ゖー]+)》/gu)) {
@@ -126,8 +127,8 @@ const setJapanese = (() => {
     toggle(enabled);
     try { localStorage.setItem(key, enabled ? "on" : "off"); } catch {}
   }));
-  return (element, value, day) => {
+  return (element, value, day, annotated) => {
     element.textContent = value;
-    if (element.firstChild) render(element.firstChild, day);
+    if (element.firstChild) render(element.firstChild, day, annotated);
   };
 })();
