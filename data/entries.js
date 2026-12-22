@@ -1,5 +1,426 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-22",
+    "place": "大阪天満宮",
+    "caption": "門の上に何がある？",
+    "alt": "大阪天満宮の表大門へ向かうみのりが、茶色のコートに白いマフラーを巻き、歩きながらしめ縄を見上げています。",
+    "tag": "#大阪天満宮",
+    "author": "Yanajin33",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%94saka-ten%27man-g%C3%BB_Shint%C3%B4_Shrine_-_Entrance.jpg",
+    "text_ja": "大阪天満宮へ行きました。大きい門がありました。上を見ました。わあ、太いなわですね！",
+    "text_en": "Went to Osaka Tenmangu. Looked up at the big gate and wow, that rope is thick!",
+    "japanese_level": "N5",
+    "furigana": [
+      "大阪《おおさか》天満宮《てんまんぐう》",
+      "門《もん》の上《うえ》に何《なに》がある？",
+      "#大阪《おおさか》天満宮《てんまんぐう》",
+      "大阪《おおさか》天満宮《てんまんぐう》へ行《い》きました。大《おお》きい門《もん》がありました。上《うえ》を見《み》ました。わあ、太《ふと》いなわですね！",
+      "関西《かんさい》 / 大阪《おおさか》・天満《てんま》",
+      "参道《さんどう》と天満宮《てんまんぐう》",
+      "大阪《おおさか》天満宮《てんまんぐう》の門《もん》まで歩《ある》きながら、上《うえ》を見《み》ました。なわは私《わたし》の腕《うで》よりずっと太《ふと》かったです。",
+      "ピンクの旗《はた》の横《よこ》を通《とお》って、大阪《おおさか》天満宮《てんまんぐう》の門《もん》を見上《みあ》げた。あんなに太《ふと》いしめ縄《なわ》、どうやって作《つく》るんだろう。",
+      "大阪《おおさか》天満宮《てんまんぐう》の門《もん》に近《ちか》づくにつれて、しめ縄《なわ》の太《ふと》さに目《め》を奪《うば》われた。あれを持《も》ち上《あ》げるのに、何人《なんにん》いるんだろう。",
+      "遠《とお》くからは屋根《やね》の反《そ》りが目《め》を引《ひ》いたのに、大阪《おおさか》天満宮《てんまんぐう》の門《もん》まで来《く》ると、しめ縄《なわ》をどうやってあの高《たか》さまで引《ひ》き上《あ》げたのかが気《き》になって、つい歩《あゆ》みが遅《おそ》くなった。",
+      "門《もん》の天井《てんじょう》に十二支《じゅうにし》",
+      "大阪《おおさか》天満宮《てんまんぐう》の南《みなみ》にある表大門《おもてだいもん》では、しめ縄《なわ》の下《した》まで進《すす》んでから、もう一度《いちど》上《うえ》を見《み》てみよう。天井《てんじょう》には、十二支《じゅうにし》で方角《ほうがく》を示《しめ》す丸《まる》い方位盤《ほういばん》がある。自分《じぶん》の干支《えと》はどこかな。",
+      "OSAKA-INFO 大阪《おおさか》天満宮《てんまんぐう》",
+      "中村屋《なかむらや》のコロッケ",
+      "南森町駅《みなみもりまちえき》から天神橋筋《てんじんばしすじ》商店街《しょうてんがい》を南《みなみ》へ入《はい》ってすぐ、右手《みぎて》に中村屋《なかむらや》がある。コロッケはほんのり甘《あま》く、揚《あ》げたてはほくほく。帰《かえ》りに一《ひと》つ買《か》って、まずはソースをつけずに食《た》べてみたい。",
+      "中村屋《なかむらや》"
+    ],
+    "readings": {
+      "N4": {
+        "ja": "大阪天満宮の門まで歩きながら、上を見ました。なわは私の腕よりずっと太かったです。",
+        "en": "Looked up on my way to the gate at Osaka Tenmangu. That rope was way thicker than my arm."
+      },
+      "N3": {
+        "ja": "ピンクの旗の横を通って、大阪天満宮の門を見上げた。あんなに太いしめ縄、どうやって作るんだろう。",
+        "en": "Walked past the pink banners and looked up at the gate at Osaka Tenmangu. How do you even make a sacred rope that thick?"
+      },
+      "N2": {
+        "ja": "大阪天満宮の門に近づくにつれて、しめ縄の太さに目を奪われた。あれを持ち上げるのに、何人いるんだろう。",
+        "en": "The closer I got to the gate at Osaka Tenmangu, the harder it was to look away from that massive rope. How many people does it take to lift it?"
+      },
+      "N1": {
+        "ja": "遠くからは屋根の反りが目を引いたのに、大阪天満宮の門まで来ると、しめ縄をどうやってあの高さまで引き上げたのかが気になって、つい歩みが遅くなった。",
+        "en": "From a distance it was the curve of the roof that caught my eye. By the time I reached the gate at Osaka Tenmangu I’d slowed right down, wondering how they got that huge rope all the way up there."
+      }
+    },
+    "coordinates": [
+      34.69556,
+      135.51189
+    ],
+    "guide": [
+      {
+        "title_ja": "門の天井に十二支",
+        "ja": "大阪天満宮の南にある表大門では、しめ縄の下まで進んでから、もう一度上を見てみよう。天井には、十二支で方角を示す丸い方位盤がある。自分の干支はどこかな。",
+        "title_en": "The zodiac overhead",
+        "en": "At the south gate of Osaka Tenmangu, walk under the sacred rope and look up again. A circular panel on the ceiling uses the twelve zodiac animals to mark directions. Can you spot yours?",
+        "source": "https://osaka-info.jp/special/universal/course01/spot03/",
+        "source_name": "OSAKA-INFO 大阪天満宮"
+      },
+      {
+        "title_ja": "中村屋のコロッケ",
+        "ja": "南森町駅から天神橋筋商店街を南へ入ってすぐ、右手に中村屋がある。コロッケはほんのり甘く、揚げたてはほくほく。帰りに一つ買って、まずはソースをつけずに食べてみたい。",
+        "title_en": "A croquette from Nakamuraya",
+        "en": "Walk south into the Tenjinbashisuji shopping arcade from Minamimorimachi Station. Nakamuraya is just inside on the right. The croquettes are slightly sweet and fluffy straight out of the fryer. I want to get one on the way back and try the first bite without sauce.",
+        "source": "https://www.web-joho.com/nakamuraya/",
+        "source_name": "中村屋"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "大阪・天満",
+      "lens": "参道と天満宮"
+    },
+    "image": "assets/photos/2026-12-22-scene.jpg",
+    "thumb": "assets/photos/2026-12-22-scene-thumb.webp",
+    "vocabulary": {
+      "caption": [
+        [
+          "godan",
+          "ある",
+          "ある",
+          6
+        ]
+      ],
+      "N5": [
+        [
+          "godan",
+          "行《い》く",
+          "行きました",
+          6
+        ],
+        [
+          "i",
+          "大《おお》きい",
+          "大きい",
+          12
+        ],
+        [
+          "godan",
+          "ある",
+          "ありました",
+          17
+        ],
+        [
+          "ichidan",
+          "見《み》る",
+          "見ました",
+          25
+        ],
+        [
+          "interjection",
+          "わあ",
+          "わあ",
+          30
+        ],
+        [
+          "i",
+          "太《ふと》い",
+          "太い",
+          33
+        ]
+      ],
+      "N4": [
+        [
+          "godan",
+          "歩《ある》く",
+          "歩き",
+          9
+        ],
+        [
+          "ichidan",
+          "見《み》る",
+          "見ました",
+          17
+        ],
+        [
+          "adv",
+          "ずっと",
+          "ずっと",
+          30
+        ],
+        [
+          "i",
+          "太《ふと》い",
+          "太かったです",
+          33
+        ]
+      ],
+      "N3": [
+        [
+          "godan",
+          "通《とお》る",
+          "通って",
+          8
+        ],
+        [
+          "ichidan",
+          "見上《みあ》げる",
+          "見上げた",
+          20
+        ],
+        [
+          "na",
+          "あんな",
+          "あんなに",
+          25
+        ],
+        [
+          "i",
+          "太《ふと》い",
+          "太い",
+          29
+        ],
+        [
+          "adv",
+          "どう",
+          "どう",
+          35
+        ],
+        [
+          "godan",
+          "やる",
+          "やって",
+          37
+        ],
+        [
+          "godan",
+          "作《つく》る",
+          "作る",
+          40
+        ]
+      ],
+      "N2": [
+        [
+          "godan",
+          "近《ちか》づく",
+          "近づく",
+          8
+        ],
+        [
+          "phrase",
+          "につれて",
+          "につれて",
+          11
+        ],
+        [
+          "i",
+          "太《ふと》い",
+          "太",
+          20
+        ],
+        [
+          "godan",
+          "奪《うば》う",
+          "奪われた",
+          25
+        ],
+        [
+          "ichidan",
+          "持《も》ち上《あ》げる",
+          "持ち上げる",
+          33
+        ],
+        [
+          "ichidan",
+          "いる",
+          "いる",
+          43
+        ]
+      ],
+      "N1": [
+        [
+          "godan",
+          "引《ひ》く",
+          "引いた",
+          13
+        ],
+        [
+          "irregular",
+          "来《く》る",
+          "来る",
+          28
+        ],
+        [
+          "adv",
+          "どう",
+          "どう",
+          36
+        ],
+        [
+          "godan",
+          "やる",
+          "やって",
+          38
+        ],
+        [
+          "interjection",
+          "あの",
+          "あの",
+          41
+        ],
+        [
+          "i",
+          "高《たか》い",
+          "高",
+          43
+        ],
+        [
+          "ichidan",
+          "引《ひ》き上《あ》げる",
+          "引き上げた",
+          47
+        ],
+        [
+          "godan",
+          "なる",
+          "なって",
+          57
+        ],
+        [
+          "adv",
+          "つい",
+          "つい",
+          61
+        ],
+        [
+          "i",
+          "遅《おそ》い",
+          "遅く",
+          66
+        ],
+        [
+          "godan",
+          "なる",
+          "なった",
+          68
+        ]
+      ],
+      "guide0": [
+        [
+          "godan",
+          "ある",
+          "ある",
+          8
+        ],
+        [
+          "godan",
+          "進《すす》む",
+          "進んで",
+          23
+        ],
+        [
+          "adv",
+          "もう",
+          "もう",
+          29
+        ],
+        [
+          "ichidan",
+          "見《み》る",
+          "見て",
+          35
+        ],
+        [
+          "ichidan",
+          "みる",
+          "みよう",
+          37
+        ],
+        [
+          "godan",
+          "示《しめ》す",
+          "示す",
+          53
+        ],
+        [
+          "i",
+          "丸《まる》い",
+          "丸い",
+          55
+        ],
+        [
+          "godan",
+          "ある",
+          "ある",
+          61
+        ]
+      ],
+      "guide1": [
+        [
+          "godan",
+          "入《はい》る",
+          "入って",
+          16
+        ],
+        [
+          "adv",
+          "すぐ",
+          "すぐ",
+          19
+        ],
+        [
+          "godan",
+          "ある",
+          "ある",
+          29
+        ],
+        [
+          "adv",
+          "ほんのり",
+          "ほんのり",
+          37
+        ],
+        [
+          "i",
+          "甘《あま》い",
+          "甘く",
+          41
+        ],
+        [
+          "adv",
+          "ほくほく",
+          "ほくほく",
+          49
+        ],
+        [
+          "godan",
+          "買《か》う",
+          "買って",
+          59
+        ],
+        [
+          "adv",
+          "まず",
+          "まず",
+          63
+        ],
+        [
+          "ichidan",
+          "つける",
+          "つけず",
+          70
+        ],
+        [
+          "ichidan",
+          "食《た》べる",
+          "食べて",
+          74
+        ],
+        [
+          "ichidan",
+          "みる",
+          "みたい",
+          77
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-21",
     "place": "天満市場",
     "caption": "赤いのれんの向こう",
