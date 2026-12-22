@@ -1,5 +1,66 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-21",
+    "place": "天満市場",
+    "caption": "赤いのれんの向こう",
+    "alt": "天満市場近くのおでん屋台で、みのりが赤いのれんの端をそっと上げ、明かりのついたカウンターをのぞいています。",
+    "tag": "#天満市場",
+    "author": "m-louis .®",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%96%A2%E6%9D%B1%E7%85%AE_%E6%A8%A9%E5%85%B5%E8%A1%9B_2013_%288531692384%29.jpg",
+    "text_ja": "天満市場へ行きました。お店の赤い布を少し上げました。おでんのいいにおいがしました。",
+    "text_en": "Went to Tenma Market and lifted the red curtain at a little stall nearby. The oden smelled so good.",
+    "japanese_level": "N5",
+    "readings": {
+      "N4": {
+        "ja": "天満市場の近くで、赤いのれんのお店を見つけました。のれんを少し上げると、だしのいいにおいがしました。",
+        "en": "I found this little place with a red curtain near Tenma Market. I lifted it a bit and got a whiff of that oden broth."
+      },
+      "N3": {
+        "ja": "天満市場の裏を歩いていると、赤いのれんに「関東煮」と書いてあった。裾を少し持ち上げたら、カウンターに立つ人の間から、だしのいい香りがした。",
+        "en": "I walked behind Tenma Market and spotted a red curtain that said ‘kantodaki’, Osaka’s name for oden. I lifted the edge and caught the smell of broth coming from between the people at the counter."
+      },
+      "N2": {
+        "ja": "天満市場のそばで、おでん屋台の真っ赤なのれんが目に留まった。先客の邪魔にならないよう端からそっと持ち上げると、カウンターの明かりと一緒にだしの香りが届いた。",
+        "en": "A bright red oden curtain caught my eye near Tenma Market. I lifted it from the side to stay out of the other customers’ way. I could see the light from the counter and smell the broth."
+      },
+      "N1": {
+        "ja": "天満市場の裏手で、赤いのれんの下に、カウンターに並んだ人の靴が見えた。端をそっと持ち上げると、だしの香りがして、急にお腹がすいてきた。入れそうなら、大根を一つ頼みたい。",
+        "en": "Behind Tenma Market, I could see a row of shoes under a red curtain. I lifted the edge and the smell of broth made me hungry all at once. If there’s room at the counter, I’m getting the daikon."
+      }
+    },
+    "coordinates": [
+      34.707751,
+      135.512194
+    ],
+    "guide": [
+      {
+        "title_ja": "市場の北側に連なる提灯",
+        "ja": "天満市場の北側にある裏天満ちょうちん通りでは、店の人たちが一つずつ取り付けた提灯が路地の上に並ぶ。通りの入口から奥を見通すと、赤や白、黄色の提灯が何列にも重なって見える。",
+        "title_en": "Rows of lanterns behind the market",
+        "en": "On Ura-Tenma’s Chochin-dori, north of the market, local shopkeepers hung the lanterns over the lane one by one. Look down the lane from the entrance to see rows of red, white and yellow lanterns overlapping overhead.",
+        "source": "https://www.prdesse.com/posts/view/16173",
+        "source_name": "裏天満天神横丁の発表資料"
+      },
+      {
+        "title_ja": "屋台の関東煮",
+        "ja": "大阪で関東煮といえば、おでんのこと。池田町の「権兵衛」では、大きめの大根や厚揚げ、牛すじなどをだしで煮て出す。立ったままカウンターで食べ、会計では食べた串の数を数える。",
+        "title_en": "Kantodaki at a standing oden stall",
+        "en": "Kantodaki is an Osaka name for oden. Gonbee in Ikeda-cho simmers thick cuts of daikon and fried tofu in broth, along with beef tendon. You eat standing at the counter and settle up by the number of skewers.",
+        "source": "https://r.gnavi.co.jp/fbx1g5e70000/",
+        "source_name": "ぐるなび 関東煮 権兵衛"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "大阪・天満",
+      "lens": "市場と商人"
+    },
+    "image": "assets/photos/2026-12-21-scene.jpg",
+    "thumb": "assets/photos/2026-12-21-scene-thumb.webp"
+  },
+  {
     "date": "2026-12-20",
     "place": "毛馬桜之宮公園・桜ノ宮側",
     "caption": "砂浜に小さな鳥",
