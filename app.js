@@ -88,7 +88,7 @@ function showLike() {
 function showTranslation(visible) {
   translation.hidden = !visible;
   translationToggle.setAttribute("aria-expanded", String(visible));
-  translationToggle.textContent = visible ? label("英訳を閉じる", "收起英译") : label("英訳を見る", "查看英译");
+  setJapanese(translationToggle, visible ? label("英訳を閉じる", "收起英译") : label("英訳を見る", "查看英译"));
 }
 
 function showReading(day) {
@@ -105,7 +105,7 @@ function showReading(day) {
   readingLevel.hidden = options.length < 2;
   readingLevel.title = authorLevel ? label("日記を書いたときは ", "默认阅读等级 ") + authorLevel : label("読むレベル", "阅读等级");
   const copy = byId("post-copy");
-  copy.textContent = readings[level]?.[nativeLanguage] || "";
+  setJapanese(copy, readings[level]?.[nativeLanguage] || "", day);
   copy.hidden = !copy.textContent;
   translation.textContent = readings[level]?.en || "";
   translationToggle.hidden = !translation.textContent;
@@ -139,13 +139,14 @@ function altFor(day) {
   return day.alt || (day.place + label("の旅の写真", "的旅行照片"));
 }
 
-function showTheme(theme) {
+function showTheme(day) {
+  const theme = day.theme;
   const badge = byId("post-theme");
   badge.hidden = !theme;
   if (!theme) return;
   byId("post-theme-icon").src = "assets/themes/" + theme.icon + ".webp";
-  byId("post-theme-area").textContent = theme.region + " / " + theme.area;
-  byId("post-theme-lens").textContent = theme.lens;
+  setJapanese(byId("post-theme-area"), theme.region + " / " + theme.area, day);
+  setJapanese(byId("post-theme-lens"), theme.lens, day);
 }
 
 function showDay(day) {
@@ -154,25 +155,25 @@ function showDay(day) {
   displayedDate = day.date;
   byId("calendar-tab").href = monthLink(day.date.slice(0, 7));
   byId("map-tab").href = mapLink(day.coordinates ? day.date : "");
-  byId("caption").textContent = day.caption;
-  byId("hashtag").textContent = day.tag;
+  setJapanese(byId("caption"), day.caption, day);
+  setJapanese(byId("hashtag"), day.tag, day);
   showTranslation(false);
   showReading(day);
   byId("post-guide").hidden = !day.guide?.length;
   const date = byId("post-date");
   date.dateTime = day.date;
-  date.textContent = formatPhotoDate(day.date);
-  showTheme(day.theme);
+  setJapanese(date, formatPhotoDate(day.date));
+  showTheme(day);
   const photo = byId("post-image");
   byId("source").href = day.source;
-  byId("source").textContent = day.author;
+  setJapanese(byId("source"), day.author, day);
   byId("license").textContent = day.license;
   const [prefix, type, version] = day.license.split(" ");
   byId("license").href = "https://creativecommons.org/" + (prefix === "CC0"
     ? "publicdomain/zero/1.0/" : "licenses/" + type.toLowerCase() + "/" + version + "/");
   photo.src = day.image;
   photo.alt = altFor(day);
-  byId("post-place").textContent = day.place;
+  setJapanese(byId("post-place"), day.place, day);
   showLike();
   const index = entries.indexOf(day);
   byId("older-day").disabled = index + 1 >= entries.length;
@@ -191,7 +192,7 @@ function showMonth(month) {
   const weeks = Math.ceil((offset + daysInMonth) / 7);
   const grid = byId("month-grid");
   grid.style.setProperty("--weeks", weeks);
-  byId("month-title").textContent = year + "年" + number + "月";
+  setJapanese(byId("month-title"), year + "年" + number + "月");
 
   const cells = document.createDocumentFragment();
   for (let slot = 0; slot < weeks * 7; slot += 1) {
@@ -279,10 +280,10 @@ function showMap(requested) {
     const text = document.createElement("span");
     text.className = "stop-text";
     const title = document.createElement("strong");
-    title.textContent = entry.place;
+    setJapanese(title, entry.place, entry);
     const date = document.createElement("time");
     date.dateTime = entry.date;
-    date.textContent = formatPhotoDate(entry.date);
+    setJapanese(date, formatPhotoDate(entry.date));
     text.append(title, date);
     button.append(number, text);
     button.addEventListener("click", () => chooseMapDay(entry));
@@ -301,19 +302,19 @@ function drawGuide() {
     const text = document.createElement("p");
     const source = document.createElement("a");
     block.lang = guideEnglish ? "en" : pageLanguage;
-    title.textContent = section["title_" + language];
-    text.textContent = section[language];
+    setJapanese(title, section["title_" + language], guideDay);
+    setJapanese(text, section[language], guideDay);
     source.href = section.source;
     source.target = "_blank";
     source.rel = "noopener";
     source.lang = pageLanguage;
-    source.textContent = section.source_name;
+    setJapanese(source, section.source_name, guideDay);
     block.append(title, text, source);
     return block;
   });
   byId("guide-sections").replaceChildren(...sections);
   const toggle = byId("guide-language");
-  toggle.textContent = guideEnglish ? label("日本語", "中文") : label("英語", "英文");
+  setJapanese(toggle, guideEnglish ? label("日本語", "中文") : label("英語", "英文"));
   toggle.setAttribute("aria-pressed", String(guideEnglish));
 }
 
@@ -321,8 +322,8 @@ function openGuide(day) {
   if (!day?.guide?.length) return;
   guideDay = day;
   guideEnglish = false;
-  byId("guide-title").textContent = day.place;
-  byId("guide-level").textContent = day[levelField] ? label("日記を書いたときのレベル ", "默认阅读等级 ") + day[levelField] : "";
+  setJapanese(byId("guide-title"), day.place, day);
+  setJapanese(byId("guide-level"), day[levelField] ? label("日記を書いたときのレベル ", "默认阅读等级 ") + day[levelField] : "");
   drawGuide();
   guideDialog.showModal();
   byId("guide-sections").scrollTop = 0;
@@ -353,8 +354,8 @@ function showSample(level) {
   if (!day) return;
   const reading = day.readings[level] || { ja: day.text_ja, en: day.text_en };
   sampleButtons.forEach(b => b.setAttribute("aria-pressed", b.textContent === level));
-  byId("level-tip").textContent = sampleTips[level];
-  byId("sample-ja").textContent = reading.ja;
+  setJapanese(byId("level-tip"), sampleTips[level]);
+  setJapanese(byId("sample-ja"), reading.ja, day);
   byId("sample-en").textContent = reading.en;
 }
 sampleButtons.forEach(b => b.addEventListener("click", () => showSample(b.textContent)));
@@ -402,7 +403,7 @@ byId("guide-language").addEventListener("click", () => {
 byId("map-scale").addEventListener("click", (event) => {
   wholeCountry = !wholeCountry;
   event.currentTarget.setAttribute("aria-pressed", String(wholeCountry));
-  event.currentTarget.textContent = wholeCountry ? label("訪れた場所", "已到地点") : label("日本全体", "查看全图");
+  setJapanese(event.currentTarget, wholeCountry ? label("訪れた場所", "已到地点") : label("日本全体", "查看全图"));
   drawMap();
 });
 
@@ -449,6 +450,6 @@ rssCopy.addEventListener("click", async () => {
   } catch {
     rssUrl.focus();
     rssUrl.select();
-    rssCopy.textContent = "手動でコピーしてください";
+    setJapanese(rssCopy, "手動でコピーしてください");
   }
 });

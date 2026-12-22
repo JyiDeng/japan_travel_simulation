@@ -7,11 +7,12 @@
   <title>旅のアルバム</title>
   <link rel="alternate" type="application/rss+xml" title="旅のアルバム · みのり" href="feed.xml">
   <link rel="stylesheet" href="assets/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20261214-3">
-  <script defer src="data/entries.js"></script>
+  <link rel="stylesheet" href="styles.css?v=20261222-1">
+  <script defer src="data/entries.js?v=20261222-1"></script>
   <script defer src="assets/leaflet/leaflet.js"></script>
   <script defer src="map.js"></script>
-  <script defer src="app.js?v=20261214-3"></script>
+  <script defer src="furigana.js?v=20261222-1"></script>
+  <script defer src="app.js?v=20261222-1"></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -38,13 +39,14 @@
         <a id="calendar-tab" href="#calendar"><svg class="icon"><use href="#i-calendar"/></svg><span data-zh="月历">カレンダー</span></a>
         <a id="map-tab" href="#map"><svg class="icon"><use href="#i-map"/></svg><span data-zh="地图">地図</span></a>
       </nav>
+      <div class="tools"><button class="kana" type="button" aria-pressed="false">ふりがな</button>
       <a id="rss-link" href="feed.xml" aria-haspopup="dialog" aria-label="RSSで購読">
         <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="19" r="1.5" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>RSS
-      </a>
+      </a></div>
     </header>
     <dialog id="rss-dialog" aria-labelledby="rss-title">
       <form method="dialog"><button aria-label="閉じる">×</button></form>
-      <h2 id="rss-title">RSSで購読</h2>
+      <button class="kana" type="button" aria-pressed="false">ふりがな</button><h2 id="rss-title">RSSで購読</h2>
       <p>毎日の写真と日記を、N5 から N1 までの日本語と英訳で読めます。下の URL を RSS リーダーに登録してください。</p>
       <input id="rss-url" aria-label="RSS URL" readonly>
       <div><button id="rss-copy" type="button" aria-live="polite">URL をコピー</button><a href="feed.xml">RSS を開く ↗</a></div>
@@ -182,6 +184,7 @@
         <p id="guide-level"></p>
       </div>
       <div class="guide-actions">
+        <button class="kana" type="button" aria-pressed="false">ふりがな</button>
         <button class="translation-toggle" id="guide-language" type="button" aria-pressed="false" data-zh="英文">英語</button>
         <button class="translation-toggle" id="guide-close" type="button" autofocus data-zh="关闭">閉じる</button>
       </div>

@@ -21,6 +21,7 @@ from urllib.parse import urlsplit
 
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 from route_plan import diary_today, planned_stop
+from furigana import validate_furigana
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -32,7 +33,7 @@ THUMB_SIZE = (640, 360)
 TAGS = ("#駅弁", "#駅さんぽ", "#電車", "#電車の旅", "#町さんぽ", "#旅日記")
 TEXT_FIELDS = ("text_ja", "text_en", "japanese_level")
 READING_LEVELS = {"N5", "N4", "N3", "N2", "N1"}
-PLACE_FIELDS = ("readings", "coordinates", "guide", "theme")
+PLACE_FIELDS = ("furigana", "readings", "coordinates", "guide", "theme")
 
 
 @contextmanager
@@ -358,6 +359,7 @@ def publish(day, original, edited, history, replace=False):
     select_references(day, earlier)
     choices = [tag for tag in TAGS if not earlier or tag != earlier[-1]["tag"]]
     day["tag"] = day.get("tag") or random.Random(key + ":tag").choice(choices)
+    validate_furigana(day)
     photo = render_photo(day, original, edited)
     stem = photo_stem(day)
     write_image(PHOTO / f"{stem}.jpg", photo, "JPEG", quality=93, subsampling=0, optimize=True)

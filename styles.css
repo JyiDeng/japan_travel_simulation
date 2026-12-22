@@ -365,3 +365,36 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
   #rss-link, .masthead .brand { grid-column: 1; grid-row: 1; }
   #rss-link { font-size: 12px; }
 }
+
+.tools { grid-column: 3; grid-row: 1; justify-self: end; display: flex; align-items: center; gap: 6px; }
+.kana { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: 16px; font-size: 12px; padding: 6px 9px; white-space: nowrap; }
+.kana::after { content: ""; width: 20px; height: 12px; border-radius: 8px; background: radial-gradient(circle at 6px center, white 4px, transparent 4.5px) #adb5bd; }
+.kana[aria-pressed=true]::after { background: radial-gradient(circle at 14px center, white 4px, transparent 4.5px) #20262c; }
+html:not(.with-kana) rt { display: none; }
+html:not(.with-kana) ruby { display: inline; }
+rt { font: 500 .56em/1.1 var(--sans); letter-spacing: 0; }
+.with-kana :is(.post-copy,.guide-sections p,.about-page,#rss-dialog p) { line-height: 2.05; }
+.with-kana .post-copy { font-size: 16px; }
+.with-kana .post-head { height: auto; min-height: 76px; padding-block: 7px; }
+.with-kana :is(.location,.hashtag,.theme-text,.stop-text,.credit) { line-height: 1.85; }
+.with-kana .post h1 { line-height: 1.65; }
+.with-kana .post { --head-height: 80px; --foot-reserve: 147px; }
+.with-kana .tabs a { padding-block: 4px; }
+.guide-actions { flex-wrap: wrap; justify-content: end; }
+@media (max-width: 900px) {
+  .masthead { grid-template-columns: auto 1fr auto; gap: 3px; padding-inline: 6px; }
+  .tabs { justify-self: center; }
+  .tabs a { padding-inline: 5px; }
+}
+@media (max-width: 680px) {
+  .masthead { grid-template-columns: 1fr auto; }
+  .masthead .brand { justify-self: start; }
+  .tools { grid-column: 2; }
+  .tabs { grid-column: 1 / -1; }
+  .with-kana .post-head { flex-wrap: wrap; gap: 3px; }
+  .with-kana .post-meta { margin-left: auto; }
+  .with-kana .post-actions { flex-wrap: wrap; height: auto; padding-block: 6px; }
+  .with-kana .location { white-space: normal; }
+  .with-kana .guide-header { flex-wrap: wrap; }
+}
+@media (max-width: 370px) { .brand-mark { display: none; } }
