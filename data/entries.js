@@ -1,5 +1,346 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-23",
+    "place": "中之島・大阪市中央公会堂",
+    "caption": "アーチを真ん中に",
+    "alt": "中之島の大阪市中央公会堂の前で、オリーブ色のカーディガンを着たみのりがスマホを横に構え、赤と白のアーチを撮っています。",
+    "tag": "#中之島",
+    "author": "Daniel Lu (dllu)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_City_Central_Public_Hall_main_facade_2026_dllu.jpg",
+    "text_ja": "中之島へ行きました。赤い建物の写真を撮りました。青い空もきれいでした。",
+    "text_en": "Went to Nakanoshima and took a photo of this red building. Look at that blue sky too!",
+    "japanese_level": "N5",
+    "furigana": [
+      "中之島《なかのしま》・大阪市《おおさかし》中央《ちゅうおう》公会堂《こうかいどう》",
+      "#中之島《なかのしま》",
+      "アーチを真《ま》ん中《なか》に",
+      "中之島《なかのしま》へ行《い》きました。赤《あか》い建物《たてもの》の写真《しゃしん》を撮《と》りました。青《あお》い空《そら》もきれいでした。",
+      "関西《かんさい》 / 大阪《おおさか》・中之島《なかのしま》",
+      "川《かわ》の島《しま》と近代《きんだい》建築《けんちく》",
+      "大阪市《おおさかし》中央《ちゅうおう》公会堂《こうかいどう》の前《まえ》で、スマホを横《よこ》にしました。右《みぎ》と左《ひだり》の屋根《やね》が両方《りょうほう》入《はい》って、よかったです。",
+      "中之島《なかのしま》で公会堂《こうかいどう》の写真《しゃしん》を撮《と》った。赤《あか》と白《しろ》のアーチが真《ま》ん中《なか》に来《く》るように、スマホを少《すこ》し右《みぎ》に動《うご》かした。",
+      "大阪市《おおさかし》中央《ちゅうおう》公会堂《こうかいどう》のアーチを画面《がめん》の中央《ちゅうおう》に合《あ》わせたつもりが、左《ひだり》の屋根《やね》の上《うえ》だけ空《そら》が広《ひろ》い。スマホが少《すこ》し傾《かたむ》いていた。",
+      "左右《さゆう》がきれいにそろった建物《たてもの》だけに、ほんのわずかな傾《かたむ》きまで気《き》になる。大阪市《おおさかし》中央《ちゅうおう》公会堂《こうかいどう》の前《まえ》で、左右《さゆう》の屋根《やね》と画面《がめん》の上端《じょうたん》との間《あいだ》を何度《なんど》も見比《みくら》べた。",
+      "赤《あか》いレンガと白《しろ》い石《いし》",
+      "正面《しょうめん》の半円《はんえん》のアーチを目《め》でたどると、赤《あか》の間《あいだ》に白《しろ》い線《せん》が何本《なんぼん》も見《み》える。赤《あか》いレンガと白《しろ》い御影石《みかげいし》を組《く》み合《あ》わせたこのデザインは、建築家《けんちくか》の辰野金吾《たつのきんご》の名《な》を取《と》って「辰野式《たつのしき》」と呼《よ》ばれる。",
+      "公会堂《こうかいどう》のオムライス",
+      "公会堂《こうかいどう》のレストランには、牛肉《ぎゅうにく》を煮込《にこ》んだデミグラスソースを、やわらかいオムレツにかけたオムライスがある。今度《こんど》は窓《まど》の外《そと》を見《み》ながら、卵《たまご》とソースを一緒《いっしょ》にすくって食《た》べたい。"
+    ],
+    "readings": {
+      "N4": {
+        "ja": "大阪市中央公会堂の前で、スマホを横にしました。右と左の屋根が両方入って、よかったです。",
+        "en": "Turned my phone sideways in front of Osaka City Central Public Hall. Got both little rooftops in the shot!"
+      },
+      "N3": {
+        "ja": "中之島で公会堂の写真を撮った。赤と白のアーチが真ん中に来るように、スマホを少し右に動かした。",
+        "en": "Took a photo of the hall in Nakanoshima. Nudged my phone a little to the right to get that red and white arch in the middle."
+      },
+      "N2": {
+        "ja": "大阪市中央公会堂のアーチを画面の中央に合わせたつもりが、左の屋根の上だけ空が広い。スマホが少し傾いていた。",
+        "en": "Thought I had the arch centered, but there was more sky over the roof on the left. Turns out I was holding my phone at a slight angle."
+      },
+      "N1": {
+        "ja": "左右がきれいにそろった建物だけに、ほんのわずかな傾きまで気になる。大阪市中央公会堂の前で、左右の屋根と画面の上端との間を何度も見比べた。",
+        "en": "The hall is so perfectly symmetrical that even a tiny tilt bothers me. I kept checking the gap between each rooftop and the top of my screen."
+      }
+    },
+    "coordinates": [
+      34.6932,
+      135.5045
+    ],
+    "guide": [
+      {
+        "title_ja": "赤いレンガと白い石",
+        "ja": "正面の半円のアーチを目でたどると、赤の間に白い線が何本も見える。赤いレンガと白い御影石を組み合わせたこのデザインは、建築家の辰野金吾の名を取って「辰野式」と呼ばれる。",
+        "title_en": "Red brick and white granite",
+        "en": "Follow the semicircular arch over the entrance. Notice how white bands interrupt the red? This pairing of red brick and white granite is called the Tatsuno style, after architect Tatsuno Kingo.",
+        "source": "https://osakamania.jp/shop/brick-building_01/",
+        "source_name": "Osaka Metro オオサカマニア"
+      },
+      {
+        "title_ja": "公会堂のオムライス",
+        "ja": "公会堂のレストランには、牛肉を煮込んだデミグラスソースを、やわらかいオムレツにかけたオムライスがある。今度は窓の外を見ながら、卵とソースを一緒にすくって食べたい。",
+        "title_en": "Omurice inside the hall",
+        "en": "The restaurant inside serves rice under a soft omelet with a demi-glace sauce full of slow-cooked beef. Next time I want a window seat and a spoonful of egg and sauce together.",
+        "source": "https://r.gnavi.co.jp/92ae24cc0000/menu4/",
+        "source_name": "ぐるなび DRAWING HOUSE OF NAKANOSHIMA"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "大阪・中之島",
+      "lens": "川の島と近代建築"
+    },
+    "image": "assets/photos/2026-12-23-scene.jpg",
+    "thumb": "assets/photos/2026-12-23-scene-thumb.webp",
+    "vocabulary": {
+      "N5": [
+        [
+          "godan",
+          "行《い》く",
+          "行きました",
+          4
+        ],
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          10
+        ],
+        [
+          "godan",
+          "撮《と》る",
+          "撮りました",
+          18
+        ],
+        [
+          "i",
+          "青《あお》い",
+          "青い",
+          24
+        ],
+        [
+          "na",
+          "きれい",
+          "きれいでした",
+          28
+        ]
+      ],
+      "N4": [
+        [
+          "irregular",
+          "する",
+          "しました",
+          18
+        ],
+        [
+          "godan",
+          "入《はい》る",
+          "入って",
+          32
+        ],
+        [
+          "i",
+          "よい",
+          "よかったです",
+          36
+        ]
+      ],
+      "N3": [
+        [
+          "godan",
+          "撮《と》る",
+          "撮った",
+          11
+        ],
+        [
+          "irregular",
+          "来《く》る",
+          "来る",
+          27
+        ],
+        [
+          "adv",
+          "少《すこ》し",
+          "少し",
+          37
+        ],
+        [
+          "godan",
+          "動《うご》かす",
+          "動かした",
+          41
+        ]
+      ],
+      "N2": [
+        [
+          "ichidan",
+          "合《あ》わせる",
+          "合わせた",
+          19
+        ],
+        [
+          "i",
+          "広《ひろ》い",
+          "広い",
+          38
+        ],
+        [
+          "adv",
+          "少《すこ》し",
+          "少し",
+          45
+        ],
+        [
+          "godan",
+          "傾《かたむ》く",
+          "傾いて",
+          47
+        ],
+        [
+          "ichidan",
+          "いる",
+          "いた",
+          50
+        ]
+      ],
+      "N1": [
+        [
+          "na",
+          "きれい",
+          "きれいに",
+          3
+        ],
+        [
+          "godan",
+          "そろう",
+          "そろった",
+          7
+        ],
+        [
+          "prenominal",
+          "ほんの",
+          "ほんの",
+          17
+        ],
+        [
+          "na",
+          "わずか",
+          "わずかな",
+          20
+        ],
+        [
+          "godan",
+          "なる",
+          "なる",
+          30
+        ],
+        [
+          "ichidan",
+          "見比《みくら》べる",
+          "見比べた",
+          63
+        ]
+      ],
+      "title0": [
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          0
+        ],
+        [
+          "i",
+          "白《しろ》い",
+          "白い",
+          6
+        ]
+      ],
+      "guide0": [
+        [
+          "godan",
+          "たどる",
+          "たどる",
+          12
+        ],
+        [
+          "i",
+          "白《しろ》い",
+          "白い",
+          21
+        ],
+        [
+          "ichidan",
+          "見《み》える",
+          "見える",
+          28
+        ],
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          32
+        ],
+        [
+          "i",
+          "白《しろ》い",
+          "白い",
+          38
+        ],
+        [
+          "ichidan",
+          "組《く》み合《あ》わせる",
+          "組み合わせた",
+          44
+        ],
+        [
+          "prenominal",
+          "この",
+          "この",
+          50
+        ],
+        [
+          "godan",
+          "取《と》る",
+          "取って",
+          69
+        ],
+        [
+          "godan",
+          "呼《よ》ぶ",
+          "呼ばれる",
+          78
+        ]
+      ],
+      "guide1": [
+        [
+          "godan",
+          "煮込《にこ》む",
+          "煮込んだ",
+          15
+        ],
+        [
+          "i",
+          "やわらかい",
+          "やわらかい",
+          29
+        ],
+        [
+          "ichidan",
+          "かける",
+          "かけた",
+          39
+        ],
+        [
+          "godan",
+          "ある",
+          "ある",
+          48
+        ],
+        [
+          "ichidan",
+          "見《み》る",
+          "見",
+          58
+        ],
+        [
+          "godan",
+          "すくう",
+          "すくって",
+          72
+        ],
+        [
+          "ichidan",
+          "食《た》べる",
+          "食べたい",
+          76
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-22",
     "place": "大阪天満宮",
     "caption": "門の上に何がある？",
