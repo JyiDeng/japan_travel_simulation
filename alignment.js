@@ -151,12 +151,55 @@ const pairReading = (() => {
 天守=keep
 田んぼ=rice fields/fields
 五重塔=pagoda
-塔=pagoda`.split("\n").map(row => row.split("=")).sort(([a],[b]) => b.length-a.length);
+塔=pagoda
+オムライス=omurice
+十二支=zodiac
+中村屋=Nakamuraya
+コロッケ=croquette/croquettes
+屋台=stall
+都島=Miyakojima
+蕪村もなか=Buson monaka
+石灯籠=stone lantern
+山芋=mountain yam/yam
+天王寺かぶら=Tennoji turnip
+浅漬け=lightly pickled
+天王寺=Tennoji
+釣鐘まんじゅう=bell-shaped sweet
+揚げたて=freshly fried
+串カツ=skewer
+朝市=morning market
+海鮮丼=seafood rice bowl
+獅子殿=lion stage
+きつねうどん=Kitsune udon
+たこ焼き=takoyaki
+軒下=under the eaves
+夫婦善哉=Meoto zenzai
+黒門市場=Kuromon
+まぐろ=tuna
+坂=sloping
+昆布=kombu
+会津屋=Aizuya
+ラヂオ焼き=rajio-yaki
+新神戸駅=Shin-Kobe Station
+滝=waterfalls
+玉子焼=Tamago-yaki
+明石=Akashi
+生姜醤油=ginger soy sauce
+小豆あん=red bean
+五味の市=Gomi Market
+冬=winter
+カキオコ=oyster okonomiyaki
+沢の池=Sawa-no-Ike Pond
+唯心山=Yūishinzan Hill
+岡山=Okayama
+ばらずし=sushi
+総社=Sōja
+パン=bread`.split("\n").map(row => row.split("=")).sort(([a],[b]) => b.length-a.length);
 
   return (ja, en, day, key, selected) => {
-    const study = window.wordStudy.texts[day.date + key];
+    const study = window.wordStudy.texts[day.date + key] || en.textContent;
     if (!study) return;
-    const rows = day.vocabulary[key];
+    const rows = day.vocabulary?.[key] || [];
     const jp = [...ja.childNodes].map(el => el.nodeType === 3 ? el.data : el.firstChild.data).join("");
     const j = [], e = [];
     function add(start, length, pos, size, id) {
@@ -179,6 +222,10 @@ const pairReading = (() => {
       if (stem) range.start = stem.end;
     }
     const free = (ranges, start, size) => !ranges.some(r => start < r.end && start+size > r.start);
+    for (const match of jp.matchAll(/上を見/g)) {
+      const up = [...text.matchAll(/look(?:ed|ing)? up\b/gi)].find(m => free(e,m.index+m[0].length-2,2));
+      if (up) add(match.index,1,up.index+up[0].length-2,2,"up"+match.index);
+    }
     for (const [word, options] of nouns) {
       if (!jp.includes(word)) continue;
       const pattern = new RegExp("\\b(?:" + options.replaceAll("/", "|") + ")\\b", "gi");

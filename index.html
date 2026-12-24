@@ -7,15 +7,15 @@
   <title>旅のアルバム</title>
   <link rel="alternate" type="application/rss+xml" title="旅のアルバム · みのり" href="feed.xml">
   <link rel="stylesheet" href="assets/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20261224-4">
+  <link rel="stylesheet" href="styles.css?v=20261224-5">
   <script defer src="data/entries.js?v=20261224-3"></script>
   <script defer src="assets/leaflet/leaflet.js"></script>
   <script defer src="map.js"></script>
   <script defer src="furigana.js?v=20261222-3"></script>
-  <script defer src="data/word-study.js"></script>
-  <script defer src="alignment.js"></script>
-  <script defer src="vocabulary.js?v=20261224-4"></script>
-  <script defer src="app.js?v=20261224-4"></script>
+  <script defer src="data/word-study.js?v=5"></script>
+  <script defer src="alignment.js?v=5"></script>
+  <script defer src="vocabulary.js?v=20261224-5"></script>
+  <script defer src="app.js?v=20261224-5"></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -61,11 +61,15 @@
         <h1>旅の単語帳</h1>
         <output id="word-count" aria-live="polite"></output>
         <input type="search" id="word-search" aria-label="ことばをさがす" placeholder="ことば・よみかた・English">
-        <select id="word-level" aria-label="レベル">
-          <option value="">すべて</option>
-          <option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option>
-          <option value="guide">メモ</option>
-        </select>
+        <div id="word-level" role="group" aria-label="単語の難易度の目安">
+          <button type="button" value="all" aria-pressed="true">全て</button>
+          <button type="button" value="N5">N5</button>
+          <button type="button" value="N4">N4</button>
+          <button type="button" value="N3">N3</button>
+          <button type="button" value="N2">N2</button>
+          <button type="button" value="N1">N1</button>
+          <button type="button" value="guide" aria-pressed="false">メモ</button>
+        </div>
       </header>
       <div id="word-groups" role="group" aria-label="ことばのしゅるい"></div>
       <div class="word-panels">

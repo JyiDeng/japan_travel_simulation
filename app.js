@@ -298,33 +298,42 @@ function showMap(requested) {
 }
 
 function drawGuide() {
-  const language = guideEnglish ? "en" : nativeLanguage;
-  const sections = guideDay.guide.map(section => {
+  const sections = guideDay.guide.map((section, index) => {
     const block = document.createElement("section");
     const title = document.createElement("h3");
     const text = document.createElement("p");
     const source = document.createElement("a");
-    block.lang = guideEnglish ? "en" : pageLanguage;
-    setJapanese(title, section["title_" + language], guideDay);
-    setJapanese(text, section[language], guideDay);
+    block.lang = pageLanguage;
+    function addPair(element, original, english, key) {
+      setJapanese(element, original, guideDay);
+      block.append(element);
+      if (!guideEnglish) return;
+      const line = document.createElement("p");
+      line.lang = "en";
+      line.textContent = english;
+      pairReading(element, line, guideDay, key + index);
+      block.append(line);
+    }
+    addPair(title, section["title_" + nativeLanguage], section.title_en, "title");
+    addPair(text, section[nativeLanguage], section.en, "guide");
     source.href = section.source;
     source.target = "_blank";
     source.rel = "noopener";
     source.lang = pageLanguage;
     setJapanese(source, section.source_name, guideDay);
-    block.append(title, text, source);
+    block.append(source);
     return block;
   });
   byId("guide-sections").replaceChildren(...sections);
   const toggle = byId("guide-language");
-  setJapanese(toggle, guideEnglish ? label("日本語", "中文") : label("英語", "英文"));
+  setJapanese(toggle, guideEnglish ? label("英訳を閉じる", "收起英译") : label("英訳を見る", "查看英译"));
   toggle.setAttribute("aria-pressed", String(guideEnglish));
 }
 
-function openGuide(day) {
+function openGuide(day, bilingual = false) {
   if (!day?.guide?.length) return;
   guideDay = day;
-  guideEnglish = false;
+  guideEnglish = bilingual;
   setJapanese(byId("guide-title"), day.place, day);
   setJapanese(byId("guide-level"), day[levelField] ? label("日記を書いたときのレベル ", "默认阅读等级 ") + day[levelField] : "");
   drawGuide();
@@ -385,7 +394,7 @@ function route() {
       if (/^(guide|title)\d+$/.test(section)) {
         const index = Number(section.slice(5));
         if (day.guide?.[index]) {
-          openGuide(day);
+          openGuide(day, true);
           byId("guide-sections").children[index].scrollIntoView({block:"nearest"});
         }
       }

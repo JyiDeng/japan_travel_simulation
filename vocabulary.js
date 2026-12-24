@@ -20,6 +20,8 @@ const showWords = (() => {
   const search = document.getElementById("word-search");
   const level = document.getElementById("word-level");
   const filters = document.getElementById("word-groups");
+  const chosen = new Set();
+  let memoOnly = false;
   let selected, filter = "all", words;
 
   function source(day, key) {
@@ -37,7 +39,7 @@ const showWords = (() => {
         for (const [position, [category, term, form, start]] of rows.entries()) {
           const group = term === "あの" && day.date === "2026-12-22" && key === "N1" ? "prenominal" : category;
           const id = group + "/" + term;
-          if (!index.has(id)) index.set(id, {group, term, id, uses: []});
+          if (!index.has(id)) index.set(id, {group, term, id, rank: window.wordStudy.levels[term], uses: []});
           index.get(id).uses.push({day, key, form, start, number: position + 1});
         }
       }
@@ -49,7 +51,7 @@ const showWords = (() => {
     list.querySelector('[aria-pressed="true"]')?.setAttribute("aria-pressed", "false");
     button.setAttribute("aria-pressed", "true");
     selected = word.id;
-    examples.replaceChildren(node("small", groups[word.group]), node("h2", word.term));
+    examples.replaceChildren(node("small", groups[word.group] + (word.rank ? " · 目安《めやす》 " + word.rank : "")), node("h2", word.term));
     const gloss = window.wordStudy.gloss[word.term];
     if (gloss) {
       const meanings = document.createElement("ol");
@@ -86,11 +88,12 @@ const showWords = (() => {
     const matches = [];
     const counts = {all: 0};
     for (const word of words) {
+      if (chosen.size && !chosen.has(word.rank)) continue;
       const termMatch = plain(word.term).includes(query) || reading(word.term).includes(query) ||
         window.wordStudy.gloss[word.term]?.toLowerCase().includes(query.toLowerCase());
       const uses = word.uses.filter(({key, form}) =>
         (termMatch || form.includes(query)) &&
-        (!level.value || (level.value === "guide" ? /^(guide|title)/.test(key) : key === level.value)));
+        (!memoOnly || /^(guide|title)/.test(key)));
       if (!uses.length) continue;
       counts.all++;
       counts[word.group] = (counts[word.group] || 0) + 1;
@@ -108,7 +111,7 @@ const showWords = (() => {
       const button = node("button");
       button.type = "button";
       button.setAttribute("aria-pressed", "false");
-      button.append(node("strong", word.term), node("small", groups[word.group]));
+      button.append(node("strong", word.term), node("small", [word.rank, groups[word.group]].filter(Boolean).join(" · ")));
       button.onclick = () => select(word, button);
       list.append(button);
     }
@@ -133,7 +136,25 @@ const showWords = (() => {
       button.onclick = () => { filter = key; update(); };
       filters.append(button);
     }
-    search.oninput = level.onchange = update;
+    level.onclick = event => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      const key = button.value;
+      if (key === "guide") memoOnly = !memoOnly;
+      else if (key === "all") chosen.clear();
+      else if (chosen.has(key)) {
+        if (chosen.size === 1) return;
+        chosen.delete(key);
+      } else chosen.add(key);
+      for (const option of level.children) {
+        const active = option.value === "guide" ? memoOnly :
+          option.value === "all" ? !chosen.size : chosen.has(option.value);
+        option.setAttribute("aria-pressed", String(active));
+      }
+      update();
+    };
+    for (const option of level.querySelectorAll("[value^=N]")) option.setAttribute("aria-pressed", "false");
+    search.oninput = update;
     update();
   };
 })();

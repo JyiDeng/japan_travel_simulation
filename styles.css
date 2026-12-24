@@ -500,3 +500,14 @@ rt { font: 500 .56em/1.1 var(--sans); letter-spacing: 0; }
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
+.word-head { flex-wrap: wrap; }
+#word-level { display: flex; gap: 4px; flex-wrap: wrap; }
+#word-level button { font-size: 13px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; }
+#word-level button[aria-pressed=true] { background: #214a79; color: white; }
+#word-level button[value=guide] { margin-left: 5px; }
+.guide-sections p:lang(en) { color: var(--muted); line-height: 1.55; margin-bottom: 12px; }
+.guide-sections .paired-hover { background: #fff176; color: #302800; border-radius: .14em; }
+@media (max-width: 760px) {
+  #word-level { width: 100%; }
+  #word-level button { flex: 1; padding: 7px 3px; font-size: 12px; }
+}
