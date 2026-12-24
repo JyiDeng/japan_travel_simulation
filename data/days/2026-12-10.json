@@ -23,23 +23,23 @@
   "tag": "#市場さんぽ",
   "japanese_level": "N5",
   "text_ja": "このくし、おいしそうです。どれにしましょうか。",
-  "text_en": "These skewers look delicious. Which one should I get?",
+  "text_en": "These skewers look delicious. Which should I choose?",
   "readings": {
     "N4": {
       "ja": "お店の前で少しかがんで、一本ずつ見ました。まだ決まりません。",
-      "en": "I bent down for a closer look at each skewer. I still can’t decide."
+      "en": "I bent down a little and looked. I still can’t decide."
     },
     "N3": {
       "ja": "串を一本ずつ見比べていたら、隣のもおいしそうに見えてきた。",
-      "en": "As I compared the skewers, the one next to my pick started looking good too."
+      "en": "As I was comparing skewers the next one began to look delicious too."
     },
     "N2": {
       "ja": "これにしようと指をさした途端、隣の串の焼き色が気になってきた。",
-      "en": "Just as I pointed to my pick, I noticed how nicely browned the next skewer was."
+      "en": "Just as I pointed to the one I would choose, the browning on the next skewer began to catch my attention."
     },
     "N1": {
       "ja": "一本に絞ったつもりで指をさしたものの、隣の串の香ばしそうな焼き色に早くも心が揺らいだ。",
-      "en": "I thought I’d settled on one, but even as I pointed, the golden edges of the next skewer made me reconsider."
+      "en": "I thought I had narrowed it down to one and pointed, but the toasty color of the next skewer already made me waver."
     }
   },
   "from_place_id": "osaka-karahori-shotengai",
@@ -51,7 +51,7 @@
       "title_ja": "黒門市場の串",
       "title_en": "Skewers at Kuromon",
       "ja": "黒門市場の店先には、串に刺した魚介が種類ごとに並んでいる。手前の値札と奥の焼き色を見比べてみよう。",
-      "en": "At this Kuromon stall, seafood skewers are grouped by kind. Look for the price cards along the edge and the grill marks farther back.",
+      "en": "At Kuromon skewered seafood is lined up by kind. Try comparing the rows.",
       "source_name": "Choi2451 · Wikimedia Commons",
       "source": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market%2C_Osaka_on_June_7th%2C_2017.jpg"
     },
@@ -59,7 +59,7 @@
       "title_ja": "まぐろ丼",
       "title_en": "Tuna bowl",
       "ja": "まぐろの刺身をご飯にのせる。市場で見つけたら、わさびを少し添えて食べたい。",
-      "en": "Slices of raw tuna go over rice. If I find a bowl here, I’ll try it with a dab of wasabi.",
+      "en": "Place tuna over rice. If I find a bowl I want to eat it with a little wasabi.",
       "source_name": "Wikipedia · 鉄火丼",
       "source": "https://ja.wikipedia.org/wiki/%E9%89%84%E7%81%AB%E4%B8%BC"
     }

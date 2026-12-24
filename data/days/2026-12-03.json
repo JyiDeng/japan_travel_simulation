@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "港の小さな休けい所で、あたたかいお茶を飲みました。船を見ながら、友だちと少し話しました。",
-      "en": "I had hot tea in the little harbor shelter and chatted with a friend while we watched the boats."
+      "en": "In a little shelter I drank warm tea and talked a little while watching boats."
     },
     "N3": {
       "ja": "港の休憩所でお茶を飲みながら、並んだ船を眺めた。友だちと笑っていたら、もう少しここにいたくなった。",
-      "en": "I watched the boats from the harbor shelter with a cup of tea. We got to laughing, and I wanted to stay a little longer."
+      "en": "Sipping tea I watched boats lined up at the harbor. As we were laughing I began wanting to stay a little longer."
     },
     "N2": {
       "ja": "日生の港で、海を見渡せる休憩所に入った。船を眺めながら温かいお茶を飲んでいると、次の予定を立てる気がすっかりなくなった。",
-      "en": "I found a shelter overlooking the water at Hinase Harbor. A cup of hot tea and a view of the boats were enough to make me forget about planning my next stop."
+      "en": "I entered a shelter where I could see the harbor. As I was drinking warm tea and watching boats, the urge to make plans completely disappeared."
     },
     "N1": {
       "ja": "日生の港では、屋根の下で立ち止まるだけで海がぐっと近くなる。船の話から脱線して笑い合っているうちに、手に持ったお茶はぬるくなっていた。",
-      "en": "The sea feels closer when you stop under the roof at Hinase Harbor. We started out talking about the boats and got so sidetracked laughing that my tea went lukewarm."
+      "en": "When I stop the sea feels much closer. As we were getting sidetracked and laughing together the tea I held had become lukewarm."
     }
   },
   "guide": [
@@ -63,7 +63,7 @@
       "source_name": "備前観光協会・五味の市",
       "source": "https://bizen-kanko.com/member/gominoichi/",
       "title_en": "From the boats to Gomi Market",
-      "en": "Boats come and go between the islands around Hinase. The local fishing cooperative runs Gomi Market, where the catch changes with the seasons. After watching the boats, stop by to see what people are taking home. In winter, look for oysters."
+      "en": "Boats come and go. The cooperative runs Gomi Market where catches change seasonally. After you’ve watched boats, stop by. You can see what people buy to take home that day. I want to look out for oysters."
     },
     {
       "title_ja": "冬の日生カキオコ",
@@ -71,10 +71,10 @@
       "source_name": "備前観光協会・日生の食",
       "source": "https://bizen-kanko.com/course-hinasefood/",
       "title_en": "Oyster okonomiyaki in winter",
-      "en": "Hinase's kakioko is okonomiyaki cooked on a griddle with oysters in the batter. In winter, try a spot where you can watch the oysters go onto the griddle. The Gomi Market guide also lists fried oysters served with soft-serve ice cream."
+      "en": "For kakioko add oysters and grill the batter. When you come, it’s fun to find a place where you can see oysters go in. Fried oysters served with sweet ice cream are listed too."
     }
   ],
-  "text_en": "There are boats everywhere! I had hot tea by the water and it hit the spot.",
+  "text_en": "Lots of boats! I drank warm tea by the water. Delicious!",
   "theme": {
     "icon": "setouchi",
     "region": "瀬戸内",

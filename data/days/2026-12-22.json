@@ -43,23 +43,23 @@
   "tag": "#大阪天満宮",
   "japanese_level": "N5",
   "text_ja": "大阪天満宮へ行きました。大きい門がありました。上を見ました。わあ、太いなわですね！",
-  "text_en": "Went to Osaka Tenmangu. Looked up at the big gate and wow, that rope is thick!",
+  "text_en": "I went to Osaka Tenmangu. There was a big gate. I looked up. Wow, what a thick rope!",
   "readings": {
     "N4": {
       "ja": "大阪天満宮の門まで歩きながら、上を見ました。なわは私の腕よりずっと太かったです。",
-      "en": "Looked up on my way to the gate at Osaka Tenmangu. That rope was way thicker than my arm."
+      "en": "While walking to the gate at Osaka Tenmangu I looked up. The rope was thicker than my arm by far."
     },
     "N3": {
       "ja": "ピンクの旗の横を通って、大阪天満宮の門を見上げた。あんなに太いしめ縄、どうやって作るんだろう。",
-      "en": "Walked past the pink banners and looked up at the gate at Osaka Tenmangu. How do you even make a sacred rope that thick?"
+      "en": "I passed the pink flags and looked up at the gate at Osaka Tenmangu. How do they make a sacred rope that thick?"
     },
     "N2": {
       "ja": "大阪天満宮の門に近づくにつれて、しめ縄の太さに目を奪われた。あれを持ち上げるのに、何人いるんだろう。",
-      "en": "The closer I got to the gate at Osaka Tenmangu, the harder it was to look away from that massive rope. How many people does it take to lift it?"
+      "en": "As I approached the gate at Osaka Tenmangu, the thickness of the rope captured my attention. How many people are needed to lift it?"
     },
     "N1": {
       "ja": "遠くからは屋根の反りが目を引いたのに、大阪天満宮の門まで来ると、しめ縄をどうやってあの高さまで引き上げたのかが気になって、つい歩みが遅くなった。",
-      "en": "From a distance it was the curve of the roof that caught my eye. By the time I reached the gate at Osaka Tenmangu I’d slowed right down, wondering how they got that huge rope all the way up there."
+      "en": "From afar the roof curve caught my eye. When I came to the gate I began to wonder how they managed to hoist the rope to that height. Without thinking my steps became slower."
     }
   },
   "guide": [
@@ -67,7 +67,7 @@
       "title_ja": "門の天井に十二支",
       "ja": "大阪天満宮の南にある表大門では、しめ縄の下まで進んでから、もう一度上を見てみよう。天井には、十二支で方角を示す丸い方位盤がある。自分の干支はどこかな。",
       "title_en": "The zodiac overhead",
-      "en": "At the south gate of Osaka Tenmangu, walk under the sacred rope and look up again. A circular panel on the ceiling uses the twelve zodiac animals to mark directions. Can you spot yours?",
+      "en": "At the main gate located south of Osaka Tenmangu, go under the rope and try looking up once more. There is a round dial on the ceiling showing directions with the zodiac animals. Where is yours?",
       "source": "https://osaka-info.jp/special/universal/course01/spot03/",
       "source_name": "OSAKA-INFO 大阪天満宮"
     },
@@ -75,7 +75,7 @@
       "title_ja": "中村屋のコロッケ",
       "ja": "南森町駅から天神橋筋商店街を南へ入ってすぐ、右手に中村屋がある。コロッケはほんのり甘く、揚げたてはほくほく。帰りに一つ買って、まずはソースをつけずに食べてみたい。",
       "title_en": "A croquette from Nakamuraya",
-      "en": "Walk south into the Tenjinbashisuji shopping arcade from Minamimorimachi Station. Nakamuraya is just inside on the right. The croquettes are slightly sweet and fluffy straight out of the fryer. I want to get one on the way back and try the first bite without sauce.",
+      "en": "Just after you enter the shopping street southbound from Minamimorimachi Station, Nakamuraya is on the right. Its croquettes are slightly sweet and hot and fluffy when freshly fried. On my way back I’ll buy one and first want to try eating it without adding sauce.",
       "source": "https://www.web-joho.com/nakamuraya/",
       "source_name": "中村屋"
     }

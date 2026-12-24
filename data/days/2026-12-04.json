@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "博物館の前で休んで、地図を開きました。次はどの道を歩くか、ゆっくり考えました。",
-      "en": "I took a break outside the museum and unfolded my map. I gave myself time to pick which road to take next."
+      "en": "I rested and opened my map. I slowly considered which road to walk."
     },
     "N3": {
       "ja": "博物館の前の段に座って、赤穂の地図を広げた。次の場所だけ決めるつもりが、気になる道が増えてしまった。",
-      "en": "I sat down on the steps outside the museum and spread out my map of Akō. I only meant to pick one stop, and now I've got a few more streets I want to see."
+      "en": "I sat and spread out the map to decide my next stop. I ended up with more streets I became curious about."
     },
     "N2": {
       "ja": "赤穂の博物館の前でひと息ついた。地図を広げてみると、まっすぐ行くには遠回りになる道も、歩いてみたくなる。",
-      "en": "I took a breather outside the Akō museum. Once I opened the map, even the streets that would take me the long way around looked worth a walk."
+      "en": "I took a breather. When I tried opening the map, even roads where going straight would mean a detour made me want to try walking them."
     },
     "N1": {
       "ja": "次の行き先を決めるはずが、博物館の前で地図を眺める時間が長くなった。地図の上では何気ない曲がり角ほど、その先にどんな町並みがあるのか気にかかる。",
-      "en": "I meant to pick my next stop and ended up studying the map outside the museum for ages. The more ordinary a turn looks on paper, the more I want to see what the street looks like beyond it."
+      "en": "I meant to decide where to go. My time studying the map grew longer. An ordinary turn makes me wonder what kind of streets are beyond it."
     }
   },
   "guide": [
@@ -62,8 +62,8 @@
       "ja": "写真の赤穂市立歴史博物館は「塩と義士の館」とも呼ばれ、塩づくり、城下町、義士、旧上水道を扱う。先に塩と町の展示を見てから城跡の周辺を歩くと、この場所が武家の町であると同時に、塩と水で暮らしを支えた町だったことをたどれる。",
       "source_name": "赤穂市・赤穂市立歴史博物館",
       "source": "https://www.city.ako.lg.jp/mobile/edu/shougai/shisetsu/bunka/rekishi.html",
-      "title_en": "How salt shaped a castle town",
-      "en": "Akō's history museum, pictured here, covers saltmaking and the old castle town. It also tells the story of the Akō retainers and the old water supply. Start with the salt exhibits, then walk around the castle ruins with a better sense of how people here earned a living and got their water."
+      "title_en": "See salt and the castle town together",
+      "en": "Ako’s museum is called the Hall of Salt and Loyal Retainers. It covers salt, the castle town, retainers and waterworks. See the exhibits then walk around the ruins. You can trace how this place was a samurai town where salt and water sustained life."
     },
     {
       "title_ja": "塩味饅頭の小豆あん",
@@ -71,10 +71,10 @@
       "source_name": "赤穂市日本遺産ガイド・塩味饅頭",
       "source": "https://www.smartguide.name/akocity.salt-sg/guide/guide_detail.cfm?voice_data_id=38",
       "title_en": "Red bean sweets with a pinch of Akō salt",
-      "en": "Akō's shio-mi manjū are filled with sweet red bean paste seasoned with local salt. Some have a crumbly shell like rakugan, a pressed Japanese sweet. Try the shell first, then the filling. The salt comes through after the sweetness."
+      "en": "Ako cakes use local salt. Some wrap bean paste in a shell similar to rakugan that has a crumbly texture. Taste it to understand how the salt lingers after the sweetness."
     }
   ],
-  "text_en": "I stopped for a bit and checked the map. Where should I go next?",
+  "text_en": "I rested briefly and looked at the map.",
   "theme": {
     "icon": "setouchi",
     "region": "関西",

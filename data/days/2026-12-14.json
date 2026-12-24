@@ -23,23 +23,23 @@
   "tag": "#朝さんぽ",
   "japanese_level": "N5",
   "text_ja": "下に水がありました。大きく一歩！ 靴はぬれませんでした。",
-  "text_en": "Water on the floor! One big step and my shoes stayed dry.",
+  "text_en": "There was water below. One big step! My shoes didn’t get wet.",
   "readings": {
     "N4": {
       "ja": "市場の通路に水がたまっていました。大きな一歩で渡れました。",
-      "en": "There was a puddle in the market aisle. I made it across in one big step."
+      "en": "Water had collected in the market aisle. I could cross in one large step."
     },
     "N3": {
       "ja": "市場の通路で水たまりを見つけて、靴がぬれないように大股でまたいだ。",
-      "en": "I spotted a puddle in the market aisle and took a long stride to keep my shoes dry."
+      "en": "I spotted a puddle in the aisle and stepped over it so my shoes wouldn’t get wet."
     },
     "N2": {
       "ja": "水たまりに天井の明かりが映っていたおかげで、踏み込む前に気づいてまたげた。",
-      "en": "The ceiling light reflected in a puddle. I spotted it just in time to step over it."
+      "en": "The ceiling lights were reflected in the puddle so I noticed it before stepping in and could step over it."
     },
     "N1": {
       "ja": "薄暗い通路で足元にちらりと光が映らなければ、危うく水たまりに足を突っ込むところだった。",
-      "en": "If I hadn’t caught that glint on the dim aisle floor, I’d have stepped right into the puddle."
+      "en": "In the dim aisle, if the light hadn’t reflected briefly at my feet, I might well have plunged my foot into the puddle."
     }
   },
   "from_place_id": "osaka-namba-yasaka",
@@ -51,7 +51,7 @@
       "title_ja": "木津の朝市",
       "title_en": "Morning market",
       "ja": "木津卸売市場では一般客も楽しめる朝市が開かれる。朝市の日程を確認してから出かけよう。",
-      "en": "Kizu holds morning market events open to the public. Check the event dates before visiting.",
+      "en": "Kizu Wholesale Market holds a morning market anyone can enjoy. Check the schedule before heading out.",
       "source_name": "OSAKA-INFO · 木津市場",
       "source": "https://osaka-info.jp/spot/gastronomy-kizuichiba/"
     },
@@ -59,7 +59,7 @@
       "title_ja": "海鮮丼",
       "title_en": "Seafood rice bowl",
       "ja": "ご飯の上に魚介の刺身を盛る。次に市場で朝ご飯を食べるなら、その日の魚を聞いてから注文したい。",
-      "en": "Sliced seafood tops a bowl of rice. Next time I have breakfast at the market I’ll ask which fish are on offer.",
+      "en": "Heap sashimi on rice. Next time I eat breakfast here I’ll ask about that day’s fish before ordering.",
       "source_name": "Wikipedia · 海鮮丼",
       "source": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%AE%AE%E4%B8%BC"
     }

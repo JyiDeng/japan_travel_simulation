@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "姫路城の前の道をみんなといっしょに歩きました。後ろにお城の白い屋根が見えました。",
-      "en": "I walked with everyone along the path in front of Himeji Castle. I could see its white roof behind me."
+      "en": "I walked with everyone. I could see the white roof behind me."
     },
     "N3": {
       "ja": "姫路城の前で人の流れに入った。振り返るたびに、白い屋根が木の間に見えた。",
-      "en": "I joined the crowd outside Himeji Castle. Every time I looked back, I could see the white roof between the trees."
+      "en": "I joined the crowd. When I looked back I could see the white roof."
     },
     "N2": {
       "ja": "姫路城の前を人の流れに合わせて歩いた。少し離れると白い屋根が木の間に見え隠れして、今度はもっと近くで見上げたくなった。",
-      "en": "I went with the flow of people past Himeji Castle. Once I'd walked a little farther, its white roof kept peeking through the trees. Next time I want to stand close enough to look straight up."
+      "en": "Matching the crowd’s pace I walked on. When I moved away a little the white roof came in and out of view. I began wanting to look up from even closer."
     },
     "N1": {
       "ja": "姫路城の前を人の流れに身を任せて歩いた。白い屋根が見え隠れするたびに振り返ってしまい、城から離れる道のりまで妙に名残惜しかった。",
-      "en": "I let the crowd carry me past Himeji Castle. The white roof kept slipping in and out of view, and I kept turning back. I was oddly reluctant to leave, right down to the walk away."
+      "en": "I let the crowd guide me as I walked. The white roof kept appearing and disappearing. I ended up looking back and felt oddly reluctant to leave."
     }
   },
   "guide": [
@@ -62,8 +62,8 @@
       "ja": "姫路城は、白い姿から白鷺城とも呼ばれる。白漆喰は壁だけでなく、屋根瓦の継ぎ目にも使われている。入口から白い天守を見て、近づいたら黒っぽい瓦の間に白い線が入るところを探すと、遠くから城全体が白く見える理由が分かる。",
       "source_name": "姫路観光ナビ・姫路城のしっくい",
       "source": "https://www.himeji-kanko.jp/content/BW5w9q#page=10",
-      "title_en": "The white walls and roof of Himeji Castle",
-      "en": "Himeji Castle is also called White Heron Castle. White plaster covers the walls and fills the joints between the roof tiles. Look at the keep from the entrance, then get closer and find the white lines between the darker tiles. Those details help make the whole castle look white from a distance."
+      "title_en": "The whiteness is in the walls and roof",
+      "en": "Himeji Castle is called White Heron Castle. Plaster is used not just on the white walls. Look at the keep and come closer. Find the white lines that run between tiles to understand why the castle looks white."
     },
     {
       "title_ja": "生姜醤油の姫路おでん",
@@ -71,10 +71,10 @@
       "source_name": "姫路観光ナビ・姫路おでん",
       "source": "https://himeji-kanko.jp/gourmet/5/",
       "title_en": "Himeji oden with ginger soy sauce",
-      "en": "The local way to eat Himeji oden is with ginger soy sauce. Pick a piece of daikon that has soaked up the broth. Try it plain first, then add a little ginger soy sauce and taste the difference. It's a good hot dish after a walk to the castle."
+      "en": "You eat Himeji oden with ginger soy. Choose daikon that holds broth. Taste it as is, then dip it in a little sauce and eat to tell the difference. After I’ve walked I want to order something warm. I want to keep it in mind."
     }
   ],
-  "text_en": "I walked up to Himeji Castle. There are so many people here, and the castle is huge!",
+  "text_en": "I walked to Himeji Castle. There are many people and the castle is huge.",
   "theme": {
     "icon": "setouchi",
     "region": "関西",

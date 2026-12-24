@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "木が多いところに小さな橋がありました。橋の上で後ろを向いて、友だちに手をふりました。",
-      "en": "I found a little bridge among the trees. I turned around on it and waved to my friend."
+      "en": "Among many trees there was a little bridge. I turned and waved."
     },
     "N3": {
       "ja": "森の橋まで来て振り返ったら、友だちが少し後ろにいた。先に行かず、橋の上から手を振った。",
-      "en": "I reached the bridge in the woods and looked back. My friend was a little behind, so I waited on the bridge and waved."
+      "en": "I came to the bridge and looked back. My friend was a little behind so I didn’t go on and waved."
     },
     "N2": {
       "ja": "木立の間を進むにつれて、街の音が遠くなっていった。橋の上で振り返ると、友だちがこちらへ歩いてきたので、小さく手を振った。",
-      "en": "The city got quieter as I walked farther into the trees. I turned around on the bridge, saw my friend coming, and gave a little wave."
+      "en": "As I advanced the city gradually grew distant. I looked back at my friend walking toward me and waved slightly."
     },
     "N1": {
       "ja": "橋の上で振り返るまで、すぐそばに駅があることを忘れていた。木々の間から友だちの姿が見えて手を振ると、街からここまで、ほんの少しの道をずいぶん遠くまで来た気がした。",
-      "en": "I'd forgotten how close the station was until I stopped on the bridge. As I waved to my friend through the trees, that short walk from the city seemed to have taken us surprisingly far."
+      "en": "Looking back I could see the station was right nearby, something I had forgotten. As I waved I felt we had come quite far in just a little time."
     }
   },
   "guide": [
@@ -63,18 +63,18 @@
       "source_name": "神戸観光局・布引の滝の歩き方",
       "source": "https://www.feel-kobe.jp/column/nunobikifalls_morning/",
       "title_en": "Four waterfalls behind Shin-Kobe Station",
-      "en": "Nunobiki Falls is the name for four cascades, from Mentaki up to Ontaki, with Tsuzumigataki and Meotodaki along the way. Take the trail from the mountain side of Shin-Kobe Station and listen as the sound of the water changes. The photo is of a bridge in the park. I'm saving the falls themselves for another walk."
+      "en": "Nunobiki Falls is not one site. The name combines four waterfalls. Enter from the mountain side of Shin-Kobe and climb from Mentaki to enjoy the changing sound of falling water. I want to see the falls next time."
     },
     {
       "title_ja": "旧教会でミミパイを探す",
       "ja": "山から街に戻ったら、生田町のフロインドリーブへ。店とカフェは旧神戸ユニオン教会の建物にある。焼き菓子なら、ミミパイを探したい。薄い層が重なったパイを一枚、山道のあとにゆっくり食べる。",
       "source_name": "フロインドリーブ・教会カフェとミミパイ",
       "source": "https://h-freundlieb.com/pages/cafe",
-      "title_en": "A flaky pastry in an old church",
-      "en": "On the way back into town, stop at Freundlieb in Ikuta. The shop and café are inside the former Kobe Union Church. Look for their Mimi Pie, a pastry with thin, flaky layers. It sounds like a good thing to sit down with after the trail."
+      "title_en": "Look for Mimi Pie in an old church",
+      "en": "When I return to town I want to look for baked sweets at Freundlieb, which is in a former church. Mimi Pie has thin stacked layers. I’ll eat it slowly."
     }
   ],
-  "text_en": "There are trees everywhere! I waved to my friend from the bridge.",
+  "text_en": "Lots of trees! I waved from the bridge.",
   "theme": {
     "icon": "rokko",
     "region": "関西",

@@ -21,23 +21,23 @@
   "tag": "#大川の夜",
   "japanese_level": "N5",
   "text_ja": "夜、川のそばを歩きました。手がとても冷たかったです。橋の光が水の上に見えました。きれいでした。",
-  "text_en": "Went for a walk by the river tonight. My hands were freezing. The bridge lights looked so pretty on the water.",
+  "text_en": "I walked by the river at night. My hands were very cold. The bridge lights were visible on the water. They were beautiful.",
   "readings": {
     "N4": {
       "ja": "八軒家浜で手が冷たくなって、両手を口の近くに持ってきました。橋の光が水に映っていたので、少し立ち止まって見ました。",
-      "en": "My hands got cold at Hachikenyahama, so I held them close to my mouth. Then I stopped for a bit to watch the bridge lights on the water."
+      "en": "At Hachikenyahama my hands grew cold, so I brought both hands up to my mouth. The bridge lights were reflected in the water. I stopped briefly to look."
     },
     "N3": {
       "ja": "八軒家浜で冷えた手に息を吹きかけながら、川に映る橋の明かりを眺めた。水が動くたびに、黄色い光もゆれていた。",
-      "en": "I breathed into my hands to warm them up at Hachikenyahama and watched the bridge lights on the river. Every little ripple made the yellow light move."
+      "en": "At Hachikenyahama I blew on my chilled hands and gazed at the bridge lights reflected in the river. Each time the water moved, the yellow lights were swaying too."
     },
     "N2": {
       "ja": "手が冷えきっていたので、口元に寄せて息を吹きかけた。橋の下から伸びる光が波に合わせて細かくゆれるのを見ていたら、もう少しここにいたくなった。",
-      "en": "My hands were so cold I held them up to my mouth and blew on them. I watched the light from under the bridge shiver with the ripples and decided to stay a little longer."
+      "en": "My hands were chilled through so I drew them to my mouth and blew on them. I was watching the light stretch from under the bridge and quiver slightly in time with the waves when I began wanting to stay here a little longer."
     },
     "N1": {
       "ja": "指先が冷えて、両手を口元に寄せたまま、八軒家浜の柵の手前で足を止めた。橋の明かりが水の上で細く伸びては途切れる。その繰り返しを見ているうちに、帰りの電車を一本遅らせてもいい気がしてきた。",
-      "en": "My fingertips were freezing, so I stopped by the railing at Hachikenyahama with my hands cupped near my mouth. The bridge lights stretched out across the water, broke up, then came together again. I figured I could catch the next train home."
+      "en": "My fingertips grew cold. With both hands drawn to my mouth I stopped before the railing at Hachikenyahama. The bridge lights stretched into thin lines and broke off. As I was watching that repeat, I began to feel it would be fine to delay my trip home by one train."
     }
   },
   "guide": [
@@ -45,15 +45,15 @@
       "title_ja": "船着場の石灯籠",
       "ja": "八軒家浜の遊歩道には、昔の図面をもとに復元した石灯籠が立つ。地元の町人が、夜に船を乗り降りする人のために設けた明かりだ。遊歩道を歩きながら探してみたい。",
       "title_en": "Look for the stone lantern",
-      "en": "The stone lantern on the Hachikenyahama promenade was rebuilt from an old drawing. Local townspeople originally put up a lantern here to help passengers get on and off boats safely after dark. Look for it as you walk past the docks.",
+      "en": "A stone lantern restored from old plans stands on the Hachikenyahama promenade. Local merchants provided light for people boarding and leaving boats at night. While walking there I want to try finding it.",
       "source": "https://osakamania.jp/mania/night-view/",
       "source_name": "Osaka Metro オオサカマニア"
     },
     {
       "title_ja": "まぐろをまぶした昆布",
       "ja": "天満橋駅の向かいにある永田屋昆布の「黒潮」は、北海道道南の肉厚な真昆布を直火で炊き、鹿児島産のまぐろ節を使ったでんぶをまぶした品。温かいご飯にのせたり、お茶漬けにしたりして食べられる。",
-      "title_en": "Kelp with flaked tuna",
-      "en": "Nagataya Konbu, across from Temmabashi Station, makes a kelp dish called Kuroshio. They simmer thick kelp from southern Hokkaido over direct heat and coat it with fine flakes made from dried tuna from Kagoshima. Try it on hot rice or in ochazuke, rice with tea poured over it.",
+      "title_en": "Kelp coated with tuna",
+      "en": "Nagata-ya Kombu is opposite Temmabashi Station. For Kuroshio they simmer thick southern Hokkaido kelp over direct heat and coat it with flakes made using dried Kagoshima tuna. You can eat it by putting it on warm rice or making ochazuke with it.",
       "source": "https://www.nagatayakonbu.jp/",
       "source_name": "永田屋昆布本店"
     }

@@ -37,19 +37,19 @@
   "readings": {
     "N4": {
       "ja": "田んぼの道を歩いていると、向こうにお寺の塔が見えました。空が青くて、もう少し歩きたくなりました。",
-      "en": "I spotted the temple tower while walking through the rice fields. With a sky this blue, I wanted to keep going a little longer."
+      "en": "As I was walking I could see the pagoda. The sky was blue and I began wanting to walk a little longer."
     },
     "N3": {
       "ja": "五重塔を目印に、田んぼの間の道をのんびり歩いた。急がなくていい日は、道そのものが楽しい。",
-      "en": "I took the path between the rice fields and kept the five-story pagoda in sight. With nowhere to rush off to, the walk itself was the fun part."
+      "en": "I walked leisurely through the fields. It was fine not to hurry. That was the fun part."
     },
     "N2": {
       "ja": "田んぼの間を抜けるにつれて、五重塔の屋根が一段ずつはっきり見えてきた。今日は着く時間を気にせず、この道を最後まで歩きたい。",
-      "en": "The farther I walked through the rice fields, the clearer each tier of the pagoda's roof became. I wanted to walk this path to the end with no arrival time in mind."
+      "en": "As I passed through the fields the tiers began to appear clearly. Without setting an arrival time for getting there, I wanted to walk this path."
     },
     "N1": {
       "ja": "広々とした田んぼの先に、小さく五重塔が浮かんでいた。近づくごとに形が変わるのを眺めているうちに、いつもよりずいぶん歩幅が小さくなっていた。",
-      "en": "The five-story pagoda looked tiny beyond the rice fields. I kept watching its shape change as I got closer and realized I'd been taking much smaller steps than usual."
+      "en": "The fields had a wide open view. The pagoda was floating like a tiny shape beyond them. As I approached I was watching its shape change. My steps had become much smaller."
     }
   },
   "guide": [
@@ -58,8 +58,8 @@
       "ja": "備中国分寺の五重塔は約34メートル。吉備路では田んぼの先に塔が立つので、境内に入る前から姿が見える。写真のように離れた場所から眺めて、道を進むたびに塔と畑の距離がどう見えるか比べたい。県の自転車道は造山古墳や吉備津神社にもつながる。",
       "source_name": "岡山県観光連盟・吉備路自転車道",
       "source": "https://www.okayama-kanko.jp/hareiro-cycling/route/route07.html",
-      "title_en": "A pagoda across the rice fields",
-      "en": "Bitchū Kokubun-ji's five-story pagoda stands about 34 meters tall. You can see it across the fields long before you enter the temple grounds. Start from a distance, as in the photo, and see how the view changes as you walk. The prefectural bike route also reaches the Tsukuriyama burial mound and Kibitsu Shrine."
+      "title_en": "View the pagoda from the rice fields",
+      "en": "The pagoda stands about 34 meters tall. Before you enter you can see it. View it from far away, then advance. I want to compare how it looks. The cycle route leads to other sites."
     },
     {
       "title_ja": "総社のパンを一つ",
@@ -67,10 +67,10 @@
       "source_name": "岡山観光WEB・総社のパン屋",
       "source": "https://www.okayama-kanko.jp/okatabi/1183/page",
       "title_en": "A bread stop in Sōja",
-      "en": "The Pan World Sōja project introduces the city's local bakeries. Near Bitchū Kokubun-ji, Sun Road Kibiji has one of its own. Pick up something that looks good as you walk by. It's an easy way to make the afternoon's walk feel like a day out in Sōja."
+      "en": "Under the name Pan World Soja, the city is introducing local bakeries. There is one at Sun Road Kibiji. Before you hurry to find a big meal, choosing a favorite bread while walking is typical of this area."
     }
   ],
-  "text_en": "That sky is so blue! I took my time walking through the rice fields. There's a temple up ahead.",
+  "text_en": "The sky is blue! I walked slowly through rice fields. There is a temple ahead.",
   "theme": {
     "icon": "setouchi",
     "region": "瀬戸内",

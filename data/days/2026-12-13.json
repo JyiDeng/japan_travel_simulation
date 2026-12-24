@@ -23,23 +23,23 @@
   "tag": "#神社さんぽ",
   "japanese_level": "N5",
   "text_ja": "大きいですね！ 少し後ろに行って、写真を撮りました。",
-  "text_en": "It’s huge! I stepped back a little to take a picture.",
+  "text_en": "It is huge! I went back a little and took a photo.",
   "readings": {
     "N4": {
       "ja": "獅子の耳まで撮りたくて、少し後ろに下がりました。",
-      "en": "I stepped back a little to get the lion’s ears in the photo."
+      "en": "I wanted to photograph even the lion’s ears so I stepped back a little."
     },
     "N3": {
       "ja": "耳が切れそうだったので、一歩下がってスマホを横にした。",
-      "en": "I was about to cut off the ears, so I stepped back and turned my phone sideways."
+      "en": "The ears might get cut off so I stepped back and turned my phone sideways."
     },
     "N2": {
       "ja": "大きな口に気を取られて、もう少しで両耳を入れずに撮るところだった。",
-      "en": "I was so focused on the mouth I nearly cropped both ears out."
+      "en": "The huge mouth captured my attention. I came just short of taking a photo without including both ears."
     },
     "N1": {
       "ja": "口元に気を取られるあまり、画面の端からはみ出した耳に、シャッターを切る寸前まで気づかなかった。",
-      "en": "I was so intent on the mouth that I only noticed the ears outside the frame just before I took the shot."
+      "en": "The mouth absorbed my attention so I didn’t notice the ears sticking out of the frame until just before I pressed the shutter."
     }
   },
   "from_place_id": "osaka-dotonbori-ebisubashi",
@@ -51,7 +51,7 @@
       "title_ja": "獅子殿",
       "title_en": "The lion stage",
       "ja": "境内の獅子殿は大きく開いた口が舞台になっている。正面からは上下の歯の間に舞台の床が見える。",
-      "en": "The open mouth forms a stage. Look between the teeth to see the stage floor.",
+      "en": "The lion hall’s mouth, wide open, has become a stage. You can see its floor between the teeth.",
       "source_name": "Wikipedia · 難波八阪神社",
       "source": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE"
     },
@@ -59,7 +59,7 @@
       "title_ja": "きつねうどん",
       "title_en": "Kitsune udon",
       "ja": "甘辛く煮た油揚げをうどんにのせる。難波を歩いた後は、だしを吸った油揚げを味わいたい。",
-      "en": "Sweet and savory fried tofu tops this noodle soup. After walking around Namba I’d like to try the broth-soaked tofu.",
+      "en": "Place tofu simmered in a sweet and salty sauce on udon. After walking around Namba I want to savor tofu that has absorbed broth.",
       "source_name": "Wikipedia · きつね_(麺類)",
       "source": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%81%A4%E3%81%AD_%28%E9%BA%BA%E9%A1%9E%29"
     }

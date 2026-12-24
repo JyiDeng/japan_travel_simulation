@@ -232,6 +232,18 @@ def render_photo(day, original, edited):
     return base
 
 
+def check_translations(day, texts):
+    translations = {day["japanese_level"]: day["text_en"]}
+    translations.update({level: row["en"] for level, row in day["readings"].items()})
+    for i, note in enumerate(day["guide"]):
+        translations[f"title{i}"] = note["title_en"]
+        translations[f"guide{i}"] = note["en"]
+    for key, translation in translations.items():
+        marked = texts.get(day["date"] + key)
+        if marked and re.sub(r"\[\d+ ([^\]]+)\]", r"\1", marked) != translation:
+            raise ValueError(f"{day['date']} {key} 的英文与词汇表对照译文不一致，请核对日文后同步修改。")
+
+
 def public_entry(day):
     entry = {key: day[key] for key in ("date", "place", "caption", "alt", "tag", "author", "license", "source")}
     entry.update({key: day[key] for key in (*TEXT_FIELDS, *PLACE_FIELDS) if key in day})
@@ -315,6 +327,10 @@ def rebuild(history):
             notes += [f'{day["route"]}，约 {day["distance_km"]:g} 公里。'
                       f' [查看路线资料]({day["route_source"]})', ""]
     write_text(ROOT / "照片来源.md", "\n".join(notes))
+    study = (DATA / "word-study.js").read_text(encoding="utf-8")
+    texts = json.loads(study.split("=", 1)[1].strip().rstrip(";"))["texts"]
+    for day in history:
+        check_translations(day, texts)
     entries = [public_entry(day) for day in reversed(history)]
     write_text(ROOT / "feed.xml", rss_feed(entries))
     rendered = json.dumps(entries, ensure_ascii=False, indent=2)

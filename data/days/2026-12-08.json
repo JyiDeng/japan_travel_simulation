@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "大阪駅に着きました。広いところを人といっしょに歩きました。明日は大阪の町も歩きたいです。",
-      "en": "I got to Osaka Station and walked through the big hall with everyone else. Tomorrow I want to get out and explore Osaka on foot."
+      "en": "I arrived at Osaka Station and walked through the spacious hall. Tomorrow I want to walk around Osaka."
     },
     "N3": {
       "ja": "大阪駅の広場を人の流れに沿って歩いた。今日はまず到着。明日は商店街で、いい匂いのする方へ歩いてみたい。",
-      "en": "I followed the crowd through the concourse at Osaka Station. I've made it here. Tomorrow I'm heading to a shopping street and following whatever smells good."
+      "en": "Following the crowd I walked through Osaka Station. Tomorrow I’ll first head to a shopping street. Wherever there is a good smell I want to try walking."
     },
     "N2": {
       "ja": "大阪駅に着くと、広場を行き交う人の流れに入った。明日は長屋の残る空堀へ。商店街で昆布屋を探すところから始めよう。",
-      "en": "I arrived at Osaka Station and fell in with the crowd crossing the concourse. Tomorrow I'm heading to Karahori, where the old row houses are still standing. I'll start by finding a kombu shop."
+      "en": "I arrived at Osaka Station and joined people coming and going. In Karahori where old houses remain, I’ll start by looking for a kombu shop."
     },
     "N1": {
       "ja": "大阪駅の広場で人波に混じった。旅先に着いた実感は、明日あたり、空堀の路地で角を間違えたり、昆布屋の前で足を止めたりして、少しずつ湧いてくる気がする。",
-      "en": "I got swept up in the crowd at Osaka Station. I think it'll really hit me that I've arrived tomorrow, when I take a wrong turn in Karahori or stop outside a kombu shop."
+      "en": "I mingled with the crowd. The feeling that I’ve arrived may begin to well up a little tomorrow when I take a wrong turn or stop at a shop and do things like that, or so I feel."
     }
   },
   "guide": [
@@ -63,7 +63,7 @@
       "source_name": "大阪観光局・空堀商店街",
       "source": "https://osaka-info.jp/experience/ja/osaka/spot/520",
       "title_en": "Old row houses and kombu shops in Karahori",
-      "en": "The day after arriving at Osaka Station, I'd like to walk along Karahori Shopping Street from Tanimachi Rokuchōme. Fishmongers and kombu shops are part of everyday shopping here. Head down a side lane to find businesses in old row houses. The kombu on the shelves is a good clue to what people here put in their dashi."
+      "en": "The day after I arrive I want to walk from Tanimachi Rokuchome through Karahori. Fish and kombu shops line the street. Go a little farther in and there are shops using old row houses. I’ll try imagining what dishes people who buy kombu use it in."
     },
     {
       "title_ja": "会津屋でたこ焼きとラヂオ焼き",
@@ -71,18 +71,18 @@
       "source_name": "会津屋・店の来歴",
       "source": "https://www.aiduya.com/about/",
       "title_en": "Takoyaki and rajio-yaki at Aizuya",
-      "en": "At Aizuya the dashi is already in the takoyaki batter. Try the first bite plain so you can taste it. The shop traces it back to rajio-yaki, made with meat and konjac. I'd order the two together to see how the fillings and batter taste side by side."
+      "en": "At Aizuya the batter is flavored with broth. First eat it without adding sauce to recognize that flavor. Earlier there was rajio-yaki filled with meat and konjac. I’d choose the two that look alike and like to compare fillings and batter."
     },
     {
       "title_ja": "もう一日は中之島の川沿い",
       "ja": "梅田から中之島へ出たら、堂島川と土佐堀川の間を歩く。中央公会堂は1918年に完成した赤れんがの建物。川沿いの離れたところと建物の正面で見方を変えると、水辺と近代建築が近い大阪の街並みを写しやすい。",
       "source_name": "大阪観光局・中之島の中央公会堂",
       "source": "https://osaka-info.jp/images/uniquevenues_jp.pdf#page=4",
-      "title_en": "Another day by the river on Nakanoshima",
-      "en": "From Umeda, head to Nakanoshima and walk between the Dōjima and Tosabori rivers. Osaka City Central Public Hall is a red-brick building completed in 1918. See it first from farther along the river, then walk up to the front. The two views show how close the water and the city's modern architecture are."
+      "title_en": "Another day by the river in Nakanoshima",
+      "en": "Once you come out at Nakanoshima, walk between the rivers. The red brick hall was completed in 1918. From a spot farther away and then the front, change how you look to photograph how close the water and architecture are."
     }
   ],
-  "text_en": "I made it to Osaka Station! It's packed, and the hall is so bright.",
+  "text_en": "I came to Osaka Station. It’s full of people and very bright.",
   "theme": {
     "icon": "osaka",
     "region": "関西",

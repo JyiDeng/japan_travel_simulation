@@ -25,19 +25,19 @@
   "readings": {
     "N4": {
       "ja": "池に木が映っていました。上と下に同じ木が見えます。",
-      "en": "I could see each tree twice, once above the pond and once in it."
+      "en": "Trees were reflected in the pond. I can see the same trees twice."
     },
     "N3": {
       "ja": "池に映った木を見ていたら、向こうにお城が見えた。",
-      "en": "I was watching the trees in the pond when I spotted the castle beyond them."
+      "en": "As I was watching trees reflected in the pond I could see the castle."
     },
     "N2": {
       "ja": "水面に映る木の先まで目をやると、木々の間からお城がのぞいていた。",
-      "en": "I followed the reflections across the pond and saw the castle peeking through the trees."
+      "en": "I directed my gaze past trees reflected in the water. The castle was peeking out between them."
     },
     "N1": {
       "ja": "水面の木々に見入っていたせいか、顔を上げるまで、あの立派な天守が目に入らなかった。",
-      "en": "I was so taken with the reflections that I missed the whole castle keep until I looked up."
+      "en": "I was absorbed in watching the reflections. Until I raised my gaze that impressive keep never entered my view."
     }
   },
   "guide": [
@@ -47,7 +47,7 @@
       "source_name": "岡山後楽園・園内のみどころ",
       "source": "https://okayama-korakuen.jp/midokoro/midokoro.html",
       "title_en": "Sawa-no-Ike Pond and Yūishinzan Hill",
-      "en": "Okayama Kōrakuen is an Edo-period garden built for a feudal lord. From Yūishinzan Hill, you see the central pond and lawns from above. Walk by the water first, then head uphill to see how much the same garden changes with your point of view."
+      "en": "Okayama Korakuen is a historic garden. Climb Yuishinzan after you walk by the water. From a different height you can see the pond you saw earlier. View it from slightly higher up and you can appreciate the appeal of changing perspective."
     },
     {
       "title_ja": "祝いの日の岡山ばらずし",
@@ -55,7 +55,7 @@
       "source_name": "農林水産省・岡山ばらずし",
       "source": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_1_okayama.html",
       "title_en": "Okayama's festival sushi",
-      "en": "Okayama bara-zushi brings seafood and seasonal vegetables together with vinegared rice. Locals also call it matsuri-zushi, and it's been served at festivals, celebrations, and when people come to visit. Look for toppings like shrimp and conger eel, which can vary by shop and season."
+      "en": "Bara-zushi combines rice with seafood and vegetables. Also called matsuri-zushi, it has long been made to entertain guests. Look at what toppings sit on the rice to enjoy seasonal variety."
     }
   ],
   "text_en": "I looked at the pond. There are trees in the water too!",
