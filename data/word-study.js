@@ -367,7 +367,15 @@ window.wordStudy = {
     "変《か》わる": "change|vary",
     "つながる": "connect|lead to",
     "紹介《しょうかい》する": "introduce|present",
-    "好《す》き": "liked|favorite"
+    "好《す》き": "liked|favorite",
+    "流《なが》れる": "flow|run",
+    "澄《す》ます": "listen closely|clear",
+    "立《た》ち上《あ》がる": "stand up|rise",
+    "惜《お》しい": "reluctant to part with|regrettable",
+    "初《はじ》めて": "for the first time|only then",
+    "ぶつかる": "hit|bump into",
+    "泡立《あわだ》つ": "foam|froth",
+    "さまざま": "various|diverse"
   },
   "texts": {
     "2026-12-23N5": "I [1 went] to Nakanoshima. I [3 took] a photo of a [2 red] building. The [4 blue] sky [5 was beautiful] too.",
@@ -565,7 +573,16 @@ window.wordStudy = {
     "2026-12-03title1": "Hinase oyster okonomiyaki in winter",
     "2026-12-15title1": "One freshly fried skewer",
     "2026-12-01title1": "One piece of bread in Soja",
-    "2026-12-02title1": "Okayama's festival-day sushi"
+    "2026-12-02title1": "Okayama's festival-day sushi",
+    "2026-12-24N5": "I [1 sat] on a stone in Utsubo Park. I [2 closed] my eyes and [3 listened] to the sound of the water. It was a [4 lovely] sound.",
+    "2026-12-24N4": "I [1 sat] on a stone by the stream in Utsubo Park. When I [2 closed] my eyes, I [4 could hear] the sound of the water [3 clearly].",
+    "2026-12-24N3": "I [2 tried] [1 closing] my eyes by the stream in Utsubo Park. The sound of water [3 flowing] between the stones [4 sounded] closer than before.",
+    "2026-12-24N2": "I [3 sat] on a stone in Utsubo Park, planning to [2 rest] [1 a little]. As I [4 closed] my eyes and [5 listened closely] to the sound of the water, I [8 grew] [7 reluctant] to [6 stand up].",
+    "2026-12-24N1": "By the stream in Utsubo Park, it was [2 only when] I [1 closed] my eyes that I [10 noticed] [9 there were] two sounds in the murmur I [4 had] [3 thought] was a single sound, a [6 high] note as the water [5 hit] the stones and a sound that [8 resonated] [7 low].",
+    "2026-12-24title0": "The stream in the rose garden",
+    "2026-12-24guide0": "In the stream, water [3 foams] [2 white] between the [1 round] stones. About 190 varieties of roses from [4 different] regions of the world [6 are] [5 gathered] in the rose garden at Utsubo Park.",
+    "2026-12-24title1": "French toast in Kyomachibori",
+    "2026-12-24guide1": "At Pan to Espresso to in Kyomachibori, which [1 lies] north of the park, French toast [3 made with] a loaf [2 called] Mou was popular. Next time I [4 want to buy] Mou and [5 eat it] in the park."
   },
   "levels": {
     "行《い》く": "N5",
@@ -935,7 +952,15 @@ window.wordStudy = {
     "変《か》わる": "N4",
     "つながる": "N3",
     "紹介《しょうかい》する": "N4",
-    "好《す》き": "N5"
+    "好《す》き": "N5",
+    "流《なが》れる": "N4",
+    "澄《す》ます": "N2",
+    "立《た》ち上《あ》がる": "N3",
+    "惜《お》しい": "N2",
+    "初《はじ》めて": "N5",
+    "ぶつかる": "N3",
+    "泡立《あわだ》つ": "N1",
+    "さまざま": "N3"
   },
   "context": {
     "2026-12-23N2": {
@@ -1122,6 +1147,61 @@ window.wordStudy = {
     "2026-12-01N2": {
       "間": "between",
       "気": 7
+    },
+    "2026-12-24N5": {
+      "靱公園": "Utsubo Park"
+    },
+    "2026-12-24N4": {
+      "靱公園": "Utsubo Park",
+      "小川": "stream",
+      "そば": "by"
+    },
+    "2026-12-24N3": {
+      "靱公園": "Utsubo Park",
+      "小川": "stream",
+      "そば": "by",
+      "近く": "closer",
+      "間": "between"
+    },
+    "2026-12-24N2": {
+      "靱公園": "Utsubo Park",
+      "耳": 5
+    },
+    "2026-12-24N1": {
+      "靱公園": "Utsubo Park",
+      "小川": "stream",
+      "中": "in the murmur",
+      "気": 10
+    },
+    "2026-12-24title0": {
+      "小川": "stream",
+      "バラ園": "rose garden"
+    },
+    "2026-12-24guide0": {
+      "靱公園": "Utsubo Park",
+      "小川": "stream",
+      "間": "between",
+      "バラ園": "rose garden",
+      "バラ": "roses",
+      "地域": "regions",
+      "約": "About",
+      "品種": "varieties",
+      "世界": "world",
+      "190": "190"
+    },
+    "2026-12-24title1": {
+      "京町堀": "Kyomachibori",
+      "フレンチトースト": "French toast"
+    },
+    "2026-12-24guide1": {
+      "京町堀": "Kyomachibori",
+      "北側": "north",
+      "パンとエスプレッソと": "Pan to Espresso to",
+      "フレンチトースト": "French toast",
+      "食パン": "loaf",
+      "ムー": "Mou",
+      "人気": "popular",
+      "ムーを": 4
     }
   }
 };

@@ -1,5 +1,346 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-24",
+    "place": "靱公園",
+    "caption": "水の音",
+    "alt": "靱公園の小川のそばで、黒いコートのみのりが石に腰を下ろし、目を閉じて水の音を聞いています。",
+    "tag": "#靱公園",
+    "author": "TheKjozk",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_Chome-9_Utsubohonmachi,_Nishi-ku,_%C5%8Csaka-shi,_%C5%8Csaka-fu_550-0004,_Japan_-_panoramio_(6).jpg",
+    "text_ja": "靱公園の石に座りました。目を閉じて、水の音を聞きました。いい音でした。",
+    "text_en": "I sat on a stone in Utsubo Park. I closed my eyes and listened to the sound of the water. It was a lovely sound.",
+    "japanese_level": "N5",
+    "furigana": [
+      "靱《うつぼ》公園《こうえん》",
+      "#靱《うつぼ》公園《こうえん》",
+      "水《みず》の音《おと》",
+      "靱《うつぼ》公園《こうえん》の石《いし》に座《すわ》りました。目《め》を閉《と》じて、水《みず》の音《おと》を聞《き》きました。いい音《おと》でした。",
+      "関西《かんさい》 / 大阪《おおさか》・西区《にしく》",
+      "街《まち》の緑《みどり》",
+      "靱《うつぼ》公園《こうえん》で、小川《おがわ》のそばの石《いし》に座《すわ》りました。目《め》を閉《と》じると、水《みず》の音《おと》がよく聞《き》こえました。",
+      "靱《うつぼ》公園《こうえん》の小川《おがわ》のそばで、目《め》を閉《と》じてみた。石《いし》の間《あいだ》を流《なが》れる水《みず》の音《おと》が、さっきより近《ちか》くに聞《き》こえた。",
+      "靱《うつぼ》公園《こうえん》で少《すこ》し休《やす》むつもりで石《いし》に座《すわ》った。目《め》を閉《と》じて水《みず》の音《おと》に耳《みみ》を澄《す》ますうちに、立《た》ち上《あ》がるのが惜《お》しくなった。",
+      "靱《うつぼ》公園《こうえん》の小川《おがわ》で、目《め》を閉《と》じて初《はじ》めて、ひとつの音《おと》だと思《おも》っていたせせらぎの中《なか》に、石《いし》にぶつかる高《たか》い音《おと》と、低《ひく》く響《ひび》く音《おと》があることに気《き》づいた。",
+      "バラ園《えん》の小川《おがわ》",
+      "小川《おがわ》では、丸《まる》い石《いし》の間《あいだ》で水《みず》が白《しろ》く泡立《あわだ》つ。靱《うつぼ》公園《こうえん》のバラ園《えん》には、世界《せかい》のさまざまな地域《ちいき》から約《やく》190品種《ひんしゅ》のバラが集《あつ》まっている。",
+      "靱《うつぼ》公園《こうえん》 バラ園《えん》について",
+      "京町堀《きょうまちぼり》のフレンチトースト",
+      "公園《こうえん》の北側《きたがわ》にある京町堀《きょうまちぼり》の「パンとエスプレッソと」では、「ムー」という食《しょく》パンを使《つか》ったフレンチトーストが人気《にんき》だった。今度《こんど》はムーを買《か》って、公園《こうえん》で食《た》べたい。",
+      "船場《せんば》経済新聞《けいざいしんぶん》"
+    ],
+    "readings": {
+      "N4": {
+        "ja": "靱公園で、小川のそばの石に座りました。目を閉じると、水の音がよく聞こえました。",
+        "en": "I sat on a stone by the stream in Utsubo Park. When I closed my eyes, I could hear the sound of the water clearly."
+      },
+      "N3": {
+        "ja": "靱公園の小川のそばで、目を閉じてみた。石の間を流れる水の音が、さっきより近くに聞こえた。",
+        "en": "I tried closing my eyes by the stream in Utsubo Park. The sound of water flowing between the stones sounded closer than before."
+      },
+      "N2": {
+        "ja": "靱公園で少し休むつもりで石に座った。目を閉じて水の音に耳を澄ますうちに、立ち上がるのが惜しくなった。",
+        "en": "I sat on a stone in Utsubo Park, planning to rest a little. As I closed my eyes and listened closely to the sound of the water, I grew reluctant to stand up."
+      },
+      "N1": {
+        "ja": "靱公園の小川で、目を閉じて初めて、ひとつの音だと思っていたせせらぎの中に、石にぶつかる高い音と、低く響く音があることに気づいた。",
+        "en": "By the stream in Utsubo Park, it was only when I closed my eyes that I noticed there were two sounds in the murmur I had thought was a single sound, a high note as the water hit the stones and a sound that resonated low."
+      }
+    },
+    "coordinates": [
+      34.685864,
+      135.494707
+    ],
+    "guide": [
+      {
+        "title_ja": "バラ園の小川",
+        "ja": "小川では、丸い石の間で水が白く泡立つ。靱公園のバラ園には、世界のさまざまな地域から約190品種のバラが集まっている。",
+        "source": "https://utsubotennis.osaka/rose_garden/",
+        "source_name": "靱公園 バラ園について",
+        "title_en": "The stream in the rose garden",
+        "en": "In the stream, water foams white between the round stones. About 190 varieties of roses from different regions of the world are gathered in the rose garden at Utsubo Park."
+      },
+      {
+        "title_ja": "京町堀のフレンチトースト",
+        "ja": "公園の北側にある京町堀の「パンとエスプレッソと」では、「ムー」という食パンを使ったフレンチトーストが人気だった。今度はムーを買って、公園で食べたい。",
+        "source": "https://semba.keizai.biz/headline/626/",
+        "source_name": "船場経済新聞",
+        "title_en": "French toast in Kyomachibori",
+        "en": "At Pan to Espresso to in Kyomachibori, which lies north of the park, French toast made with a loaf called Mou was popular. Next time I want to buy Mou and eat it in the park."
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "大阪・西区",
+      "lens": "街の緑"
+    },
+    "image": "assets/photos/2026-12-24-scene.jpg",
+    "thumb": "assets/photos/2026-12-24-scene-thumb.webp",
+    "vocabulary": {
+      "N5": [
+        [
+          "godan",
+          "座《すわ》る",
+          "座りました",
+          6
+        ],
+        [
+          "ichidan",
+          "閉《と》じる",
+          "閉じて",
+          14
+        ],
+        [
+          "godan",
+          "聞《き》く",
+          "聞きました",
+          22
+        ],
+        [
+          "i",
+          "いい",
+          "いい",
+          28
+        ]
+      ],
+      "N4": [
+        [
+          "godan",
+          "座《すわ》る",
+          "座りました",
+          13
+        ],
+        [
+          "ichidan",
+          "閉《と》じる",
+          "閉じる",
+          21
+        ],
+        [
+          "adv",
+          "よく",
+          "よく",
+          30
+        ],
+        [
+          "ichidan",
+          "聞《き》こえる",
+          "聞こえました",
+          32
+        ]
+      ],
+      "N3": [
+        [
+          "ichidan",
+          "閉《と》じる",
+          "閉じて",
+          13
+        ],
+        [
+          "ichidan",
+          "みる",
+          "みた",
+          16
+        ],
+        [
+          "ichidan",
+          "流《なが》れる",
+          "流れる",
+          23
+        ],
+        [
+          "ichidan",
+          "聞《き》こえる",
+          "聞こえた",
+          39
+        ]
+      ],
+      "N2": [
+        [
+          "adv",
+          "少《すこ》し",
+          "少し",
+          4
+        ],
+        [
+          "godan",
+          "休《やす》む",
+          "休む",
+          6
+        ],
+        [
+          "godan",
+          "座《すわ》る",
+          "座った",
+          14
+        ],
+        [
+          "ichidan",
+          "閉《と》じる",
+          "閉じて",
+          20
+        ],
+        [
+          "godan",
+          "澄《す》ます",
+          "澄ます",
+          29
+        ],
+        [
+          "godan",
+          "立《た》ち上《あ》がる",
+          "立ち上がる",
+          36
+        ],
+        [
+          "i",
+          "惜《お》しい",
+          "惜しく",
+          43
+        ],
+        [
+          "godan",
+          "なる",
+          "なった",
+          46
+        ]
+      ],
+      "N1": [
+        [
+          "ichidan",
+          "閉《と》じる",
+          "閉じて",
+          10
+        ],
+        [
+          "adv",
+          "初《はじ》めて",
+          "初めて",
+          13
+        ],
+        [
+          "godan",
+          "思《おも》う",
+          "思って",
+          24
+        ],
+        [
+          "ichidan",
+          "いる",
+          "いた",
+          27
+        ],
+        [
+          "godan",
+          "ぶつかる",
+          "ぶつかる",
+          39
+        ],
+        [
+          "i",
+          "高《たか》い",
+          "高い",
+          43
+        ],
+        [
+          "i",
+          "低《ひく》い",
+          "低く",
+          48
+        ],
+        [
+          "godan",
+          "響《ひび》く",
+          "響く",
+          50
+        ],
+        [
+          "godan",
+          "ある",
+          "ある",
+          54
+        ],
+        [
+          "godan",
+          "気《き》づく",
+          "気づいた",
+          59
+        ]
+      ],
+      "guide0": [
+        [
+          "i",
+          "丸《まる》い",
+          "丸い",
+          5
+        ],
+        [
+          "i",
+          "白《しろ》い",
+          "白く",
+          13
+        ],
+        [
+          "godan",
+          "泡立《あわだ》つ",
+          "泡立つ",
+          15
+        ],
+        [
+          "na",
+          "さまざま",
+          "さまざまな",
+          32
+        ],
+        [
+          "godan",
+          "集《あつ》まる",
+          "集まって",
+          51
+        ],
+        [
+          "ichidan",
+          "いる",
+          "いる",
+          55
+        ]
+      ],
+      "guide1": [
+        [
+          "godan",
+          "ある",
+          "ある",
+          6
+        ],
+        [
+          "godan",
+          "いう",
+          "いう",
+          32
+        ],
+        [
+          "godan",
+          "使《つか》う",
+          "使った",
+          38
+        ],
+        [
+          "godan",
+          "買《か》う",
+          "買って",
+          62
+        ],
+        [
+          "ichidan",
+          "食《た》べる",
+          "食べたい",
+          69
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-23",
     "place": "中之島・大阪市中央公会堂",
     "caption": "アーチを真ん中に",
