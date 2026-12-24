@@ -87,6 +87,8 @@ function showLike() {
 
 function showTranslation(visible) {
   translation.hidden = !visible;
+  if (!visible) document.querySelectorAll("#post-copy .paired-hover, #post-translation .paired-hover")
+    .forEach(el => el.classList.remove("paired-hover"));
   translationToggle.setAttribute("aria-expanded", String(visible));
   setJapanese(translationToggle, visible ? label("英訳を閉じる", "收起英译") : label("英訳を見る", "查看英译"));
 }
@@ -108,6 +110,7 @@ function showReading(day, preference = readingPreference) {
   setJapanese(copy, readings[level]?.[nativeLanguage] || "", day);
   copy.hidden = !copy.textContent;
   translation.textContent = readings[level]?.en || "";
+  pairReading(copy, translation, day, level);
   translationToggle.hidden = !translation.textContent;
   showTranslation(Boolean(translation.textContent) && !translation.hidden);
   const studyLevel = byId("study-level");

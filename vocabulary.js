@@ -61,7 +61,7 @@ const showWords = (() => {
       }
       examples.append(meanings);
     }
-    for (const {day, key, form, start, number} of word.uses) {
+    for (const {day, key, number} of word.uses) {
       const {ja} = source(day, key);
       const block = node("article");
       const label = key === "caption" ? "タイトル" : key.startsWith("N") ? key : "メモ";
@@ -69,36 +69,11 @@ const showWords = (() => {
       link.href = "#day/" + day.date + "/" + key;
       const sentence = node("p");
       setJapanese(sentence, ja, day);
-      // Emphasize the exact source form without breaking ruby pairs.
-      const end = start + form.length;
-      let offset = 0;
-      for (const child of [...sentence.childNodes]) {
-        const base = child.nodeType === Node.TEXT_NODE ? child.data : child.firstChild.data;
-        const left = Math.max(0, start - offset), right = Math.min(base.length, end - offset);
-        if (left < right) {
-          if (child.nodeType === Node.TEXT_NODE) {
-            child.replaceWith(base.slice(0,left), node("mark", base.slice(left,right)), base.slice(right));
-          } else child.classList.add("matched");
-        }
-        offset += base.length;
-      }
       block.append(link, sentence);
-      const study = window.wordStudy.texts[day.date + key];
-      if (study) {
+      if (window.wordStudy.texts[day.date + key]) {
         const line = document.createElement("p");
         line.lang = "en";
-        let cursor = 0;
-        for (const match of study.matchAll(/\[(\d+) ([^\]]+)\]/g)) {
-          line.append(study.slice(cursor, match.index));
-          const [, index, phrase] = match;
-          if (Number(index) === number) {
-            const mark = document.createElement("mark");
-            mark.textContent = phrase;
-            line.append(mark);
-          } else line.append(phrase);
-          cursor = match.index + match[0].length;
-        }
-        line.append(study.slice(cursor));
+        pairReading(sentence, line, day, key, number);
         block.append(line);
       }
       examples.append(block);
