@@ -25,27 +25,27 @@
   "readings": {
     "N4": {
       "ja": "四天王寺の入り口に、字が書いてある大きな石がありました。めがねを直して読みました。いちばん下に「四天王寺」の字が見えました。",
-      "en": "There was a large stone at Shitennoji’s entrance with characters that were written on it. I adjusted my glasses and read. I could see Shitennoji at the very bottom."
+      "en": "There was a large stone at Shitennoji’s entrance with characters that were written on it. I adjusted my glasses and read. I could see the characters for Shitennoji at the very bottom."
     },
     "N3": {
       "ja": "石の鳥居をくぐる前に、右に立つ石柱が気になった。眼鏡を直して、知っている漢字を一文字ずつ拾っていった。",
-      "en": "Before passing under the stone gate I became curious about the pillar standing on the right. I adjusted my glasses and went on picking out characters I already knew."
+      "en": "Before passing under the stone gate I became curious about the pillar standing on the right. I adjusted my glasses and went on picking out the characters I already knew, one by one."
     },
     "N2": {
       "ja": "四天王寺の西門で、石柱に刻まれた文字を読みたくなって立ち止まった。眼鏡を掛け直し、上から順に追っていくと、最後に見覚えのある寺の名前が出てきた。",
-      "en": "At Shitennoji’s west gate I began wanting to read the characters carved on the pillar and stopped. I put my glasses back on and kept following the text from the top. Finally a temple name that seemed familiar came into view."
+      "en": "At Shitennoji’s west gate I began wanting to read the characters carved on the pillar and stopped. I put my glasses back on and kept following the text in order from the top. Finally a temple name that seemed familiar came into view."
     },
     "N1": {
       "ja": "石鳥居の手前で眼鏡を押し上げ、参道脇の石柱に刻まれた文字をたどった。初めは読めそうな字を拾っていただけだったが、末尾の「四天王寺」まで来ると、来る途中で地図を見ながら覚えた名前がすっと読めた。",
-      "en": "Before the stone gate I pushed up my glasses and traced the characters carved beside the path. At first I was just picking out characters I could read. When I reached Shitennoji at the end, I could read easily the name I had learned while looking at the map on my way here."
+      "en": "Before the stone gate I pushed up my glasses and traced the characters carved on the pillar beside the path. At first I was just picking out characters I could read. When I reached Shitennoji at the end, I could read easily the name I had learned while looking at the map on my way here."
     }
   },
   "guide": [
     {
       "title_ja": "西門の石鳥居を見上げる",
       "ja": "四天王寺の西入口に立つ鳥居は1294年の建立。石の柱をつなぐ横材の一部には、木の芯を銅板で包んだものがある。少し離れて見ると、横材の中央に掛かる額と、その奥に立つ朱色の極楽門を一緒に見られる。",
-      "title_en": "Look up at the west stone gate",
-      "en": "The gate standing at Shitennoji’s west entrance dates to 1294. Some beams joining the stone pillars have wooden cores wrapped in copper. Look from a little farther away and you can see the plaque hanging in the middle and the vermilion gate standing behind it.",
+      "title_en": "Look up at the stone torii at the west gate",
+      "en": "The gate standing at Shitennoji’s west entrance dates to 1294. Some beams joining the stone pillars have wooden cores wrapped in copper. Look from a little farther away and you can see the plaque hanging in the middle of the beam and the vermilion Gokuraku Gate standing behind it together.",
       "source": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673993/12.pdf",
       "source_name": "大阪市教育委員会"
     },
@@ -53,7 +53,7 @@
       "title_ja": "天王寺かぶらの浅漬け",
       "ja": "天王寺かぶらは、この辺りが発祥とされるなにわの伝統野菜。根を薄く切り、刻んだ葉と一緒に塩で漬けると、白いかぶと青い葉の食感を一口で楽しめる。四天王寺の参道を歩いたら、漬物屋で地元のかぶを探してみたい。",
       "title_en": "Lightly pickled Tennoji turnip",
-      "en": "The Tennoji turnip is said to originate in this area. Slice it thinly and pickle it with chopped leaves in salt. You can enjoy white root and green leaves together. After walking the temple approach I want to try finding some at a pickle shop.",
+      "en": "The Tennoji turnip, a traditional vegetable of Naniwa, is said to originate in this area. Slice the root thinly and pickle it with chopped leaves in salt. You can enjoy the textures of white turnip and green leaves together in one bite. After walking the approach to Shitennoji I want to try finding local turnips at a pickle shop.",
       "source": "https://www.pref.osaka.lg.jp/documents/24544/dentoyasairesipi.pdf#page=10",
       "source_name": "大阪府 なにわの伝統野菜レシピ集"
     }

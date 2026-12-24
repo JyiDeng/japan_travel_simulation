@@ -31,7 +31,7 @@
     },
     "N3": {
       "ja": "市場の通路で水たまりを見つけて、靴がぬれないように大股でまたいだ。",
-      "en": "I spotted a puddle in the aisle and stepped over it so my shoes wouldn’t get wet."
+      "en": "I spotted a puddle in the market aisle and stepped over it in one long stride so my shoes wouldn’t get wet."
     },
     "N2": {
       "ja": "水たまりに天井の明かりが映っていたおかげで、踏み込む前に気づいてまたげた。",
@@ -49,9 +49,9 @@
   "guide": [
     {
       "title_ja": "木津の朝市",
-      "title_en": "Morning market",
+      "title_en": "Morning market at Kizu",
       "ja": "木津卸売市場では一般客も楽しめる朝市が開かれる。朝市の日程を確認してから出かけよう。",
-      "en": "Kizu Wholesale Market holds a morning market anyone can enjoy. Check the schedule before heading out.",
+      "en": "Kizu Wholesale Market holds a morning market anyone can enjoy. Check the schedule of the morning market before heading out.",
       "source_name": "OSAKA-INFO · 木津市場",
       "source": "https://osaka-info.jp/spot/gastronomy-kizuichiba/"
     },
@@ -59,7 +59,7 @@
       "title_ja": "海鮮丼",
       "title_en": "Seafood rice bowl",
       "ja": "ご飯の上に魚介の刺身を盛る。次に市場で朝ご飯を食べるなら、その日の魚を聞いてから注文したい。",
-      "en": "Heap sashimi on rice. Next time I eat breakfast here I’ll ask about that day’s fish before ordering.",
+      "en": "Heap seafood sashimi on rice. Next time I eat breakfast at the market I’ll ask about that day’s fish before ordering.",
       "source_name": "Wikipedia · 海鮮丼",
       "source": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%AE%AE%E4%B8%BC"
     }

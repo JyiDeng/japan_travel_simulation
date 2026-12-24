@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "博物館の前で休んで、地図を開きました。次はどの道を歩くか、ゆっくり考えました。",
-      "en": "I rested and opened my map. I slowly considered which road to walk."
+      "en": "I rested outside the museum and opened my map. I slowly considered which road to walk next."
     },
     "N3": {
       "ja": "博物館の前の段に座って、赤穂の地図を広げた。次の場所だけ決めるつもりが、気になる道が増えてしまった。",
-      "en": "I sat and spread out the map to decide my next stop. I ended up with more streets I became curious about."
+      "en": "I sat on the steps outside the museum and spread out the map of Ako, intending only to decide my next stop. I ended up with more streets I became curious about."
     },
     "N2": {
       "ja": "赤穂の博物館の前でひと息ついた。地図を広げてみると、まっすぐ行くには遠回りになる道も、歩いてみたくなる。",
-      "en": "I took a breather. When I tried opening the map, even roads where going straight would mean a detour made me want to try walking them."
+      "en": "I took a breather outside the museum in Ako. When I tried opening the map, even roads where going straight would mean a detour made me want to try walking them."
     },
     "N1": {
       "ja": "次の行き先を決めるはずが、博物館の前で地図を眺める時間が長くなった。地図の上では何気ない曲がり角ほど、その先にどんな町並みがあるのか気にかかる。",
-      "en": "I meant to decide where to go. My time studying the map grew longer. An ordinary turn makes me wonder what kind of streets are beyond it."
+      "en": "I meant to decide my next destination. My time studying the map outside the museum grew longer. An ordinary turn on the map makes me wonder what kind of streets are beyond it."
     }
   },
   "guide": [
@@ -63,7 +63,7 @@
       "source_name": "赤穂市・赤穂市立歴史博物館",
       "source": "https://www.city.ako.lg.jp/mobile/edu/shougai/shisetsu/bunka/rekishi.html",
       "title_en": "See salt and the castle town together",
-      "en": "Ako’s museum is called the Hall of Salt and Loyal Retainers. It covers salt, the castle town, retainers and waterworks. See the exhibits then walk around the ruins. You can trace how this place was a samurai town where salt and water sustained life."
+      "en": "The Ako Municipal History Museum in the photo is called the Hall of Salt and Loyal Retainers. It covers salt production, the castle town, retainers and the old waterworks. See the exhibits on salt and the town first, then walk around the castle ruins. You can trace how this place was both a samurai town and a town where salt and water sustained life."
     },
     {
       "title_ja": "塩味饅頭の小豆あん",
@@ -71,10 +71,10 @@
       "source_name": "赤穂市日本遺産ガイド・塩味饅頭",
       "source": "https://www.smartguide.name/akocity.salt-sg/guide/guide_detail.cfm?voice_data_id=38",
       "title_en": "Red bean sweets with a pinch of Akō salt",
-      "en": "Ako cakes use local salt. Some wrap bean paste in a shell similar to rakugan that has a crumbly texture. Taste it to understand how the salt lingers after the sweetness."
+      "en": "Ako’s shio-mi manju are traditional sweets that use local salt in the red bean paste. Some wrap bean paste in a shell similar to rakugan that has a crumbly texture. Taste the shell on the first bite, then the filling, to easily understand how the salt lingers amid the sweetness."
     }
   ],
-  "text_en": "I rested briefly and looked at the map.",
+  "text_en": "I rested here briefly and looked at the map. Where next?",
   "theme": {
     "icon": "setouchi",
     "region": "関西",

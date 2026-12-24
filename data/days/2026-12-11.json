@@ -27,15 +27,15 @@
   "readings": {
     "N4": {
       "ja": "お寺のちょうちんの下で、目を閉じて手を合わせました。",
-      "en": "I closed my eyes and joined my hands under the lanterns."
+      "en": "I closed my eyes and joined my hands under the temple lanterns."
     },
     "N3": {
       "ja": "提灯の前で手を合わせて、明日も元気に歩けますようにと願った。",
-      "en": "I joined my hands and prayed that I could walk in good health tomorrow."
+      "en": "I joined my hands in front of the lanterns and prayed that I could walk in good health tomorrow."
     },
     "N2": {
       "ja": "提灯のそばで、明日も元気に歩けるようにと、目を閉じてそっと手を合わせた。",
-      "en": "Hoping I can walk in good health tomorrow, I closed my eyes and gently joined my hands."
+      "en": "By the lanterns, hoping I can walk in good health tomorrow, I closed my eyes and gently joined my hands."
     },
     "N1": {
       "ja": "いざ手を合わせてみると、思い浮かんだ願いは、明日もこうして歩けますようにというささやかなものだった。",
@@ -49,9 +49,9 @@
   "guide": [
     {
       "title_ja": "法善寺の軒下",
-      "title_en": "Under the eaves",
+      "title_en": "Under the eaves at Hozenji",
       "ja": "石畳の横丁から境内へ。提灯の列は建物の角を曲がった先まで続く。",
-      "en": "The lanterns continue around the curved corner of the building.",
+      "en": "From the stone-paved alley, enter the temple grounds. The rows of lanterns continue around the curved corner of the building and beyond.",
       "source_name": "Wikipedia · 法善寺横丁",
       "source": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA%E6%A8%AA%E4%B8%81"
     },
@@ -59,7 +59,7 @@
       "title_ja": "夫婦善哉",
       "title_en": "Meoto zenzai",
       "ja": "法善寺の夫婦善哉は甘く炊いた小豆のぜんざいを一人分ずつ二つのお椀に分けて出す。",
-      "en": "At Hozenji they cook beans in a sweet syrup, divide one portion between two bowls and serve it.",
+      "en": "For Meoto Zenzai at Hozenji they cook azuki beans into a sweet soup, divide one portion between two bowls and serve it.",
       "source_name": "Wikipedia · 夫婦善哉_(ぜんざい)",
       "source": "https://ja.wikipedia.org/wiki/%E5%A4%AB%E5%A9%A6%E5%96%84%E5%93%89_%28%E3%81%9C%E3%82%93%E3%81%96%E3%81%84%29"
     }

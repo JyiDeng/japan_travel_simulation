@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "舞子の海で写真をとりました。風が強くて、カメラを両手で持ちました。",
-      "en": "I took a photo at Maiko. The wind was strong so I held the camera with both hands."
+      "en": "I took a photo by the sea at Maiko. The wind was strong so I held the camera with both hands."
     },
     "N3": {
       "ja": "海にカメラを向けると、風でコートがふくらんだ。水平線をまっすぐ入れたくて、何度か構え直した。",
-      "en": "When I pointed the camera at the sea my coat ballooned. I wanted to include the horizon straight so I held the camera again."
+      "en": "When I pointed the camera at the sea my coat ballooned in the wind. I wanted to include the horizon straight so I held the camera again several times."
     },
     "N2": {
       "ja": "舞子の海沿いは、立ち止まると風の強さがよく分かる。コートの裾が落ち着くのを待って、水平線がまっすぐ収まるところでシャッターを切った。",
-      "en": "When you stop you can feel the wind’s strength clearly. I waited for my coat to settle and pressed the shutter when the horizon fit straight in the frame."
+      "en": "When you stop on the Maiko waterfront you can feel the wind’s strength clearly. I waited for the hem of my coat to settle and pressed the shutter when the horizon fit straight in the frame."
     },
     "N1": {
       "ja": "明石海峡を前に、風にあおられながらカメラを構えた。帰って波の写真を見返すたび、このときの指の冷たさまでよみがえりそうだ。",
-      "en": "Buffeted by wind I raised my camera. When I return home and look back at the photo, this cold in my fingers will come back to me."
+      "en": "Buffeted by wind I raised my camera facing the Akashi Strait. After I return home, every time I look back at the photo of the waves, the cold in my fingers at this moment will come back to me."
     }
   },
   "guide": [
@@ -63,7 +63,7 @@
       "source_name": "舞子公園・舞子海上プロムナード",
       "source": "https://hyogo-maikopark.jp/facility/f01/",
       "title_en": "Under the bridge and above the water",
-      "en": "The promenade is about 47 meters above the sea. You can go up. First look up from shore, then look down from that height. The same sea looks different."
+      "en": "The photo shows the waterfront of Maiko Park. The Maiko Marine Promenade is on the Kobe side of the Akashi Kaikyo Bridge. You can go up to the walkway about 47 meters above sea level. First look up at the underside of the bridge from the shore, then look down at the tidal current from the height of the walkway. The same strait looks different."
     },
     {
       "title_ja": "隣の明石で玉子焼",
@@ -71,10 +71,10 @@
       "source_name": "農林水産省・明石焼／玉子焼",
       "source": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/40_2_hyogo.html",
       "title_en": "Tamago-yaki in neighboring Akashi",
-      "en": "Extend your trip to Akashi and there is Akashiyaki, which locals call tamagoyaki. Cooks use eggs and broth, add octopus and grill it. Dip it in broth and eat. If you also eat takoyaki in Osaka, comparing how to savor broth becomes part of the journey."
+      "en": "Maiko is in Kobe. Extend your trip west to neighboring Akashi and there is Akashiyaki, which locals call tamagoyaki. Cooks use eggs and broth in the batter, add octopus and grill it. Dip it in dipping broth and eat. If you also eat takoyaki in Osaka, comparing how to savor broth becomes part of the journey."
     }
   ],
-  "text_en": "The sea breeze is cold! I took a photo.",
+  "text_en": "The sea breeze is cold! I took one photo.",
   "theme": {
     "icon": "kobe",
     "region": "関西",

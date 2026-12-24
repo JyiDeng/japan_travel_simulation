@@ -21,15 +21,15 @@
   "tag": "#桜ノ宮さんぽ",
   "japanese_level": "N5",
   "text_ja": "川のそばを歩きました。砂の上に小さい鳥がいました。鳥を見ながら、ゆっくり歩きました。",
-  "text_en": "I walked by the river. There were small birds on the sand. Watching them, I walked slowly.",
+  "text_en": "I walked by the river. There were small birds on the sand. Watching the birds, I walked slowly.",
   "readings": {
     "N4": {
       "ja": "桜ノ宮で砂浜を歩いていると、水の近くに小さい鳥が何羽もいました。鳥が逃げないように、少し離れて歩きました。",
-      "en": "As I was walking on Sakuranomiya Beach there were many small birds near the water. So they wouldn’t flee, I walked a little away from them."
+      "en": "As I was walking on Sakuranomiya Beach there were many small birds near the water. So the birds wouldn’t flee, I walked a little away from them."
     },
     "N3": {
       "ja": "桜ノ宮の砂浜を歩いていたら、水際に小さな鳥が集まっていた。鳥のそばを通らないように、乾いた砂の方をゆっくり歩いた。",
-      "en": "As I was walking on Sakuranomiya Beach, little birds had gathered at the water’s edge. To avoid passing close by, I walked slowly toward the dry sand."
+      "en": "As I was walking on Sakuranomiya Beach, little birds had gathered at the water’s edge. To avoid passing close to the birds, I walked slowly toward the dry sand."
     },
     "N2": {
       "ja": "桜ノ宮の砂浜で、波が引いたばかりのところに鳥が集まっていた。追い立てないよう足を緩めて歩いたら、遠くに雲のかかった山まで見えた。",
@@ -37,7 +37,7 @@
     },
     "N1": {
       "ja": "桜ノ宮の砂浜を歩いていると、色の濃い湿った砂に、小さな鳥が点々と集まっていた。驚かせないよう乾いた方へ少し回り込み、そのまま歩幅を緩めた。水際を横目に歩いていたら、ビルの向こうで生駒山に雲がかかっているのが見えた。",
-      "en": "As I was walking on Sakuranomiya Beach, little birds had gathered here and there on the dark damp sand. To avoid startling them I circled around a little toward the dry side and slowed my pace on that course. As I was walking with a sideways glance at the water, I could see clouds were hanging over Mount Ikoma beyond the buildings."
+      "en": "As I was walking on Sakuranomiya Beach, little birds had gathered here and there on the damp sand of a dark color. To avoid startling them I circled around a little toward the dry side and slowed my pace on that course. As I was walking with a sideways glance at the water’s edge, I could see clouds were hanging over Mount Ikoma beyond the buildings."
     }
   },
   "guide": [
@@ -45,7 +45,7 @@
       "title_ja": "かつての貯木場にできた砂浜",
       "ja": "大川の東岸にある桜ノ宮ビーチは、かつて木材を置いていた場所に淀川の砂を運んで造った。岸に沿って約140メートル続く。遊歩道から見ると、淡い砂と水で濃くなった砂の境目が分かりやすい。",
       "title_en": "A beach built on a former timber yard",
-      "en": "Sakuranomiya Beach lies on the east bank of the Okawa. Workers brought sand from the Yodo River and built it where timber was stored once. It extends about 140 meters along the bank. Look from the promenade and you can easily distinguish pale sand from sand that has turned dark with water.",
+      "en": "Sakuranomiya Beach lies on the east bank of the Okawa. Workers brought sand from the Yodo River and built it where timber was stored once. It extends about 140 meters along the bank. Look from the promenade and you can easily distinguish the boundary between pale sand and sand that has turned dark with water.",
       "source": "https://www.pref.osaka.lg.jp/o130350/nishiosaka/shore/shore-oriver.html",
       "source_name": "大阪府 大阪ふれあいの水辺"
     },
@@ -53,7 +53,7 @@
       "title_ja": "都島の蕪村もなか",
       "ja": "都島の和菓子店・冨久屋には、近くの毛馬で生まれた俳人の与謝蕪村にちなんだ「蕪村もなか」がある。かぶの形をした薄い皮の中に、あんとやわらかい求肥が入っている。",
       "title_en": "Buson monaka in Miyakojima",
-      "en": "At Fukuya in Miyakojima there is a Buson Monaka named after the poet Yosa Buson, born in nearby Kema. Bean paste and soft mochi are tucked inside a thin wafer shaped like a turnip.",
+      "en": "At Fukuya, a traditional sweets shop in Miyakojima there is a Buson Monaka named after the poet Yosa Buson, born in nearby Kema. Bean paste and soft mochi are tucked inside a thin wafer shaped like a turnip.",
       "source": "https://osakapoint.com/shop/shop-list/2243/",
       "source_name": "Osaka Metro 冨久屋都島本店紹介"
     }

@@ -30,7 +30,7 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "大阪市中央公会堂の前で、スマホを横にしました。右と左の屋根が両方入って、よかったです。",
-        "en": "In front of Osaka City Central Public Hall I turned my phone sideways. I was glad both roofs fit in the shot."
+        "en": "In front of Osaka City Central Public Hall I turned my phone sideways. I was glad both the right and left roofs fit in the shot."
       },
       "N3": {
         "ja": "中之島で公会堂の写真を撮った。赤と白のアーチが真ん中に来るように、スマホを少し右に動かした。",
@@ -38,11 +38,11 @@ window.TRAVEL_DAYS = [
       },
       "N2": {
         "ja": "大阪市中央公会堂のアーチを画面の中央に合わせたつもりが、左の屋根の上だけ空が広い。スマホが少し傾いていた。",
-        "en": "I thought I had centered the arch, but the sky looked wider only above the left roof. My phone was slightly tilted."
+        "en": "I thought I had aligned the arch of Osaka City Central Public Hall with the center of my screen, but the sky looked wider only above the left roof. My phone was slightly tilted."
       },
       "N1": {
         "ja": "左右がきれいにそろった建物だけに、ほんのわずかな傾きまで気になる。大阪市中央公会堂の前で、左右の屋根と画面の上端との間を何度も見比べた。",
-        "en": "The two sides match so neatly that even just a tiny tilt bothers me. Outside the hall I repeatedly compared the gaps above the two roofs."
+        "en": "The two sides of the building match so neatly that even just a tiny tilt bothers me. Outside the hall I repeatedly compared the gaps between the left and right roofs and the top edge of the screen."
       }
     },
     "coordinates": [
@@ -54,7 +54,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "赤いレンガと白い石",
         "ja": "正面の半円のアーチを目でたどると、赤の間に白い線が何本も見える。赤いレンガと白い御影石を組み合わせたこのデザインは、建築家の辰野金吾の名を取って「辰野式」と呼ばれる。",
         "title_en": "Red brick and white stone",
-        "en": "Trace the front arch and you can see white lines among the red. This design, which combines red brick and white granite, takes its name from architect Tatsuno Kingo and is called the Tatsuno style.",
+        "en": "Trace the semicircular arch at the front with your eyes and you can see several white lines among the red. This design, which combines red brick and white granite, takes its name from architect Tatsuno Kingo and is called the Tatsuno style.",
         "source": "https://osakamania.jp/shop/brick-building_01/",
         "source_name": "Osaka Metro オオサカマニア"
       },
@@ -62,7 +62,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "公会堂のオムライス",
         "ja": "公会堂のレストランには、牛肉を煮込んだデミグラスソースを、やわらかいオムレツにかけたオムライスがある。今度は窓の外を見ながら、卵とソースを一緒にすくって食べたい。",
         "title_en": "Omurice inside the hall",
-        "en": "There is omurice at the hall restaurant with beef simmered in demi-glace poured over a soft omelet. Next time I want to eat it by scooping up egg and sauce together while looking outside.",
+        "en": "There is omurice at the hall restaurant with beef simmered in demi-glace poured over a soft omelet. Next time I want to eat it by scooping up egg and sauce together while looking outside the window.",
         "source": "https://r.gnavi.co.jp/92ae24cc0000/menu4/",
         "source_name": "ぐるなび DRAWING HOUSE OF NAKANOSHIMA"
       }
@@ -377,7 +377,7 @@ window.TRAVEL_DAYS = [
       },
       "N3": {
         "ja": "ピンクの旗の横を通って、大阪天満宮の門を見上げた。あんなに太いしめ縄、どうやって作るんだろう。",
-        "en": "I passed the pink flags and looked up at the gate at Osaka Tenmangu. How do they make a sacred rope that thick?"
+        "en": "I passed beside the pink flags and looked up at the gate at Osaka Tenmangu. How do they make a sacred rope that thick?"
       },
       "N2": {
         "ja": "大阪天満宮の門に近づくにつれて、しめ縄の太さに目を奪われた。あれを持ち上げるのに、何人いるんだろう。",
@@ -385,7 +385,7 @@ window.TRAVEL_DAYS = [
       },
       "N1": {
         "ja": "遠くからは屋根の反りが目を引いたのに、大阪天満宮の門まで来ると、しめ縄をどうやってあの高さまで引き上げたのかが気になって、つい歩みが遅くなった。",
-        "en": "From afar the roof curve caught my eye. When I came to the gate I began to wonder how they managed to hoist the rope to that height. Without thinking my steps became slower."
+        "en": "From afar the roof curve caught my eye. When I came to the gate at Osaka Tenmangu I began to wonder how they managed to hoist the rope to that height. Without thinking my steps became slower."
       }
     },
     "coordinates": [
@@ -396,8 +396,8 @@ window.TRAVEL_DAYS = [
       {
         "title_ja": "門の天井に十二支",
         "ja": "大阪天満宮の南にある表大門では、しめ縄の下まで進んでから、もう一度上を見てみよう。天井には、十二支で方角を示す丸い方位盤がある。自分の干支はどこかな。",
-        "title_en": "The zodiac overhead",
-        "en": "At the main gate located south of Osaka Tenmangu, go under the rope and try looking up once more. There is a round dial on the ceiling showing directions with the zodiac animals. Where is yours?",
+        "title_en": "The zodiac on the ceiling of the gate",
+        "en": "At the main gate located south of Osaka Tenmangu, go under the rope and try looking up once more. There is a round dial on the ceiling showing directions with the zodiac animals. Where is your zodiac animal?",
         "source": "https://osaka-info.jp/special/universal/course01/spot03/",
         "source_name": "OSAKA-INFO 大阪天満宮"
       },
@@ -405,7 +405,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "中村屋のコロッケ",
         "ja": "南森町駅から天神橋筋商店街を南へ入ってすぐ、右手に中村屋がある。コロッケはほんのり甘く、揚げたてはほくほく。帰りに一つ買って、まずはソースをつけずに食べてみたい。",
         "title_en": "A croquette from Nakamuraya",
-        "en": "Just after you enter the shopping street southbound from Minamimorimachi Station, Nakamuraya is on the right. Its croquettes are slightly sweet and hot and fluffy when freshly fried. On my way back I’ll buy one and first want to try eating it without adding sauce.",
+        "en": "Just after you enter Tenjinbashisuji Shopping Street southbound from Minamimorimachi Station, Nakamuraya is on the right. Its croquettes are slightly sweet and hot and fluffy when freshly fried. On my way back I’ll buy one and first want to try eating it without adding sauce.",
         "source": "https://www.web-joho.com/nakamuraya/",
         "source_name": "中村屋"
       }
@@ -794,7 +794,7 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "天満市場の近くで、赤いのれんのお店を見つけました。のれんを少し上げると、だしのいいにおいがしました。",
-        "en": "Near Tenma Market I found a shop with a red curtain. When I lifted it a little, I smelled the lovely aroma of broth."
+        "en": "Near Tenma Market I found a shop with a red curtain. When I lifted the curtain a little, I smelled the lovely aroma of broth."
       },
       "N3": {
         "ja": "天満市場の裏を歩いていると、赤いのれんに「関東煮」と書いてあった。裾を少し持ち上げたら、カウンターに立つ人の間から、だしのいい香りがした。",
@@ -802,11 +802,11 @@ window.TRAVEL_DAYS = [
       },
       "N2": {
         "ja": "天満市場のそばで、おでん屋台の真っ赤なのれんが目に留まった。先客の邪魔にならないよう端からそっと持ち上げると、カウンターの明かりと一緒にだしの香りが届いた。",
-        "en": "Near Tenma Market a bright red oden stall curtain caught my eye. To avoid becoming a nuisance I gently lifted a corner. The light and the scent of broth reached me."
+        "en": "Near Tenma Market a bright red oden stall curtain caught my eye. To avoid becoming a nuisance to the customers already there, I gently lifted a corner. The light from the counter together with the scent of broth reached me."
       },
       "N1": {
         "ja": "天満市場の裏手で、赤いのれんの下に、カウンターに並んだ人の靴が見えた。端をそっと持ち上げると、だしの香りがして、急にお腹がすいてきた。入れそうなら、大根を一つ頼みたい。",
-        "en": "Behind Tenma Market I could see the shoes of people lined up at the counter under a red curtain. I gently lifted the edge and smelled broth. I suddenly began to feel hungry. If I can get in, I want to order a piece of daikon."
+        "en": "Behind Tenma Market I could see the shoes of people lined up at the counter under a red curtain. I gently lifted the edge and smelled the aroma of broth. I suddenly began to feel hungry. If I can get in, I want to order a piece of daikon."
       }
     },
     "coordinates": [
@@ -818,7 +818,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "市場の北側に連なる提灯",
         "ja": "天満市場の北側にある裏天満ちょうちん通りでは、店の人たちが一つずつ取り付けた提灯が路地の上に並ぶ。通りの入口から奥を見通すと、赤や白、黄色の提灯が何列にも重なって見える。",
         "title_en": "Lanterns stretching in rows north of the market",
-        "en": "On Ura-Tenma Lantern Street, located north of the market, lanterns the shopkeepers installed one by one line the alley overhead. Look all the way down from the entrance and you can see rows of red, white and yellow lanterns overlapping.",
+        "en": "On Ura-Tenma Lantern Street, located north of Tenma Market, lanterns the shopkeepers installed one by one line the alley overhead. Look down the street toward the far end from the entrance and you can see rows of red, white and yellow lanterns overlapping.",
         "source": "https://www.prdesse.com/posts/view/16173",
         "source_name": "裏天満天神横丁の発表資料"
       },
@@ -826,7 +826,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "屋台の関東煮",
         "ja": "大阪で関東煮といえば、おでんのこと。池田町の「権兵衛」では、大きめの大根や厚揚げ、牛すじなどをだしで煮て出す。立ったままカウンターで食べ、会計では食べた串の数を数える。",
         "title_en": "Kantodaki at a standing oden stall",
-        "en": "In Osaka people say Kanto-daki for oden. At Gonbei in Ikedacho they simmer large pieces of daikon, fried tofu and beef tendon in broth and serve them. You eat standing at the counter. They count the skewers you ate from to calculate the bill.",
+        "en": "In Osaka people say Kanto-daki for oden. At Gonbei in Ikedacho they simmer large pieces of daikon, fried tofu and beef tendon in broth and serve them. You eat standing at the counter. They count the number of skewers you ate from to calculate the bill.",
         "source": "https://r.gnavi.co.jp/fbx1g5e70000/",
         "source_name": "ぐるなび 関東煮 権兵衛"
       }
@@ -1200,7 +1200,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY-SA 2.0",
     "source": "https://www.flickr.com/photos/m-louis/53509845968/",
     "text_ja": "川のそばを歩きました。砂の上に小さい鳥がいました。鳥を見ながら、ゆっくり歩きました。",
-    "text_en": "I walked by the river. There were small birds on the sand. Watching them, I walked slowly.",
+    "text_en": "I walked by the river. There were small birds on the sand. Watching the birds, I walked slowly.",
     "japanese_level": "N5",
     "furigana": [
       "毛馬桜之宮公園《けまさくらのみやこうえん》・桜《さくら》ノ宮側《みやがわ》",
@@ -1223,11 +1223,11 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "桜ノ宮で砂浜を歩いていると、水の近くに小さい鳥が何羽もいました。鳥が逃げないように、少し離れて歩きました。",
-        "en": "As I was walking on Sakuranomiya Beach there were many small birds near the water. So they wouldn’t flee, I walked a little away from them."
+        "en": "As I was walking on Sakuranomiya Beach there were many small birds near the water. So the birds wouldn’t flee, I walked a little away from them."
       },
       "N3": {
         "ja": "桜ノ宮の砂浜を歩いていたら、水際に小さな鳥が集まっていた。鳥のそばを通らないように、乾いた砂の方をゆっくり歩いた。",
-        "en": "As I was walking on Sakuranomiya Beach, little birds had gathered at the water’s edge. To avoid passing close by, I walked slowly toward the dry sand."
+        "en": "As I was walking on Sakuranomiya Beach, little birds had gathered at the water’s edge. To avoid passing close to the birds, I walked slowly toward the dry sand."
       },
       "N2": {
         "ja": "桜ノ宮の砂浜で、波が引いたばかりのところに鳥が集まっていた。追い立てないよう足を緩めて歩いたら、遠くに雲のかかった山まで見えた。",
@@ -1235,7 +1235,7 @@ window.TRAVEL_DAYS = [
       },
       "N1": {
         "ja": "桜ノ宮の砂浜を歩いていると、色の濃い湿った砂に、小さな鳥が点々と集まっていた。驚かせないよう乾いた方へ少し回り込み、そのまま歩幅を緩めた。水際を横目に歩いていたら、ビルの向こうで生駒山に雲がかかっているのが見えた。",
-        "en": "As I was walking on Sakuranomiya Beach, little birds had gathered here and there on the dark damp sand. To avoid startling them I circled around a little toward the dry side and slowed my pace on that course. As I was walking with a sideways glance at the water, I could see clouds were hanging over Mount Ikoma beyond the buildings."
+        "en": "As I was walking on Sakuranomiya Beach, little birds had gathered here and there on the damp sand of a dark color. To avoid startling them I circled around a little toward the dry side and slowed my pace on that course. As I was walking with a sideways glance at the water’s edge, I could see clouds were hanging over Mount Ikoma beyond the buildings."
       }
     },
     "coordinates": [
@@ -1247,7 +1247,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "かつての貯木場にできた砂浜",
         "ja": "大川の東岸にある桜ノ宮ビーチは、かつて木材を置いていた場所に淀川の砂を運んで造った。岸に沿って約140メートル続く。遊歩道から見ると、淡い砂と水で濃くなった砂の境目が分かりやすい。",
         "title_en": "A beach built on a former timber yard",
-        "en": "Sakuranomiya Beach lies on the east bank of the Okawa. Workers brought sand from the Yodo River and built it where timber was stored once. It extends about 140 meters along the bank. Look from the promenade and you can easily distinguish pale sand from sand that has turned dark with water.",
+        "en": "Sakuranomiya Beach lies on the east bank of the Okawa. Workers brought sand from the Yodo River and built it where timber was stored once. It extends about 140 meters along the bank. Look from the promenade and you can easily distinguish the boundary between pale sand and sand that has turned dark with water.",
         "source": "https://www.pref.osaka.lg.jp/o130350/nishiosaka/shore/shore-oriver.html",
         "source_name": "大阪府 大阪ふれあいの水辺"
       },
@@ -1255,7 +1255,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "都島の蕪村もなか",
         "ja": "都島の和菓子店・冨久屋には、近くの毛馬で生まれた俳人の与謝蕪村にちなんだ「蕪村もなか」がある。かぶの形をした薄い皮の中に、あんとやわらかい求肥が入っている。",
         "title_en": "Buson monaka in Miyakojima",
-        "en": "At Fukuya in Miyakojima there is a Buson Monaka named after the poet Yosa Buson, born in nearby Kema. Bean paste and soft mochi are tucked inside a thin wafer shaped like a turnip.",
+        "en": "At Fukuya, a traditional sweets shop in Miyakojima there is a Buson Monaka named after the poet Yosa Buson, born in nearby Kema. Bean paste and soft mochi are tucked inside a thin wafer shaped like a turnip.",
         "source": "https://osakapoint.com/shop/shop-list/2243/",
         "source_name": "Osaka Metro 冨久屋都島本店紹介"
       }
@@ -1765,19 +1765,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "八軒家浜で手が冷たくなって、両手を口の近くに持ってきました。橋の光が水に映っていたので、少し立ち止まって見ました。",
-        "en": "At Hachikenyahama my hands grew cold, so I brought both hands up to my mouth. The bridge lights were reflected in the water. I stopped briefly to look."
+        "en": "At Hachikenyahama my hands grew cold, so I brought both hands up near my mouth. The bridge lights were reflected in the water. I stopped briefly to look."
       },
       "N3": {
         "ja": "八軒家浜で冷えた手に息を吹きかけながら、川に映る橋の明かりを眺めた。水が動くたびに、黄色い光もゆれていた。",
-        "en": "At Hachikenyahama I blew on my chilled hands and gazed at the bridge lights reflected in the river. Each time the water moved, the yellow lights were swaying too."
+        "en": "At Hachikenyahama I blew warm breath on my chilled hands and gazed at the bridge lights reflected in the river. Each time the water moved, the yellow lights were swaying too."
       },
       "N2": {
         "ja": "手が冷えきっていたので、口元に寄せて息を吹きかけた。橋の下から伸びる光が波に合わせて細かくゆれるのを見ていたら、もう少しここにいたくなった。",
-        "en": "My hands were chilled through so I drew them to my mouth and blew on them. I was watching the light stretch from under the bridge and quiver slightly in time with the waves when I began wanting to stay here a little longer."
+        "en": "My hands were chilled through so I drew them to my mouth and blew my breath on them. I was watching the light stretch from under the bridge and quiver slightly in time with the waves when I began wanting to stay here a little longer."
       },
       "N1": {
         "ja": "指先が冷えて、両手を口元に寄せたまま、八軒家浜の柵の手前で足を止めた。橋の明かりが水の上で細く伸びては途切れる。その繰り返しを見ているうちに、帰りの電車を一本遅らせてもいい気がしてきた。",
-        "en": "My fingertips grew cold. With both hands drawn to my mouth I stopped before the railing at Hachikenyahama. The bridge lights stretched into thin lines and broke off. As I was watching that repeat, I began to feel it would be fine to delay my trip home by one train."
+        "en": "My fingertips grew cold. With both hands drawn to my mouth I stopped before the railing at Hachikenyahama. The bridge lights stretched across the water into thin lines and broke off. As I was watching that repeat, I began to feel it would be fine to delay my trip home by one train."
       }
     },
     "coordinates": [
@@ -1788,8 +1788,8 @@ window.TRAVEL_DAYS = [
       {
         "title_ja": "船着場の石灯籠",
         "ja": "八軒家浜の遊歩道には、昔の図面をもとに復元した石灯籠が立つ。地元の町人が、夜に船を乗り降りする人のために設けた明かりだ。遊歩道を歩きながら探してみたい。",
-        "title_en": "Look for the stone lantern",
-        "en": "A stone lantern restored from old plans stands on the Hachikenyahama promenade. Local merchants provided light for people boarding and leaving boats at night. While walking there I want to try finding it.",
+        "title_en": "The stone lantern at the landing",
+        "en": "A stone lantern restored from old plans stands on the Hachikenyahama promenade. Local merchants provided light for people boarding and leaving boats at night. While walking along the promenade I want to try finding it.",
         "source": "https://osakamania.jp/mania/night-view/",
         "source_name": "Osaka Metro オオサカマニア"
       },
@@ -1797,7 +1797,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "まぐろをまぶした昆布",
         "ja": "天満橋駅の向かいにある永田屋昆布の「黒潮」は、北海道道南の肉厚な真昆布を直火で炊き、鹿児島産のまぐろ節を使ったでんぶをまぶした品。温かいご飯にのせたり、お茶漬けにしたりして食べられる。",
         "title_en": "Kelp coated with tuna",
-        "en": "Nagata-ya Kombu is opposite Temmabashi Station. For Kuroshio they simmer thick southern Hokkaido kelp over direct heat and coat it with flakes made using dried Kagoshima tuna. You can eat it by putting it on warm rice or making ochazuke with it.",
+        "en": "Nagata-ya Kombu is opposite Temmabashi Station. For a product called Kuroshio they simmer thick southern Hokkaido kelp over direct heat and coat it with flakes made using dried Kagoshima tuna. You can eat it by putting it on warm rice or making ochazuke with it.",
         "source": "https://www.nagatayakonbu.jp/",
         "source_name": "永田屋昆布本店"
       }
@@ -2277,19 +2277,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "生野の店にいろいろなキムチが並んでいました。さいふを開けてから、どれを買うか迷いました。",
-        "en": "Various kinds of kimchi were lined up in Ikuno. After I opened my wallet I hesitated over which to buy."
+        "en": "Various kinds of kimchi were lined up at a shop in Ikuno. After I opened my wallet I hesitated over which to buy."
       },
       "N3": {
         "ja": "御幸通のキムチ屋で小銭入れを開いた。赤いキムチが何種類も並んでいて、トレーを見比べるうちに、どれにするか分からなくなった。",
-        "en": "I opened my purse on Miyuki Street. Many kinds of red kimchi were lined up. As I compared trays I became unsure which to choose."
+        "en": "I opened my purse at a kimchi shop on Miyuki Street. Many kinds of red kimchi were lined up. As I compared trays I became unsure which to choose."
       },
       "N2": {
         "ja": "御幸通の店先で小銭入れを開いた。買うものはすぐに決まると思っていたけれど、葉っぱのキムチの隣に角切りのキムチまで並んでいて、つい見入ってしまった。",
-        "en": "I opened my purse on Miyuki Street. I had thought I would decide quickly what to buy, but diced kimchi was lined up beside leafy kimchi. Without thinking I ended up staring."
+        "en": "I opened my purse outside a shop on Miyuki Street. I had thought I would decide quickly what to buy, but leafy kimchi and diced kimchi were lined up side by side. Without thinking I ended up staring."
       },
       "N1": {
         "ja": "御幸通のキムチ屋で小銭入れを開いたまま、銀色のトレーを端から目でたどった。葉ものにするか、歯ごたえのありそうな角切りにするか。店の人が手際よく盛りつけるのを横目に、私はまだ最初の一品を選べずにいた。",
-        "en": "With my purse open I traced the silver trays with my eyes. Should I choose leafy kimchi or go for cubes that seemed to have a crunch? Watching the vendor skillfully plate portions, I was still unable to choose my first item."
+        "en": "At a kimchi shop on Miyuki Street, with my purse open I traced the silver trays from one end with my eyes. Should I choose leafy kimchi or go for cubes that seemed to have a crunch? Glancing sideways at the vendor skillfully plate portions, I was still unable to choose my first item."
       }
     },
     "coordinates": [
@@ -2301,7 +2301,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "昔の市場の写真を見る",
         "ja": "御幸通から一条通りを北へ約50メートル入ると、大阪コリアタウン歴史資料館がある。常設展では、1960年代の朝鮮市場の写真や、路地にあった市場が表通りへ広がっていった経緯を見られる。",
         "title_en": "Look at old market photos",
-        "en": "Go 50 meters north along Ichijo Street from Miyuki Street. There is the Osaka Koreatown History Museum. You can see photos from the 1960s and how the market that was in the alleys gradually spread to the main street.",
+        "en": "Go about 50 meters north along Ichijo Street from Miyuki Street. There is the Osaka Koreatown History Museum. In the permanent exhibition you can see photos of the Korean market from the 1960s and how the market that was in the alleys gradually spread to the main street.",
         "source": "https://oktmuseum.or.jp/wp-content/themes/teasersite/assets/pdf/flyer230429.pdf#page=2",
         "source_name": "大阪コリアタウン歴史資料館"
       },
@@ -2309,7 +2309,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "山芋のキムチ",
         "ja": "桃谷の北田商店には、白菜だけでなく山芋を使ったキムチもある。シャキッとした歯ごたえと山芋のねばりに、ヤンニョンの辛みが合う。",
         "title_en": "Try mountain yam kimchi",
-        "en": "At Kitada in Momodani there is kimchi made using yam, not just cabbage. It has a crisp bite and a sticky texture that the spicy seasoning complements.",
+        "en": "At Kitada Store in Momodani there is kimchi made using yam, not just cabbage. It has a crisp bite and the yam’s sticky texture that the heat of the yangnyeom seasoning complements.",
         "source": "https://www.kitada-kimchi.com/?pid=61104371",
         "source_name": "北田商店"
       }
@@ -2706,19 +2706,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "四天王寺の入り口に、字が書いてある大きな石がありました。めがねを直して読みました。いちばん下に「四天王寺」の字が見えました。",
-        "en": "There was a large stone at Shitennoji’s entrance with characters that were written on it. I adjusted my glasses and read. I could see Shitennoji at the very bottom."
+        "en": "There was a large stone at Shitennoji’s entrance with characters that were written on it. I adjusted my glasses and read. I could see the characters for Shitennoji at the very bottom."
       },
       "N3": {
         "ja": "石の鳥居をくぐる前に、右に立つ石柱が気になった。眼鏡を直して、知っている漢字を一文字ずつ拾っていった。",
-        "en": "Before passing under the stone gate I became curious about the pillar standing on the right. I adjusted my glasses and went on picking out characters I already knew."
+        "en": "Before passing under the stone gate I became curious about the pillar standing on the right. I adjusted my glasses and went on picking out the characters I already knew, one by one."
       },
       "N2": {
         "ja": "四天王寺の西門で、石柱に刻まれた文字を読みたくなって立ち止まった。眼鏡を掛け直し、上から順に追っていくと、最後に見覚えのある寺の名前が出てきた。",
-        "en": "At Shitennoji’s west gate I began wanting to read the characters carved on the pillar and stopped. I put my glasses back on and kept following the text from the top. Finally a temple name that seemed familiar came into view."
+        "en": "At Shitennoji’s west gate I began wanting to read the characters carved on the pillar and stopped. I put my glasses back on and kept following the text in order from the top. Finally a temple name that seemed familiar came into view."
       },
       "N1": {
         "ja": "石鳥居の手前で眼鏡を押し上げ、参道脇の石柱に刻まれた文字をたどった。初めは読めそうな字を拾っていただけだったが、末尾の「四天王寺」まで来ると、来る途中で地図を見ながら覚えた名前がすっと読めた。",
-        "en": "Before the stone gate I pushed up my glasses and traced the characters carved beside the path. At first I was just picking out characters I could read. When I reached Shitennoji at the end, I could read easily the name I had learned while looking at the map on my way here."
+        "en": "Before the stone gate I pushed up my glasses and traced the characters carved on the pillar beside the path. At first I was just picking out characters I could read. When I reached Shitennoji at the end, I could read easily the name I had learned while looking at the map on my way here."
       }
     },
     "coordinates": [
@@ -2729,8 +2729,8 @@ window.TRAVEL_DAYS = [
       {
         "title_ja": "西門の石鳥居を見上げる",
         "ja": "四天王寺の西入口に立つ鳥居は1294年の建立。石の柱をつなぐ横材の一部には、木の芯を銅板で包んだものがある。少し離れて見ると、横材の中央に掛かる額と、その奥に立つ朱色の極楽門を一緒に見られる。",
-        "title_en": "Look up at the west stone gate",
-        "en": "The gate standing at Shitennoji’s west entrance dates to 1294. Some beams joining the stone pillars have wooden cores wrapped in copper. Look from a little farther away and you can see the plaque hanging in the middle and the vermilion gate standing behind it.",
+        "title_en": "Look up at the stone torii at the west gate",
+        "en": "The gate standing at Shitennoji’s west entrance dates to 1294. Some beams joining the stone pillars have wooden cores wrapped in copper. Look from a little farther away and you can see the plaque hanging in the middle of the beam and the vermilion Gokuraku Gate standing behind it together.",
         "source": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673993/12.pdf",
         "source_name": "大阪市教育委員会"
       },
@@ -2738,7 +2738,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "天王寺かぶらの浅漬け",
         "ja": "天王寺かぶらは、この辺りが発祥とされるなにわの伝統野菜。根を薄く切り、刻んだ葉と一緒に塩で漬けると、白いかぶと青い葉の食感を一口で楽しめる。四天王寺の参道を歩いたら、漬物屋で地元のかぶを探してみたい。",
         "title_en": "Lightly pickled Tennoji turnip",
-        "en": "The Tennoji turnip is said to originate in this area. Slice it thinly and pickle it with chopped leaves in salt. You can enjoy white root and green leaves together. After walking the temple approach I want to try finding some at a pickle shop.",
+        "en": "The Tennoji turnip, a traditional vegetable of Naniwa, is said to originate in this area. Slice the root thinly and pickle it with chopped leaves in salt. You can enjoy the textures of white turnip and green leaves together in one bite. After walking the approach to Shitennoji I want to try finding local turnips at a pickle shop.",
         "source": "https://www.pref.osaka.lg.jp/documents/24544/dentoyasairesipi.pdf#page=10",
         "source_name": "大阪府 なにわの伝統野菜レシピ集"
       }
@@ -3202,7 +3202,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg",
     "text_ja": "池のそばにすわりました。ノートに池と木の絵をかきました。ここはしずかでした。",
-    "text_en": "I sat by the pond and drew the pond and trees in my notebook. It was quiet here.",
+    "text_en": "I sat by the pond and drew a picture of the pond and trees in my notebook. It was quiet here.",
     "japanese_level": "N5",
     "furigana": [
       "天王寺公園《てんのうじこうえん》・慶沢園《けいたくえん》",
@@ -3225,19 +3225,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "慶沢園の池のそばで休みました。屋根の下から見ると、池の向こうに木がよく見えました。ノートを開いて、少し絵をかきました。",
-        "en": "I rested beside the pond at Keitakuen. Looking from under the roof I could see the trees across the pond clearly. I opened my notebook and drew a little."
+        "en": "I rested beside the pond at Keitakuen. Looking from under the roof I could see the trees across the pond clearly. I opened my notebook and drew a little sketch."
       },
       "N3": {
         "ja": "慶沢園の休憩所で、池を眺めながら絵を描いた。どの木から始めようか迷ったので、先に池のふちを一本の線で描いてみた。",
-        "en": "Gazing at the pond at Keitakuen I drew a sketch. I hesitated over which tree to start with, so I tried drawing the bank in one line first."
+        "en": "Gazing at the pond from the rest area at Keitakuen I drew a sketch. I hesitated over which tree to start with, so I tried drawing the bank of the pond in one line first."
       },
       "N2": {
         "ja": "休憩所の窓枠で区切られた景色を眺めていたら、池の向こうの木を描きたくなった。膝の上でノートを開き、まずいちばん低く伸びた枝を鉛筆でなぞった。",
-        "en": "As I was watching the view framed by the window I began wanting to draw the trees across the pond. I opened my notebook on my lap and first traced the branch that extended lowest of all in pencil."
+        "en": "As I was watching the view framed by the window frame of the rest area I began wanting to draw the trees across the pond. I opened my notebook on my lap and first traced the branch that extended lowest of all in pencil."
       },
       "N1": {
         "ja": "慶沢園の四阿に腰を下ろすと、暗い柱の間から池と松が見えた。枝を一本ずつ写しているうちに、窓から眺めるだけでは気づかなかった、幹から水面へ向かう枝の曲がり方が見えてきた。",
-        "en": "I sat down in the pavilion and could see the pond and pines between dark pillars. As I was sketching each branch I began to see how it bent toward the water, something I hadn’t noticed just looking through the window."
+        "en": "I sat down in the pavilion at Keitakuen and could see the pond and pines between dark pillars. As I was sketching each branch I began to see how each branch bent from the trunk toward the water, something I hadn’t noticed just looking through the window."
       }
     },
     "coordinates": [
@@ -3249,7 +3249,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "四阿の横から池を眺める",
         "ja": "慶沢園では池のまわりを歩きながら、松や石を違う角度から眺められる。窓のある四阿で休んだら、横の飛び石にも目を向けてみよう。小島へ続く沢渡に、臼に似た形の石が使われている。写真の背景は2013年に撮影された。",
         "title_en": "Gaze at the pond from beside the pavilion",
-        "en": "Walking around the pond you can view pines and rocks from different angles. After resting in the pavilion that has windows, try turning your gaze to the stepping stones. Stones resembling mortars are used on the crossing leading to the island. The background was photographed in 2013.",
+        "en": "Walking around the pond at Keitakuen you can view pines and rocks from different angles. After resting in the pavilion that has windows, try turning your gaze to the stepping stones beside it. Stones resembling mortars in shape are used on the crossing leading to the island. The background of the photo was photographed in 2013.",
         "source": "https://www.keitakuen-garden.jp/main-spot",
         "source_name": "慶沢園公式サイト"
       },
@@ -3257,7 +3257,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "天王寺で釣鐘まんじゅう",
         "ja": "釣鐘まんじゅうは四天王寺の大きな鐘にちなんだお菓子。カステラ生地の中に、なめらかなこしあんが入っている。庭園を出たら、天王寺公園のてんしばにある産直市場でも探せる。",
         "title_en": "A bell-shaped sweet in Tennoji",
-        "en": "Bell cakes are named after Shitennoji’s large bell. Smooth bean paste is enclosed in sponge cake. After you leave the garden you can look for them at the farmers’ market located in Tenshiba.",
+        "en": "Bell cakes are sweets that are named after Shitennoji’s large bell. Smooth bean paste is enclosed in sponge cake. After you leave the garden you can look for them at the farmers’ market located in Tenshiba in Tennoji Park.",
         "source": "https://tsuriganeya.jp/company/",
         "source_name": "総本家釣鐘屋"
       }
@@ -3681,19 +3681,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "ジャンジャン横丁の入り口で、青い看板を見上げました。絵の中のキャラクターが楽器をひいています。何の楽器か気になって、少し立ち止まりました。",
-        "en": "At the entrance I looked up at a blue sign. The character is playing an instrument. I grew curious about it and paused briefly."
+        "en": "At the entrance to Janjan Yokocho I looked up at a blue sign. The character in the picture is playing an instrument. I grew curious about what instrument it was and paused briefly."
       },
       "N3": {
         "ja": "ジャンジャン横丁の入り口で足を止めた。青い看板では、通天閣みたいなキャラクターが三味線を弾いている。横丁の「ジャンジャン」って、こんな音だったのかな。",
-        "en": "I stopped at the entrance. On the blue sign a tower character is playing a shamisen. Did Janjan sound like this?"
+        "en": "I stopped at the entrance to Janjan Yokocho. On the blue sign a character resembling Tsutenkaku is playing a shamisen. Did the alley’s Janjan sound like this?"
       },
       "N2": {
         "ja": "ジャンジャン横丁に入る手前で、青い看板に目が留まった。三味線を構えたキャラクターを見て、名前の「ジャンジャン」は楽器の音なのかも、と頭の中で鳴らしてみた。",
-        "en": "Before entering the alley a blue sign caught my eye. Seeing the character holding a shamisen, I tried playing the sound of the name in my head."
+        "en": "Before entering Janjan Yokocho a blue sign caught my eye. Seeing the character holding a shamisen, I tried playing the sound of the name Janjan in my head, wondering if it came from the instrument."
       },
       "N1": {
         "ja": "ジャンジャン横丁の入り口でふと見上げると、青い看板で通天閣の形をしたキャラクターが三味線を弾いていた。昔は客を呼ぶ三味線の音がこの路地に響いたそうだ。足を止めて、店先からどんなふうに聞こえたのか想像した。",
-        "en": "I happened to look up at the entrance. On a blue sign a character shaped like Tsutenkaku was playing a shamisen. Music to summon customers once echoed through this alley. I stopped and imagined what it sounded like from the shops."
+        "en": "I happened to look up at the entrance to Janjan Yokocho. On a blue sign a character shaped like Tsutenkaku was playing a shamisen. They say shamisen music to summon customers once echoed through this alley. I stopped and imagined what it sounded like from the shops."
       }
     },
     "coordinates": [
@@ -3705,15 +3705,15 @@ window.TRAVEL_DAYS = [
         "title_ja": "北口の青い看板と三味線",
         "ja": "看板に描かれているのは、通天閣が三味線を弾くキャラクター、ジャンジャン来太郎。かつて客を呼び込む三味線の音がこの横丁の通称の由来といわれている。北口では看板の下から、細長いアーケードが南へ続く様子を見渡せる。",
         "title_en": "The blue sign and shamisen at the north entrance",
-        "en": "The character who is depicted on the sign is Janjan Kitaro, a tower that plays shamisen. This alley is said to take its name from music once used to draw in customers. From the north entrance you can see the long narrow arcade extending south.",
+        "en": "The character who is depicted on the sign is Janjan Kitaro, a figure of Tsutenkaku that plays shamisen. This alley is said to take its nickname from shamisen music once used to draw in customers. From under the sign at the north entrance you can see how the long narrow arcade extends south.",
         "source": "https://osaka-info.jp/experience/ja/osaka/spot/331",
         "source_name": "大阪観光局 OSAKA-INFO"
       },
       {
         "title_ja": "揚げたての串カツを一本",
         "ja": "新世界の串カツは、肉や野菜などを串に刺し、衣をつけて揚げたもの。ソースをみんなで使う店では、食べる前に一度だけつける。横丁には串カツ店のほか、立ち飲み屋やうどん店も並んでいる。",
-        "title_en": "Try a freshly fried skewer",
-        "en": "For Shinsekai kushikatsu, skewer meat or vegetables, coat in batter and deep fry. Where people use shared sauce, dip once before eating. Bars for standing drinkers and udon shops are lined up alongside skewer shops.",
+        "title_en": "One freshly fried skewer",
+        "en": "For Shinsekai kushikatsu, thread meat or vegetables onto skewers, coat in batter and deep fry. At shops where people use shared sauce, dip once before eating. In the alley, bars for standing drinkers and udon shops are lined up alongside skewer shops.",
         "source": "https://osaka-info.jp/spot/janjan-yokocho-alley/",
         "source_name": "大阪観光局 OSAKA-INFO"
       }
@@ -4156,7 +4156,7 @@ window.TRAVEL_DAYS = [
       },
       "N3": {
         "ja": "市場の通路で水たまりを見つけて、靴がぬれないように大股でまたいだ。",
-        "en": "I spotted a puddle in the aisle and stepped over it so my shoes wouldn’t get wet."
+        "en": "I spotted a puddle in the market aisle and stepped over it in one long stride so my shoes wouldn’t get wet."
       },
       "N2": {
         "ja": "水たまりに天井の明かりが映っていたおかげで、踏み込む前に気づいてまたげた。",
@@ -4174,9 +4174,9 @@ window.TRAVEL_DAYS = [
     "guide": [
       {
         "title_ja": "木津の朝市",
-        "title_en": "Morning market",
+        "title_en": "Morning market at Kizu",
         "ja": "木津卸売市場では一般客も楽しめる朝市が開かれる。朝市の日程を確認してから出かけよう。",
-        "en": "Kizu Wholesale Market holds a morning market anyone can enjoy. Check the schedule before heading out.",
+        "en": "Kizu Wholesale Market holds a morning market anyone can enjoy. Check the schedule of the morning market before heading out.",
         "source_name": "OSAKA-INFO · 木津市場",
         "source": "https://osaka-info.jp/spot/gastronomy-kizuichiba/"
       },
@@ -4184,7 +4184,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "海鮮丼",
         "title_en": "Seafood rice bowl",
         "ja": "ご飯の上に魚介の刺身を盛る。次に市場で朝ご飯を食べるなら、その日の魚を聞いてから注文したい。",
-        "en": "Heap sashimi on rice. Next time I eat breakfast here I’ll ask about that day’s fish before ordering.",
+        "en": "Heap seafood sashimi on rice. Next time I eat breakfast at the market I’ll ask about that day’s fish before ordering.",
         "source_name": "Wikipedia · 海鮮丼",
         "source": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%AE%AE%E4%B8%BC"
       }
@@ -4423,7 +4423,7 @@ window.TRAVEL_DAYS = [
       },
       "N3": {
         "ja": "耳が切れそうだったので、一歩下がってスマホを横にした。",
-        "en": "The ears might get cut off so I stepped back and turned my phone sideways."
+        "en": "The ears might get cut off so I stepped back one step and turned my phone sideways."
       },
       "N2": {
         "ja": "大きな口に気を取られて、もう少しで両耳を入れずに撮るところだった。",
@@ -4431,7 +4431,7 @@ window.TRAVEL_DAYS = [
       },
       "N1": {
         "ja": "口元に気を取られるあまり、画面の端からはみ出した耳に、シャッターを切る寸前まで気づかなかった。",
-        "en": "The mouth absorbed my attention so I didn’t notice the ears sticking out of the frame until just before I pressed the shutter."
+        "en": "The mouth absorbed my attention so I didn’t notice the ears sticking out past the edge of the frame until just before I pressed the shutter."
       }
     },
     "coordinates": [
@@ -4441,9 +4441,9 @@ window.TRAVEL_DAYS = [
     "guide": [
       {
         "title_ja": "獅子殿",
-        "title_en": "The lion stage",
+        "title_en": "The Lion Hall",
         "ja": "境内の獅子殿は大きく開いた口が舞台になっている。正面からは上下の歯の間に舞台の床が見える。",
-        "en": "The lion hall’s mouth, wide open, has become a stage. You can see its floor between the teeth.",
+        "en": "On the shrine grounds, the wide open mouth of the Lion Hall has become a stage. From the front, you can see the stage floor between the upper and lower teeth.",
         "source_name": "Wikipedia · 難波八阪神社",
         "source": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE"
       },
@@ -4720,7 +4720,7 @@ window.TRAVEL_DAYS = [
       },
       "N1": {
         "ja": "視界を埋め尽くす看板をよそに、手すりにもたれたまま、黄色い船の行方を追っていた。",
-        "en": "Signs filled my view completely. I leaned on the railing and was following a yellow boat with my eyes."
+        "en": "Although signs filled my view completely, I ignored them and leaned on the railing and was following a yellow boat’s course with my eyes."
       }
     },
     "coordinates": [
@@ -4732,7 +4732,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "川沿いから見る橋",
         "title_en": "View the bridge from the riverwalk",
         "ja": "戎橋の近くでは川沿いの遊歩道まで下りられる。下から見ると橋の上を行く人の足元に看板が重なる。",
-        "en": "You can go down to the riverwalk. Look toward the bridge. People going across it overlap the signs behind them.",
+        "en": "Near Ebisu Bridge you can go down to the riverside walkway. Look from below and the signs overlap the feet of people going across the bridge.",
         "source_name": "Wikipedia · 戎橋",
         "source": "https://ja.wikipedia.org/wiki/%E6%88%8E%E6%A9%8B"
       },
@@ -4740,7 +4740,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "たこ焼き",
         "title_en": "Takoyaki",
         "ja": "くぼみのある鉄板に生地を流し、たこを入れて丸く焼く。道頓堀で焼き手が返すところを見てみたい。",
-        "en": "In Dotonbori there are stalls where cooks pour batter, add octopus and cook it into round balls. As they cook them they turn them over. I want to try watching.",
+        "en": "On a griddle there are hollows into which cooks pour batter, add octopus and cook it into round balls. In Dotonbori I want to try watching the cooks turn them as they cook.",
         "source_name": "Wikipedia · たこ焼き",
         "source": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D"
       }
@@ -5041,15 +5041,15 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "お寺のちょうちんの下で、目を閉じて手を合わせました。",
-        "en": "I closed my eyes and joined my hands under the lanterns."
+        "en": "I closed my eyes and joined my hands under the temple lanterns."
       },
       "N3": {
         "ja": "提灯の前で手を合わせて、明日も元気に歩けますようにと願った。",
-        "en": "I joined my hands and prayed that I could walk in good health tomorrow."
+        "en": "I joined my hands in front of the lanterns and prayed that I could walk in good health tomorrow."
       },
       "N2": {
         "ja": "提灯のそばで、明日も元気に歩けるようにと、目を閉じてそっと手を合わせた。",
-        "en": "Hoping I can walk in good health tomorrow, I closed my eyes and gently joined my hands."
+        "en": "By the lanterns, hoping I can walk in good health tomorrow, I closed my eyes and gently joined my hands."
       },
       "N1": {
         "ja": "いざ手を合わせてみると、思い浮かんだ願いは、明日もこうして歩けますようにというささやかなものだった。",
@@ -5063,9 +5063,9 @@ window.TRAVEL_DAYS = [
     "guide": [
       {
         "title_ja": "法善寺の軒下",
-        "title_en": "Under the eaves",
+        "title_en": "Under the eaves at Hozenji",
         "ja": "石畳の横丁から境内へ。提灯の列は建物の角を曲がった先まで続く。",
-        "en": "The lanterns continue around the curved corner of the building.",
+        "en": "From the stone-paved alley, enter the temple grounds. The rows of lanterns continue around the curved corner of the building and beyond.",
         "source_name": "Wikipedia · 法善寺横丁",
         "source": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA%E6%A8%AA%E4%B8%81"
       },
@@ -5073,7 +5073,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "夫婦善哉",
         "title_en": "Meoto zenzai",
         "ja": "法善寺の夫婦善哉は甘く炊いた小豆のぜんざいを一人分ずつ二つのお椀に分けて出す。",
-        "en": "At Hozenji they cook beans in a sweet syrup, divide one portion between two bowls and serve it.",
+        "en": "For Meoto Zenzai at Hozenji they cook azuki beans into a sweet soup, divide one portion between two bowls and serve it.",
         "source_name": "Wikipedia · 夫婦善哉_(ぜんざい)",
         "source": "https://ja.wikipedia.org/wiki/%E5%A4%AB%E5%A9%A6%E5%96%84%E5%93%89_%28%E3%81%9C%E3%82%93%E3%81%96%E3%81%84%29"
       }
@@ -5316,19 +5316,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "お店の前で少しかがんで、一本ずつ見ました。まだ決まりません。",
-        "en": "I bent down a little and looked. I still can’t decide."
+        "en": "In front of the shop I bent down a little and looked at the skewers one by one. I still can’t decide."
       },
       "N3": {
         "ja": "串を一本ずつ見比べていたら、隣のもおいしそうに見えてきた。",
-        "en": "As I was comparing skewers the next one began to look delicious too."
+        "en": "As I was comparing skewers one by one, the next one began to look delicious too."
       },
       "N2": {
         "ja": "これにしようと指をさした途端、隣の串の焼き色が気になってきた。",
-        "en": "Just as I pointed to the one I would choose, the browning on the next skewer began to catch my attention."
+        "en": "Just as I pointed my finger at the one I would choose, the browning on the next skewer began to catch my attention."
       },
       "N1": {
         "ja": "一本に絞ったつもりで指をさしたものの、隣の串の香ばしそうな焼き色に早くも心が揺らいだ。",
-        "en": "I thought I had narrowed it down to one and pointed, but the toasty color of the next skewer already made me waver."
+        "en": "I thought I had narrowed it down to one and pointed my finger, but the toasty color of the next skewer already made me waver."
       }
     },
     "coordinates": [
@@ -5340,7 +5340,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "黒門市場の串",
         "title_en": "Skewers at Kuromon",
         "ja": "黒門市場の店先には、串に刺した魚介が種類ごとに並んでいる。手前の値札と奥の焼き色を見比べてみよう。",
-        "en": "At Kuromon skewered seafood is lined up by kind. Try comparing the rows.",
+        "en": "At a stall in Kuromon Market seafood threaded on skewers is lined up by kind. Try comparing the price tags in front with the browning farther back.",
         "source_name": "Choi2451 · Wikimedia Commons",
         "source": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market%2C_Osaka_on_June_7th%2C_2017.jpg"
       },
@@ -5348,7 +5348,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "まぐろ丼",
         "title_en": "Tuna bowl",
         "ja": "まぐろの刺身をご飯にのせる。市場で見つけたら、わさびを少し添えて食べたい。",
-        "en": "Place tuna over rice. If I find a bowl I want to eat it with a little wasabi.",
+        "en": "Place tuna sashimi over rice. If I find a bowl at the market I want to eat it with a little wasabi.",
         "source_name": "Wikipedia · 鉄火丼",
         "source": "https://ja.wikipedia.org/wiki/%E9%89%84%E7%81%AB%E4%B8%BC"
       }
@@ -5594,7 +5594,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Osaka_Karahori_20110626.jpg",
     "text_ja": "紙のふくろを持って、商店街に入りました。中は明るいです。",
-    "text_en": "Holding a paper bag I entered the arcade. It is bright.",
+    "text_en": "Holding a paper bag I entered the arcade. The inside is bright.",
     "japanese_level": "N5",
     "furigana": [
       "空堀商店街《からぼりしょうてんがい》",
@@ -5621,15 +5621,15 @@ window.TRAVEL_DAYS = [
       },
       "N3": {
         "ja": "商店街の明かりが見えたら、紙袋を揺らしながらつい早足になった。",
-        "en": "When the lights came into view, swinging my bag, I instinctively grew quicker."
+        "en": "When the lights of the arcade came into view, swinging my paper bag, I instinctively grew quicker."
       },
       "N2": {
         "ja": "屋根の下にずらりと並ぶ明かりに誘われて、紙袋を揺らしながら横断歩道を渡った。",
-        "en": "Drawn by lights arranged in long rows I crossed the street swinging my paper bag."
+        "en": "Drawn by lights under the roof arranged in long rows I crossed the crosswalk swinging my paper bag."
       },
       "N1": {
         "ja": "横断歩道を渡るころには、手に提げた紙袋の振れ幅で、自分がずいぶん早足になっているのに気づいた。",
-        "en": "While crossing the street with my bag hanging from my hand I noticed my pace had become quite brisk."
+        "en": "While crossing the crosswalk with my paper bag hanging from my hand I noticed from the size of its swing that my pace had become quite brisk."
       }
     },
     "coordinates": [
@@ -5641,7 +5641,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "坂の商店街",
         "title_en": "A sloping arcade",
         "ja": "空堀商店街では屋根の下でも道に勾配がある。入口から店先の高さを見比べてみよう。",
-        "en": "Even under the arcade roof there is a slope. Try comparing the heights of the storefronts from the entrance.",
+        "en": "Even under the roof of Karahori Shopping Street there is a slope in the road. Try comparing the heights of the storefronts from the entrance.",
         "source_name": "OSAKA-INFO · 空堀商店街",
         "source": "https://osaka-info.jp/experience/ja/osaka/spot/520"
       },
@@ -5649,7 +5649,7 @@ window.TRAVEL_DAYS = [
         "title_ja": "昆布だし",
         "title_en": "Kombu stock",
         "ja": "空堀には昆布を扱う店がある。次はだし用の昆布を買って、水に浸してから弱火で温めてみたい。",
-        "en": "In Karahori there is a shop selling kombu. I’ll buy some, soak it and would like to try warming it gently.",
+        "en": "In Karahori there is a shop selling kombu. Next time I’ll buy kombu for stock, soak it in water and would like to try warming it over low heat.",
         "source_name": "Wikipedia · 昆布",
         "source": "https://ja.wikipedia.org/wiki/%E6%98%86%E5%B8%83"
       }
@@ -5893,7 +5893,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Osaka_Station_City_The_Atrium_Plaza_2025.jpg",
     "text_ja": "大阪駅に来ました。人がいっぱい！ 中はとても明るいです。",
-    "text_en": "I came to Osaka Station. It’s full of people and very bright.",
+    "text_en": "I came to Osaka Station. It’s full of people and the inside is very bright.",
     "japanese_level": "N5",
     "furigana": [
       "大阪駅《おおさかえき》・アトリウム広場《ひろば》",
@@ -5919,19 +5919,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "大阪駅に着きました。広いところを人といっしょに歩きました。明日は大阪の町も歩きたいです。",
-        "en": "I arrived at Osaka Station and walked through the spacious hall. Tomorrow I want to walk around Osaka."
+        "en": "I arrived at Osaka Station and walked through the spacious hall together with other people. Tomorrow I want to walk around the city of Osaka."
       },
       "N3": {
         "ja": "大阪駅の広場を人の流れに沿って歩いた。今日はまず到着。明日は商店街で、いい匂いのする方へ歩いてみたい。",
-        "en": "Following the crowd I walked through Osaka Station. Tomorrow I’ll first head to a shopping street. Wherever there is a good smell I want to try walking."
+        "en": "Following the flow of people I walked through the plaza at Osaka Station. Today I finally arrived. Tomorrow I’ll first head to a shopping street. Wherever there is a good smell I want to try walking in that direction."
       },
       "N2": {
         "ja": "大阪駅に着くと、広場を行き交う人の流れに入った。明日は長屋の残る空堀へ。商店街で昆布屋を探すところから始めよう。",
-        "en": "I arrived at Osaka Station and joined people coming and going. In Karahori where old houses remain, I’ll start by looking for a kombu shop."
+        "en": "I arrived at Osaka Station and joined the flow of people coming and going in the plaza. Tomorrow in Karahori where row houses remain, I’ll start by looking for a kombu shop on the shopping street."
       },
       "N1": {
         "ja": "大阪駅の広場で人波に混じった。旅先に着いた実感は、明日あたり、空堀の路地で角を間違えたり、昆布屋の前で足を止めたりして、少しずつ湧いてくる気がする。",
-        "en": "I mingled with the crowd. The feeling that I’ve arrived may begin to well up a little tomorrow when I take a wrong turn or stop at a shop and do things like that, or so I feel."
+        "en": "I mingled with the crowd in the plaza at Osaka Station. The feeling that I’ve arrived at my destination may begin to well up a little tomorrow when I take a wrong turn in a Karahori alley or stop in front of a kombu shop and do things like that, or so I feel."
       }
     },
     "coordinates": [
@@ -5945,7 +5945,7 @@ window.TRAVEL_DAYS = [
         "source_name": "大阪観光局・空堀商店街",
         "source": "https://osaka-info.jp/experience/ja/osaka/spot/520",
         "title_en": "Old row houses and kombu shops in Karahori",
-        "en": "The day after I arrive I want to walk from Tanimachi Rokuchome through Karahori. Fish and kombu shops line the street. Go a little farther in and there are shops using old row houses. I’ll try imagining what dishes people who buy kombu use it in."
+        "en": "The day after I arrive at Osaka Station I want to walk from Tanimachi Rokuchome through Karahori Shopping Street. Stores for everyday shopping such as fishmongers and kombu shops line the street. Go a little farther in and there are shops using old row houses. From the selection at the storefront I’ll try imagining what dishes people who buy kombu use it in."
       },
       {
         "title_ja": "会津屋でたこ焼きとラヂオ焼き",
@@ -5953,15 +5953,15 @@ window.TRAVEL_DAYS = [
         "source_name": "会津屋・店の来歴",
         "source": "https://www.aiduya.com/about/",
         "title_en": "Takoyaki and rajio-yaki at Aizuya",
-        "en": "At Aizuya the batter is flavored with broth. First eat it without adding sauce to recognize that flavor. Earlier there was rajio-yaki filled with meat and konjac. I’d choose the two that look alike and like to compare fillings and batter."
+        "en": "At Aizuya the takoyaki batter is infused with the flavor of broth. First eat it without adding sauce to easily recognize that flavor. According to the shop’s history, earlier there was rajio-yaki filled with meat and konjac. I’d choose the two that look alike and like to compare the flavors of the fillings and batter."
       },
       {
         "title_ja": "もう一日は中之島の川沿い",
         "ja": "梅田から中之島へ出たら、堂島川と土佐堀川の間を歩く。中央公会堂は1918年に完成した赤れんがの建物。川沿いの離れたところと建物の正面で見方を変えると、水辺と近代建築が近い大阪の街並みを写しやすい。",
         "source_name": "大阪観光局・中之島の中央公会堂",
         "source": "https://osaka-info.jp/images/uniquevenues_jp.pdf#page=4",
-        "title_en": "Another day by the river in Nakanoshima",
-        "en": "Once you come out at Nakanoshima, walk between the rivers. The red brick hall was completed in 1918. From a spot farther away and then the front, change how you look to photograph how close the water and architecture are."
+        "title_en": "Another day by the riverside in Nakanoshima",
+        "en": "Once you come out at Nakanoshima from Umeda, walk between the Dojima and Tosabori rivers. The Central Public Hall, a red brick building, was completed in 1918. From a spot farther away along the river and then from the front of the building, change how you look to easily photograph Osaka’s streetscape, where the waterfront and modern architecture are close."
       }
     ],
     "theme": {
@@ -6393,7 +6393,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bridge_in_Nunobiki_Falls_Park%2C_Kobe.jpg",
     "text_ja": "木がいっぱい！ はしの上で友だちに手をふりました。",
-    "text_en": "Lots of trees! I waved from the bridge.",
+    "text_en": "Lots of trees! I waved my hand to my friend from the bridge.",
     "japanese_level": "N5",
     "furigana": [
       "神戸《こうべ》・布引《ぬのびき》の滝公園《たきこうえん》",
@@ -6416,19 +6416,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "木が多いところに小さな橋がありました。橋の上で後ろを向いて、友だちに手をふりました。",
-        "en": "Among many trees there was a little bridge. I turned and waved."
+        "en": "Among many trees there was a little bridge. On the bridge I turned around and waved my hand to my friend."
       },
       "N3": {
         "ja": "森の橋まで来て振り返ったら、友だちが少し後ろにいた。先に行かず、橋の上から手を振った。",
-        "en": "I came to the bridge and looked back. My friend was a little behind so I didn’t go on and waved."
+        "en": "I came to the bridge in the woods and looked back. My friend was a little behind so I didn’t go on and waved my hand from the bridge."
       },
       "N2": {
         "ja": "木立の間を進むにつれて、街の音が遠くなっていった。橋の上で振り返ると、友だちがこちらへ歩いてきたので、小さく手を振った。",
-        "en": "As I advanced the city gradually grew distant. I looked back at my friend walking toward me and waved slightly."
+        "en": "As I advanced through the trees, the sounds of the city gradually grew distant. On the bridge I looked back at my friend walking toward me and waved my hand slightly."
       },
       "N1": {
         "ja": "橋の上で振り返るまで、すぐそばに駅があることを忘れていた。木々の間から友だちの姿が見えて手を振ると、街からここまで、ほんの少しの道をずいぶん遠くまで来た気がした。",
-        "en": "Looking back I could see the station was right nearby, something I had forgotten. As I waved I felt we had come quite far in just a little time."
+        "en": "Until I looked back on the bridge I had forgotten the station was right nearby. I could see my friend’s figure between the trees. As I waved my hand I felt we had come quite far on just a short walk here from the city."
       }
     },
     "coordinates": [
@@ -6442,7 +6442,7 @@ window.TRAVEL_DAYS = [
         "source_name": "神戸観光局・布引の滝の歩き方",
         "source": "https://www.feel-kobe.jp/column/nunobikifalls_morning/",
         "title_en": "Four waterfalls behind Shin-Kobe Station",
-        "en": "Nunobiki Falls is not one site. The name combines four waterfalls. Enter from the mountain side of Shin-Kobe and climb from Mentaki to enjoy the changing sound of falling water. I want to see the falls next time."
+        "en": "Nunobiki Falls is not the name of one site. The collective name combines Mentaki, Tsuzumigataki, Meotodaki and Ontaki. Enter from the mountain side of Shin-Kobe Station and climb in order from the nearest falls, Mentaki, to enjoy the changing sound of falling water near the city. The photo shows a bridge in the park. I want to see the sight of the falls on my next walk."
       },
       {
         "title_ja": "旧教会でミミパイを探す",
@@ -6450,7 +6450,7 @@ window.TRAVEL_DAYS = [
         "source_name": "フロインドリーブ・教会カフェとミミパイ",
         "source": "https://h-freundlieb.com/pages/cafe",
         "title_en": "Look for Mimi Pie in an old church",
-        "en": "When I return to town I want to look for baked sweets at Freundlieb, which is in a former church. Mimi Pie has thin stacked layers. I’ll eat it slowly."
+        "en": "When I return to town from the mountain, I’ll head to Freundlieb in Ikutacho. The shop and café are in the former Kobe Union Church building. Among the baked sweets I want to look for Mimi Pie. After the mountain trail I’ll eat one pastry with thin stacked layers slowly."
       }
     ],
     "theme": {
@@ -6796,7 +6796,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Akashi_Strait_near_Science_Museum_of_Bridge.jpg",
     "text_ja": "海の風がつめたい！ 写真を一まいとりました。",
-    "text_en": "The sea breeze is cold! I took a photo.",
+    "text_en": "The sea breeze is cold! I took one photo.",
     "japanese_level": "N5",
     "furigana": [
       "舞子公園《まいここうえん》・明石海峡《あかしかいきょう》",
@@ -6819,19 +6819,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "舞子の海で写真をとりました。風が強くて、カメラを両手で持ちました。",
-        "en": "I took a photo at Maiko. The wind was strong so I held the camera with both hands."
+        "en": "I took a photo by the sea at Maiko. The wind was strong so I held the camera with both hands."
       },
       "N3": {
         "ja": "海にカメラを向けると、風でコートがふくらんだ。水平線をまっすぐ入れたくて、何度か構え直した。",
-        "en": "When I pointed the camera at the sea my coat ballooned. I wanted to include the horizon straight so I held the camera again."
+        "en": "When I pointed the camera at the sea my coat ballooned in the wind. I wanted to include the horizon straight so I held the camera again several times."
       },
       "N2": {
         "ja": "舞子の海沿いは、立ち止まると風の強さがよく分かる。コートの裾が落ち着くのを待って、水平線がまっすぐ収まるところでシャッターを切った。",
-        "en": "When you stop you can feel the wind’s strength clearly. I waited for my coat to settle and pressed the shutter when the horizon fit straight in the frame."
+        "en": "When you stop on the Maiko waterfront you can feel the wind’s strength clearly. I waited for the hem of my coat to settle and pressed the shutter when the horizon fit straight in the frame."
       },
       "N1": {
         "ja": "明石海峡を前に、風にあおられながらカメラを構えた。帰って波の写真を見返すたび、このときの指の冷たさまでよみがえりそうだ。",
-        "en": "Buffeted by wind I raised my camera. When I return home and look back at the photo, this cold in my fingers will come back to me."
+        "en": "Buffeted by wind I raised my camera facing the Akashi Strait. After I return home, every time I look back at the photo of the waves, the cold in my fingers at this moment will come back to me."
       }
     },
     "coordinates": [
@@ -6845,7 +6845,7 @@ window.TRAVEL_DAYS = [
         "source_name": "舞子公園・舞子海上プロムナード",
         "source": "https://hyogo-maikopark.jp/facility/f01/",
         "title_en": "Under the bridge and above the water",
-        "en": "The promenade is about 47 meters above the sea. You can go up. First look up from shore, then look down from that height. The same sea looks different."
+        "en": "The photo shows the waterfront of Maiko Park. The Maiko Marine Promenade is on the Kobe side of the Akashi Kaikyo Bridge. You can go up to the walkway about 47 meters above sea level. First look up at the underside of the bridge from the shore, then look down at the tidal current from the height of the walkway. The same strait looks different."
       },
       {
         "title_ja": "隣の明石で玉子焼",
@@ -6853,7 +6853,7 @@ window.TRAVEL_DAYS = [
         "source_name": "農林水産省・明石焼／玉子焼",
         "source": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/40_2_hyogo.html",
         "title_en": "Tamago-yaki in neighboring Akashi",
-        "en": "Extend your trip to Akashi and there is Akashiyaki, which locals call tamagoyaki. Cooks use eggs and broth, add octopus and grill it. Dip it in broth and eat. If you also eat takoyaki in Osaka, comparing how to savor broth becomes part of the journey."
+        "en": "Maiko is in Kobe. Extend your trip west to neighboring Akashi and there is Akashiyaki, which locals call tamagoyaki. Cooks use eggs and broth in the batter, add octopus and grill it. Dip it in dipping broth and eat. If you also eat takoyaki in Osaka, comparing how to savor broth becomes part of the journey."
       }
     ],
     "theme": {
@@ -7208,19 +7208,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "姫路城の前の道をみんなといっしょに歩きました。後ろにお城の白い屋根が見えました。",
-        "en": "I walked with everyone. I could see the white roof behind me."
+        "en": "I walked along the road in front of Himeji Castle with everyone. I could see the white roof of the castle behind me."
       },
       "N3": {
         "ja": "姫路城の前で人の流れに入った。振り返るたびに、白い屋根が木の間に見えた。",
-        "en": "I joined the crowd. When I looked back I could see the white roof."
+        "en": "I joined the flow of people in front of Himeji Castle. Every time I looked back I could see the white roof between the trees."
       },
       "N2": {
         "ja": "姫路城の前を人の流れに合わせて歩いた。少し離れると白い屋根が木の間に見え隠れして、今度はもっと近くで見上げたくなった。",
-        "en": "Matching the crowd’s pace I walked on. When I moved away a little the white roof came in and out of view. I began wanting to look up from even closer."
+        "en": "Matching the flow of people I walked in front of Himeji Castle. When I moved away a little the white roof came in and out of view between the trees. I began wanting to look up from even closer next time."
       },
       "N1": {
         "ja": "姫路城の前を人の流れに身を任せて歩いた。白い屋根が見え隠れするたびに振り返ってしまい、城から離れる道のりまで妙に名残惜しかった。",
-        "en": "I let the crowd guide me as I walked. The white roof kept appearing and disappearing. I ended up looking back and felt oddly reluctant to leave."
+        "en": "I let the flow of people guide me as I walked in front of Himeji Castle. The white roof kept appearing and disappearing. Each time I ended up looking back. Even on the walk away from the castle I felt oddly reluctant to leave."
       }
     },
     "coordinates": [
@@ -7234,7 +7234,7 @@ window.TRAVEL_DAYS = [
         "source_name": "姫路観光ナビ・姫路城のしっくい",
         "source": "https://www.himeji-kanko.jp/content/BW5w9q#page=10",
         "title_en": "The whiteness is in the walls and roof",
-        "en": "Himeji Castle is called White Heron Castle. Plaster is used not just on the white walls. Look at the keep and come closer. Find the white lines that run between tiles to understand why the castle looks white."
+        "en": "Himeji Castle is called White Heron Castle because of its white appearance. White plaster is used not just on the walls but also in the joints between roof tiles. Look at the white keep from the entrance and come closer. Find the white lines that run between dark tiles to understand why the whole castle looks white from afar."
       },
       {
         "title_ja": "生姜醤油の姫路おでん",
@@ -7242,7 +7242,7 @@ window.TRAVEL_DAYS = [
         "source_name": "姫路観光ナビ・姫路おでん",
         "source": "https://himeji-kanko.jp/gourmet/5/",
         "title_en": "Himeji oden with ginger soy sauce",
-        "en": "You eat Himeji oden with ginger soy. Choose daikon that holds broth. Taste it as is, then dip it in a little sauce and eat to tell the difference. After I’ve walked I want to order something warm. I want to keep it in mind."
+        "en": "The hallmark of Himeji oden is that you eat the ingredients with ginger soy sauce. Choose an ingredient like daikon that holds broth. First taste it as is, then dip it in a little ginger soy sauce and eat to tell the difference in flavor. After I’ve walked by the castle entrance, I want to keep it in mind for when I want to order a dish of something warm."
       }
     ],
     "theme": {
@@ -7630,7 +7630,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Ako_city_museum_of_history_in_the_Ako_castle_ruins.jpg",
     "text_ja": "ここで少し休みました。地図を見ました。次はどこ？",
-    "text_en": "I rested briefly and looked at the map.",
+    "text_en": "I rested here briefly and looked at the map. Where next?",
     "japanese_level": "N5",
     "furigana": [
       "赤穂市立歴史博物館《あこうしりつれきしはくぶつかん》",
@@ -7653,19 +7653,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "博物館の前で休んで、地図を開きました。次はどの道を歩くか、ゆっくり考えました。",
-        "en": "I rested and opened my map. I slowly considered which road to walk."
+        "en": "I rested outside the museum and opened my map. I slowly considered which road to walk next."
       },
       "N3": {
         "ja": "博物館の前の段に座って、赤穂の地図を広げた。次の場所だけ決めるつもりが、気になる道が増えてしまった。",
-        "en": "I sat and spread out the map to decide my next stop. I ended up with more streets I became curious about."
+        "en": "I sat on the steps outside the museum and spread out the map of Ako, intending only to decide my next stop. I ended up with more streets I became curious about."
       },
       "N2": {
         "ja": "赤穂の博物館の前でひと息ついた。地図を広げてみると、まっすぐ行くには遠回りになる道も、歩いてみたくなる。",
-        "en": "I took a breather. When I tried opening the map, even roads where going straight would mean a detour made me want to try walking them."
+        "en": "I took a breather outside the museum in Ako. When I tried opening the map, even roads where going straight would mean a detour made me want to try walking them."
       },
       "N1": {
         "ja": "次の行き先を決めるはずが、博物館の前で地図を眺める時間が長くなった。地図の上では何気ない曲がり角ほど、その先にどんな町並みがあるのか気にかかる。",
-        "en": "I meant to decide where to go. My time studying the map grew longer. An ordinary turn makes me wonder what kind of streets are beyond it."
+        "en": "I meant to decide my next destination. My time studying the map outside the museum grew longer. An ordinary turn on the map makes me wonder what kind of streets are beyond it."
       }
     },
     "coordinates": [
@@ -7679,7 +7679,7 @@ window.TRAVEL_DAYS = [
         "source_name": "赤穂市・赤穂市立歴史博物館",
         "source": "https://www.city.ako.lg.jp/mobile/edu/shougai/shisetsu/bunka/rekishi.html",
         "title_en": "See salt and the castle town together",
-        "en": "Ako’s museum is called the Hall of Salt and Loyal Retainers. It covers salt, the castle town, retainers and waterworks. See the exhibits then walk around the ruins. You can trace how this place was a samurai town where salt and water sustained life."
+        "en": "The Ako Municipal History Museum in the photo is called the Hall of Salt and Loyal Retainers. It covers salt production, the castle town, retainers and the old waterworks. See the exhibits on salt and the town first, then walk around the castle ruins. You can trace how this place was both a samurai town and a town where salt and water sustained life."
       },
       {
         "title_ja": "塩味饅頭の小豆あん",
@@ -7687,7 +7687,7 @@ window.TRAVEL_DAYS = [
         "source_name": "赤穂市日本遺産ガイド・塩味饅頭",
         "source": "https://www.smartguide.name/akocity.salt-sg/guide/guide_detail.cfm?voice_data_id=38",
         "title_en": "Red bean sweets with a pinch of Akō salt",
-        "en": "Ako cakes use local salt. Some wrap bean paste in a shell similar to rakugan that has a crumbly texture. Taste it to understand how the salt lingers after the sweetness."
+        "en": "Ako’s shio-mi manju are traditional sweets that use local salt in the red bean paste. Some wrap bean paste in a shell similar to rakugan that has a crumbly texture. Taste the shell on the first bite, then the filling, to easily understand how the salt lingers amid the sweetness."
       }
     ],
     "theme": {
@@ -8045,7 +8045,7 @@ window.TRAVEL_DAYS = [
     "license": "CC BY 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Hinase-ekimae_Port_Bizen_Okayama_pref_Japan06n.jpg",
     "text_ja": "船がいっぱい！ 海のそばで、あたたかいお茶を飲みました。おいしい！",
-    "text_en": "Lots of boats! I drank warm tea by the water. Delicious!",
+    "text_en": "Lots of boats! I drank warm tea by the sea. Delicious!",
     "japanese_level": "N5",
     "furigana": [
       "備前《びぜん》・日生港《ひなせこう》",
@@ -8068,19 +8068,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "港の小さな休けい所で、あたたかいお茶を飲みました。船を見ながら、友だちと少し話しました。",
-        "en": "In a little shelter I drank warm tea and talked a little while watching boats."
+        "en": "In a little shelter at the harbor I drank warm tea and talked with my friend a little while watching boats."
       },
       "N3": {
         "ja": "港の休憩所でお茶を飲みながら、並んだ船を眺めた。友だちと笑っていたら、もう少しここにいたくなった。",
-        "en": "Sipping tea I watched boats lined up at the harbor. As we were laughing I began wanting to stay a little longer."
+        "en": "Sipping tea I watched boats lined up from the shelter at the harbor. As my friend and I were laughing I began wanting to stay here a little longer."
       },
       "N2": {
         "ja": "日生の港で、海を見渡せる休憩所に入った。船を眺めながら温かいお茶を飲んでいると、次の予定を立てる気がすっかりなくなった。",
-        "en": "I entered a shelter where I could see the harbor. As I was drinking warm tea and watching boats, the urge to make plans completely disappeared."
+        "en": "At Hinase harbor I entered a shelter where I could see the sea. As I was drinking warm tea and watching boats, the urge to make plans for what’s next completely disappeared."
       },
       "N1": {
         "ja": "日生の港では、屋根の下で立ち止まるだけで海がぐっと近くなる。船の話から脱線して笑い合っているうちに、手に持ったお茶はぬるくなっていた。",
-        "en": "When I stop the sea feels much closer. As we were getting sidetracked and laughing together the tea I held had become lukewarm."
+        "en": "At Hinase harbor when I stop under the roof, the sea feels much closer. As we were getting sidetracked from our talk about boats and laughing together the tea I held in my hand had become lukewarm."
       }
     },
     "coordinates": [
@@ -8093,16 +8093,16 @@ window.TRAVEL_DAYS = [
         "ja": "日生は島の間に船が出入りする港町。五味の市は日生町漁協が営む市場で、地元の魚介が季節で入れ替わる。港の船を見たあとに市場へ寄ると、その日に人が買っていくものまで見られる。冬はカキに注目したい。",
         "source_name": "備前観光協会・五味の市",
         "source": "https://bizen-kanko.com/member/gominoichi/",
-        "title_en": "From the boats to Gomi Market",
-        "en": "Boats come and go. The cooperative runs Gomi Market where catches change seasonally. After you’ve watched boats, stop by. You can see what people buy to take home that day. I want to look out for oysters."
+        "title_en": "From the harbor market to Gomi Market",
+        "en": "Hinase is a port town where boats come and go between the islands. The Hinase fisheries cooperative runs Gomi Market, a market where local seafood changes with the seasons. After you’ve watched boats at the harbor, stop by the market. You can see what people buy to take home that day. In winter I want to look out for oysters."
       },
       {
         "title_ja": "冬の日生カキオコ",
         "ja": "カキオコはカキを入れて鉄板で焼く日生のお好み焼き。冬に港へ来たら、鉄板の前でカキが生地に入るところを見られる店を探すと楽しい。甘いものなら、五味の市の観光案内にカキフライを添えたソフトクリームも載っている。",
         "source_name": "備前観光協会・日生の食",
         "source": "https://bizen-kanko.com/course-hinasefood/",
-        "title_en": "Oyster okonomiyaki in winter",
-        "en": "For kakioko add oysters and grill the batter. When you come, it’s fun to find a place where you can see oysters go in. Fried oysters served with sweet ice cream are listed too."
+        "title_en": "Hinase oyster okonomiyaki in winter",
+        "en": "For kakioko, Hinase’s okonomiyaki, add oysters and grill on a griddle. When you come to the harbor in winter it’s fun to find a shop where you can see oysters go into the batter right in front of the griddle. Fried oysters served with sweet soft-serve ice cream are also listed in the visitor guide to Gomi Market."
       }
     ],
     "theme": {
@@ -8523,19 +8523,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "池に木が映っていました。上と下に同じ木が見えます。",
-        "en": "Trees were reflected in the pond. I can see the same trees twice."
+        "en": "Trees were reflected in the pond. I can see the same trees above and below."
       },
       "N3": {
         "ja": "池に映った木を見ていたら、向こうにお城が見えた。",
-        "en": "As I was watching trees reflected in the pond I could see the castle."
+        "en": "As I was watching trees reflected in the pond I could see the castle beyond them."
       },
       "N2": {
         "ja": "水面に映る木の先まで目をやると、木々の間からお城がのぞいていた。",
-        "en": "I directed my gaze past trees reflected in the water. The castle was peeking out between them."
+        "en": "I directed my gaze past trees reflected in the water. The castle was peeking out between the trees."
       },
       "N1": {
         "ja": "水面の木々に見入っていたせいか、顔を上げるまで、あの立派な天守が目に入らなかった。",
-        "en": "I was absorbed in watching the reflections. Until I raised my gaze that impressive keep never entered my view."
+        "en": "I was absorbed in watching the trees reflected on the water. Until I raised my head that impressive keep never entered my view."
       }
     },
     "coordinates": [
@@ -8549,15 +8549,15 @@ window.TRAVEL_DAYS = [
         "source_name": "岡山後楽園・園内のみどころ",
         "source": "https://okayama-korakuen.jp/midokoro/midokoro.html",
         "title_en": "Sawa-no-Ike Pond and Yūishinzan Hill",
-        "en": "Okayama Korakuen is a historic garden. Climb Yuishinzan after you walk by the water. From a different height you can see the pond you saw earlier. View it from slightly higher up and you can appreciate the appeal of changing perspective."
+        "en": "Okayama Korakuen is a feudal lord’s garden from the Edo period. Sawa-no-Ike Pond lies at the center of the garden. Climb Yuishinzan after you walk by the water. From a different height you can see the lawns and the pond. After you have seen the scenery at your feet, such as the stepping stones, view the whole garden from a spot slightly higher up and you can appreciate the appeal of the route through it."
       },
       {
         "title_ja": "祝いの日の岡山ばらずし",
         "ja": "岡山ばらずしは、魚介や季節の野菜をすし飯に合わせる郷土料理。「まつりずし」とも呼ばれ、祭りや祝い事、来客をもてなす日に作られてきた。海老や穴子など、店や季節ごとにどんな具が乗るかを見るところから楽しめる。",
         "source_name": "農林水産省・岡山ばらずし",
         "source": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_1_okayama.html",
-        "title_en": "Okayama's festival sushi",
-        "en": "Bara-zushi combines rice with seafood and vegetables. Also called matsuri-zushi, it has long been made to entertain guests. Look at what toppings sit on the rice to enjoy seasonal variety."
+        "title_en": "Okayama's festival-day sushi",
+        "en": "Okayama bara-zushi is a local dish that combines vinegared rice with seafood and seasonal vegetables. Also called matsuri-zushi, it has long been made for festivals, celebrations and days when people entertain guests. Look at what toppings sit on the rice, such as shrimp or conger eel, to enjoy the variety across shops and seasons."
       }
     ],
     "theme": {
@@ -8841,7 +8841,7 @@ window.TRAVEL_DAYS = [
     "license": "CC0 1.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bitchu_Kokubunji%2C_zenkei.jpg",
     "text_ja": "空が青い！ 田んぼの道をゆっくり歩きました。あそこにおてらがあります。",
-    "text_en": "The sky is blue! I walked slowly through rice fields. There is a temple ahead.",
+    "text_en": "The sky is blue! I walked slowly along a path through rice fields. There is a temple ahead.",
     "japanese_level": "N5",
     "furigana": [
       "吉備路《きびじ》・備中国分寺《びっちゅうこくぶんじ》",
@@ -8864,19 +8864,19 @@ window.TRAVEL_DAYS = [
     "readings": {
       "N4": {
         "ja": "田んぼの道を歩いていると、向こうにお寺の塔が見えました。空が青くて、もう少し歩きたくなりました。",
-        "en": "As I was walking I could see the pagoda. The sky was blue and I began wanting to walk a little longer."
+        "en": "As I was walking along the path through the rice fields I could see the temple pagoda in the distance. The sky was blue and I began wanting to walk a little longer."
       },
       "N3": {
         "ja": "五重塔を目印に、田んぼの間の道をのんびり歩いた。急がなくていい日は、道そのものが楽しい。",
-        "en": "I walked leisurely through the fields. It was fine not to hurry. That was the fun part."
+        "en": "Using the five-story pagoda as a landmark I walked leisurely along the path between the rice fields. On days when it’s fine not to hurry, that path itself is fun."
       },
       "N2": {
         "ja": "田んぼの間を抜けるにつれて、五重塔の屋根が一段ずつはっきり見えてきた。今日は着く時間を気にせず、この道を最後まで歩きたい。",
-        "en": "As I passed through the fields the tiers began to appear clearly. Without setting an arrival time for getting there, I wanted to walk this path."
+        "en": "As I passed between the rice fields the roof tiers of the five-story pagoda began to appear clearly one by one. Today, without worrying about what time I arrive, I want to walk this path to the end."
       },
       "N1": {
         "ja": "広々とした田んぼの先に、小さく五重塔が浮かんでいた。近づくごとに形が変わるのを眺めているうちに、いつもよりずいぶん歩幅が小さくなっていた。",
-        "en": "The fields had a wide open view. The pagoda was floating like a tiny shape beyond them. As I approached I was watching its shape change. My steps had become much smaller."
+        "en": "The fields had a wide open view. The pagoda was floating like a tiny shape beyond them. With each step as I approached I was watching its shape change. My steps had become much smaller than usual."
       }
     },
     "coordinates": [
@@ -8890,15 +8890,15 @@ window.TRAVEL_DAYS = [
         "source_name": "岡山県観光連盟・吉備路自転車道",
         "source": "https://www.okayama-kanko.jp/hareiro-cycling/route/route07.html",
         "title_en": "View the pagoda from the rice fields",
-        "en": "The pagoda stands about 34 meters tall. Before you enter you can see it. View it from far away, then advance. I want to compare how it looks. The cycle route leads to other sites."
+        "en": "The five-story pagoda at Bitchu Kokubunji is about 34 meters tall. In Kibiji the tower stands beyond the rice fields, so you can see its outline before you enter the temple grounds. View it from a spot far away as in the photo. Each time I advance along the road I want to compare how the distance between the tower and the fields looks. The prefectural cycle route leads to Tsukuriyama burial mound and Kibitsu Shrine too."
       },
       {
         "title_ja": "総社のパンを一つ",
         "ja": "総社では「パンわーるど総社」として地元のパン屋を紹介している。備中国分寺の近くなら、サンロード吉備路にもベーカリーがある。大きな食事を急いで探す前に、歩く途中で好きなパンを一つ選ぶのもこの辺りらしい寄り道。",
         "source_name": "岡山観光WEB・総社のパン屋",
         "source": "https://www.okayama-kanko.jp/okatabi/1183/page",
-        "title_en": "A bread stop in Sōja",
-        "en": "Under the name Pan World Soja, the city is introducing local bakeries. There is one at Sun Road Kibiji. Before you hurry to find a big meal, choosing a favorite bread while walking is typical of this area."
+        "title_en": "One piece of bread in Soja",
+        "en": "Under the name Pan World Soja, Soja is introducing local bakeries. Near Bitchu Kokubunji there is a bakery at Sun Road Kibiji. Before you hurry to find a big meal, choosing one favorite bread while walking is a detour typical of this area."
       }
     ],
     "theme": {

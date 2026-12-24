@@ -21,23 +21,23 @@
   "tag": "#庭さんぽ",
   "japanese_level": "N5",
   "text_ja": "池のそばにすわりました。ノートに池と木の絵をかきました。ここはしずかでした。",
-  "text_en": "I sat by the pond and drew the pond and trees in my notebook. It was quiet here.",
+  "text_en": "I sat by the pond and drew a picture of the pond and trees in my notebook. It was quiet here.",
   "readings": {
     "N4": {
       "ja": "慶沢園の池のそばで休みました。屋根の下から見ると、池の向こうに木がよく見えました。ノートを開いて、少し絵をかきました。",
-      "en": "I rested beside the pond at Keitakuen. Looking from under the roof I could see the trees across the pond clearly. I opened my notebook and drew a little."
+      "en": "I rested beside the pond at Keitakuen. Looking from under the roof I could see the trees across the pond clearly. I opened my notebook and drew a little sketch."
     },
     "N3": {
       "ja": "慶沢園の休憩所で、池を眺めながら絵を描いた。どの木から始めようか迷ったので、先に池のふちを一本の線で描いてみた。",
-      "en": "Gazing at the pond at Keitakuen I drew a sketch. I hesitated over which tree to start with, so I tried drawing the bank in one line first."
+      "en": "Gazing at the pond from the rest area at Keitakuen I drew a sketch. I hesitated over which tree to start with, so I tried drawing the bank of the pond in one line first."
     },
     "N2": {
       "ja": "休憩所の窓枠で区切られた景色を眺めていたら、池の向こうの木を描きたくなった。膝の上でノートを開き、まずいちばん低く伸びた枝を鉛筆でなぞった。",
-      "en": "As I was watching the view framed by the window I began wanting to draw the trees across the pond. I opened my notebook on my lap and first traced the branch that extended lowest of all in pencil."
+      "en": "As I was watching the view framed by the window frame of the rest area I began wanting to draw the trees across the pond. I opened my notebook on my lap and first traced the branch that extended lowest of all in pencil."
     },
     "N1": {
       "ja": "慶沢園の四阿に腰を下ろすと、暗い柱の間から池と松が見えた。枝を一本ずつ写しているうちに、窓から眺めるだけでは気づかなかった、幹から水面へ向かう枝の曲がり方が見えてきた。",
-      "en": "I sat down in the pavilion and could see the pond and pines between dark pillars. As I was sketching each branch I began to see how it bent toward the water, something I hadn’t noticed just looking through the window."
+      "en": "I sat down in the pavilion at Keitakuen and could see the pond and pines between dark pillars. As I was sketching each branch I began to see how each branch bent from the trunk toward the water, something I hadn’t noticed just looking through the window."
     }
   },
   "guide": [
@@ -45,7 +45,7 @@
       "title_ja": "四阿の横から池を眺める",
       "ja": "慶沢園では池のまわりを歩きながら、松や石を違う角度から眺められる。窓のある四阿で休んだら、横の飛び石にも目を向けてみよう。小島へ続く沢渡に、臼に似た形の石が使われている。写真の背景は2013年に撮影された。",
       "title_en": "Gaze at the pond from beside the pavilion",
-      "en": "Walking around the pond you can view pines and rocks from different angles. After resting in the pavilion that has windows, try turning your gaze to the stepping stones. Stones resembling mortars are used on the crossing leading to the island. The background was photographed in 2013.",
+      "en": "Walking around the pond at Keitakuen you can view pines and rocks from different angles. After resting in the pavilion that has windows, try turning your gaze to the stepping stones beside it. Stones resembling mortars in shape are used on the crossing leading to the island. The background of the photo was photographed in 2013.",
       "source": "https://www.keitakuen-garden.jp/main-spot",
       "source_name": "慶沢園公式サイト"
     },
@@ -53,7 +53,7 @@
       "title_ja": "天王寺で釣鐘まんじゅう",
       "ja": "釣鐘まんじゅうは四天王寺の大きな鐘にちなんだお菓子。カステラ生地の中に、なめらかなこしあんが入っている。庭園を出たら、天王寺公園のてんしばにある産直市場でも探せる。",
       "title_en": "A bell-shaped sweet in Tennoji",
-      "en": "Bell cakes are named after Shitennoji’s large bell. Smooth bean paste is enclosed in sponge cake. After you leave the garden you can look for them at the farmers’ market located in Tenshiba.",
+      "en": "Bell cakes are sweets that are named after Shitennoji’s large bell. Smooth bean paste is enclosed in sponge cake. After you leave the garden you can look for them at the farmers’ market located in Tenshiba in Tennoji Park.",
       "source": "https://tsuriganeya.jp/company/",
       "source_name": "総本家釣鐘屋"
     }

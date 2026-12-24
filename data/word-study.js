@@ -371,192 +371,201 @@ window.wordStudy = {
   },
   "texts": {
     "2026-12-23N5": "I [1 went] to Nakanoshima. I [3 took] a photo of a [2 red] building. The [4 blue] sky [5 was beautiful] too.",
-    "2026-12-23N4": "In front of Osaka City Central Public Hall I [1 turned] my phone sideways. I [3 was glad] both roofs [2 fit] in the shot.",
+    "2026-12-23N4": "In front of Osaka City Central Public Hall I [1 turned] my phone sideways. I [3 was glad] both the right and left roofs [2 fit] in the shot.",
     "2026-12-23N3": "I [1 took] a photo of the hall in Nakanoshima. I [4 moved] my phone [3 a little] right so the red and white arch would [2 come] to the center.",
-    "2026-12-23N2": "I thought I had [1 centered] the arch, but the sky looked [2 wider] only above the left roof. My phone [5 was] [3 slightly] [4 tilted].",
-    "2026-12-23N1": "The two sides [2 match] so [1 neatly] that even [3 just] a [4 tiny] tilt [5 bothers me]. Outside the hall I repeatedly [6 compared] the gaps above the two roofs.",
+    "2026-12-23N2": "I thought I had [1 aligned] the arch of Osaka City Central Public Hall with the center of my screen, but the sky looked [2 wider] only above the left roof. My phone [5 was] [3 slightly] [4 tilted].",
+    "2026-12-23N1": "The two sides of the building [2 match] so [1 neatly] that even [3 just] a [4 tiny] tilt [5 bothers me]. Outside the hall I repeatedly [6 compared] the gaps between the left and right roofs and the top edge of the screen.",
     "2026-12-23title0": "[1 Red] brick and [2 white] stone",
-    "2026-12-23guide0": "[1 Trace] the front arch and you can [3 see] [2 white] lines among the red. [7 This] design, which [6 combines] [4 red] brick and [5 white] granite, [8 takes] its name from architect Tatsuno Kingo and [9 is called] the Tatsuno style.",
-    "2026-12-23guide1": "[4 There is] omurice at the hall restaurant with beef [1 simmered] in demi-glace [3 poured over] a [2 soft] omelet. Next time I [7 want to eat] it by [6 scooping up] egg and sauce together while [5 looking] outside.",
+    "2026-12-23guide0": "[1 Trace] the semicircular arch at the front with your eyes and you can [3 see] several [2 white] lines among the red. [7 This] design, which [6 combines] [4 red] brick and [5 white] granite, [8 takes] its name from architect Tatsuno Kingo and [9 is called] the Tatsuno style.",
+    "2026-12-23guide1": "[4 There is] omurice at the hall restaurant with beef [1 simmered] in demi-glace [3 poured over] a [2 soft] omelet. Next time I [7 want to eat] it by [6 scooping up] egg and sauce together while [5 looking] outside the window.",
     "2026-12-22caption": "What [1 is] above the gate?",
     "2026-12-22N5": "I [1 went] to Osaka Tenmangu. [3 There was] a [2 big] gate. I [4 looked] up. [5 Wow], what a [6 thick] rope!",
     "2026-12-22N4": "While [1 walking] to the gate at Osaka Tenmangu I [2 looked] up. The rope [4 was thicker] than my arm by [3 far].",
-    "2026-12-22N3": "I [1 passed] the pink flags and [2 looked up at] the gate at Osaka Tenmangu. [5 How] [6 do] they [7 make] a sacred rope [3 that] [4 thick]?",
+    "2026-12-22N3": "I [1 passed] beside the pink flags and [2 looked up at] the gate at Osaka Tenmangu. [5 How] [6 do] they [7 make] a sacred rope [3 that] [4 thick]?",
     "2026-12-22N2": "[2 As] I [1 approached] the gate at Osaka Tenmangu, the [3 thickness] of the rope [4 captured my attention]. How many people [6 are needed] to [5 lift] it?",
-    "2026-12-22N1": "From afar the roof curve [1 caught] my eye. When I [2 came] to the gate I [8 began to wonder] [3 how] they [4 managed to] [7 hoist] the rope to [5 that] [6 height]. [9 Without thinking] my steps [11 became] [10 slower].",
-    "2026-12-22guide0": "At the main gate [1 located] south of Osaka Tenmangu, [2 go] under the rope and [5 try] [4 looking] up [3 once more]. [8 There is] a [7 round] dial on the ceiling [6 showing] directions with the zodiac animals. Where is yours?",
-    "2026-12-22guide1": "[2 Just] after you [1 enter] the shopping street southbound from Minamimorimachi Station, Nakamuraya [3 is] on the right. Its croquettes are [4 slightly] [5 sweet] and [6 hot and fluffy] when freshly fried. On my way back I’ll [7 buy] one and [8 first] [11 want to try] [10 eating] it [9 without adding] sauce.",
+    "2026-12-22N1": "From afar the roof curve [1 caught] my eye. When I [2 came] to the gate at Osaka Tenmangu I [8 began to wonder] [3 how] they [4 managed to] [7 hoist] the rope to [5 that] [6 height]. [9 Without thinking] my steps [11 became] [10 slower].",
+    "2026-12-22guide0": "At the main gate [1 located] south of Osaka Tenmangu, [2 go] under the rope and [5 try] [4 looking] up [3 once more]. [8 There is] a [7 round] dial on the ceiling [6 showing] directions with the zodiac animals. Where is your zodiac animal?",
+    "2026-12-22guide1": "[2 Just] after you [1 enter] Tenjinbashisuji Shopping Street southbound from Minamimorimachi Station, Nakamuraya [3 is] on the right. Its croquettes are [4 slightly] [5 sweet] and [6 hot and fluffy] when freshly fried. On my way back I’ll [7 buy] one and [8 first] [11 want to try] [10 eating] it [9 without adding] sauce.",
     "2026-12-21caption": "Beyond the [1 red] curtain",
     "2026-12-21N5": "I [1 went] to Tenma Market. I [4 lifted] the shop’s [2 red] cloth [3 a little]. I [6 smelled] the [5 lovely] aroma of oden.",
-    "2026-12-21N4": "Near Tenma Market I [2 found] a shop with a [1 red] curtain. When I [4 lifted] it [3 a little], I [6 smelled] the [5 lovely] aroma of broth.",
+    "2026-12-21N4": "Near Tenma Market I [2 found] a shop with a [1 red] curtain. When I [4 lifted] the curtain [3 a little], I [6 smelled] the [5 lovely] aroma of broth.",
     "2026-12-21N3": "As I [2 was] [1 walking] behind Tenma Market I saw Kanto-daki [5 was] [4 written] on a [3 red] curtain. When I [7 lifted] the hem [6 slightly], I [10 smelled] the [9 pleasant] aroma of broth between people [8 standing] at the counter.",
-    "2026-12-21N2": "Near Tenma Market a [1 bright red] oden stall curtain [2 caught my eye]. To [3 avoid becoming] a nuisance I [4 gently] [5 lifted] a corner. The light and the scent of broth [6 reached] me.",
-    "2026-12-21N1": "Behind Tenma Market I [3 could see] the shoes of people [2 lined up] at the counter under a [1 red] curtain. I [4 gently] [5 lifted] the edge and [6 smelled] broth. I [7 suddenly] [9 began to] [8 feel hungry]. If I [10 can get in], I [11 want to order] a piece of daikon.",
+    "2026-12-21N2": "Near Tenma Market a [1 bright red] oden stall curtain [2 caught my eye]. To [3 avoid becoming] a nuisance to the customers already there, I [4 gently] [5 lifted] a corner. The light from the counter together with the scent of broth [6 reached] me.",
+    "2026-12-21N1": "Behind Tenma Market I [3 could see] the shoes of people [2 lined up] at the counter under a [1 red] curtain. I [4 gently] [5 lifted] the edge and [6 smelled] the aroma of broth. I [7 suddenly] [9 began to] [8 feel hungry]. If I [10 can get in], I [11 want to order] a piece of daikon.",
     "2026-12-21title0": "Lanterns [1 stretching in rows] north of the market",
-    "2026-12-21guide0": "On Ura-Tenma Lantern Street, [1 located] north of the market, lanterns the shopkeepers [2 installed] one by one [3 line] the alley overhead. [4 Look all the way down] from the entrance and you [6 can see] rows of red, white and yellow lanterns [5 overlapping].",
-    "2026-12-21guide1": "In Osaka people [1 say] Kanto-daki for oden. At Gonbei in Ikedacho they [3 simmer] [2 large] pieces of daikon, fried tofu and beef tendon in broth and [4 serve] them. You [6 eat] [5 standing] at the counter. They [8 count] the skewers you [7 ate] from to calculate the bill.",
+    "2026-12-21guide0": "On Ura-Tenma Lantern Street, [1 located] north of Tenma Market, lanterns the shopkeepers [2 installed] one by one [3 line] the alley overhead. [4 Look down] the street toward the far end from the entrance and you [6 can see] rows of red, white and yellow lanterns [5 overlapping].",
+    "2026-12-21guide1": "In Osaka people [1 say] Kanto-daki for oden. At Gonbei in Ikedacho they [3 simmer] [2 large] pieces of daikon, fried tofu and beef tendon in broth and [4 serve] them. You [6 eat] [5 standing] at the counter. They [8 count] the number of skewers you [7 ate] from to calculate the bill.",
     "2026-12-20caption": "[1 Little] birds on the beach",
-    "2026-12-20N5": "I [1 walked] by the river. [3 There were] [2 small] birds on the sand. [4 Watching] them, I [6 walked] [5 slowly].",
-    "2026-12-20N4": "As I [2 was] [1 walking] on Sakuranomiya Beach [4 there were] many [3 small] birds near the water. So they [5 wouldn’t flee], I [8 walked] [6 a little] [7 away] from them.",
-    "2026-12-20N3": "As I [2 was] [1 walking] on Sakuranomiya Beach, [3 little] birds [5 had] [4 gathered] at the water’s edge. To [6 avoid passing] close by, I [9 walked] [8 slowly] toward the [7 dry] sand.",
+    "2026-12-20N5": "I [1 walked] by the river. [3 There were] [2 small] birds on the sand. [4 Watching] the birds, I [6 walked] [5 slowly].",
+    "2026-12-20N4": "As I [2 was] [1 walking] on Sakuranomiya Beach [4 there were] many [3 small] birds near the water. So the birds [5 wouldn’t flee], I [8 walked] [6 a little] [7 away] from them.",
+    "2026-12-20N3": "As I [2 was] [1 walking] on Sakuranomiya Beach, [3 little] birds [5 had] [4 gathered] at the water’s edge. To [6 avoid passing] close to the birds, I [9 walked] [8 slowly] toward the [7 dry] sand.",
     "2026-12-20N2": "At Sakuranomiya Beach birds [3 had] [2 gathered] where the waves had just [1 receded]. To [4 avoid chasing them away] I [5 slowed] my pace as I [6 walked]. I [8 could see] even distant mountains with clouds [7 hanging over] them.",
-    "2026-12-20N1": "As I [2 was] [1 walking] on Sakuranomiya Beach, [5 little] birds [8 had] [7 gathered] [6 here and there] on the [3 dark] [4 damp] sand. To [9 avoid startling] them I [12 circled around] [11 a little] toward the [10 dry] side and [14 slowed] my pace on [13 that] course. As I [16 was] [15 walking] with a sideways glance at the water, I [19 could see] clouds [18 were] [17 hanging] over Mount Ikoma beyond the buildings.",
+    "2026-12-20N1": "As I [2 was] [1 walking] on Sakuranomiya Beach, [5 little] birds [8 had] [7 gathered] [6 here and there] on the [4 damp] sand of a [3 dark] color. To [9 avoid startling] them I [12 circled around] [11 a little] toward the [10 dry] side and [14 slowed] my pace on [13 that] course. As I [16 was] [15 walking] with a sideways glance at the water’s edge, I [19 could see] clouds [18 were] [17 hanging] over Mount Ikoma beyond the buildings.",
     "2026-12-20title0": "A beach [2 built] on a [1 former] timber yard",
-    "2026-12-20guide0": "Sakuranomiya Beach [1 lies] on the east bank of the Okawa. Workers [5 brought] sand from the Yodo River and [6 built] it where timber [4 was] [3 stored] [2 once]. It [8 extends] about 140 meters [7 along] the bank. [9 Look] from the promenade and you can easily [13 distinguish] [10 pale] sand from sand that has [12 turned] [11 dark] with water.",
-    "2026-12-20guide1": "At Fukuya in Miyakojima [3 there is] a Buson Monaka [2 named after] the poet Yosa Buson, [1 born] in nearby Kema. Bean paste and [6 soft] mochi [8 are] [7 tucked inside] a [5 thin] wafer [4 shaped] like a turnip.",
+    "2026-12-20guide0": "Sakuranomiya Beach [1 lies] on the east bank of the Okawa. Workers [5 brought] sand from the Yodo River and [6 built] it where timber [4 was] [3 stored] [2 once]. It [8 extends] about 140 meters [7 along] the bank. [9 Look] from the promenade and you can easily [13 distinguish] the boundary between [10 pale] sand and sand that has [12 turned] [11 dark] with water.",
+    "2026-12-20guide1": "At Fukuya, a traditional sweets shop in Miyakojima [3 there is] a Buson Monaka [2 named after] the poet Yosa Buson, [1 born] in nearby Kema. Bean paste and [6 soft] mochi [8 are] [7 tucked inside] a [5 thin] wafer [4 shaped] like a turnip.",
     "2026-12-19caption": "Lights [1 reflected] in the river",
     "2026-12-19N5": "I [1 walked] by the river at night. My hands were [2 very] [3 cold]. The bridge lights [4 were visible] on the water. They [5 were beautiful].",
-    "2026-12-19N4": "At Hachikenyahama my hands [2 grew] [1 cold], so I [3 brought] both hands [4 up] to my mouth. The bridge lights [6 were] [5 reflected] in the water. I [8 stopped] [7 briefly] to [9 look].",
-    "2026-12-19N3": "At Hachikenyahama I [2 blew] on my [1 chilled] hands and [4 gazed at] the bridge lights [3 reflected] in the river. Each time the water [5 moved], the [6 yellow] lights [8 were] [7 swaying] too.",
-    "2026-12-19N2": "My hands [3 were] [1 chilled] [2 through] so I [4 drew] them to my mouth and [5 blew] on them. I [11 was] [10 watching] the light [6 stretch] from under the bridge and [9 quiver] [8 slightly] [7 in time with] the waves when I [15 began] [14 wanting to stay] here [13 a little] [12 longer].",
-    "2026-12-19N1": "My fingertips [1 grew cold]. With both hands [2 drawn] to my mouth I [3 stopped] before the railing at Hachikenyahama. The bridge lights [5 stretched] into [4 thin] lines and [6 broke off]. As I [9 was] [8 watching] [7 that] repeat, I [13 began to] [12 feel] it would be [11 fine] to [10 delay] my trip home by one train.",
-    "2026-12-19guide0": "A stone lantern [1 restored] from old plans [2 stands] on the Hachikenyahama promenade. Local merchants [4 provided] light for people [3 boarding and leaving] boats at night. While [5 walking] there I [7 want to try] [6 finding] it.",
+    "2026-12-19N4": "At Hachikenyahama my hands [2 grew] [1 cold], so I [3 brought] both hands [4 up] near my mouth. The bridge lights [6 were] [5 reflected] in the water. I [8 stopped] [7 briefly] to [9 look].",
+    "2026-12-19N3": "At Hachikenyahama I [2 blew] warm breath on my [1 chilled] hands and [4 gazed at] the bridge lights [3 reflected] in the river. Each time the water [5 moved], the [6 yellow] lights [8 were] [7 swaying] too.",
+    "2026-12-19N2": "My hands [3 were] [1 chilled] [2 through] so I [4 drew] them to my mouth and [5 blew] my breath on them. I [11 was] [10 watching] the light [6 stretch] from under the bridge and [9 quiver] [8 slightly] [7 in time with] the waves when I [15 began] [14 wanting to stay] here [13 a little] [12 longer].",
+    "2026-12-19N1": "My fingertips [1 grew cold]. With both hands [2 drawn] to my mouth I [3 stopped] before the railing at Hachikenyahama. The bridge lights [5 stretched] across the water into [4 thin] lines and [6 broke off]. As I [9 was] [8 watching] [7 that] repeat, I [13 began to] [12 feel] it would be [11 fine] to [10 delay] my trip home by one train.",
+    "2026-12-19guide0": "A stone lantern [1 restored] from old plans [2 stands] on the Hachikenyahama promenade. Local merchants [4 provided] light for people [3 boarding and leaving] boats at night. While [5 walking] along the promenade I [7 want to try] [6 finding] it.",
     "2026-12-19title1": "Kelp [1 coated with] tuna",
-    "2026-12-19guide1": "Nagata-ya Kombu [1 is] opposite Temmabashi Station. For Kuroshio they [3 simmer] [2 thick] southern Hokkaido kelp over direct heat and [5 coat] it with flakes made [4 using] dried Kagoshima tuna. You [10 can eat] it by [7 putting] it on [6 warm] rice or [8 making] ochazuke [9 with it].",
+    "2026-12-19guide1": "Nagata-ya Kombu [1 is] opposite Temmabashi Station. For a product called Kuroshio they [3 simmer] [2 thick] southern Hokkaido kelp over direct heat and [5 coat] it with flakes made [4 using] dried Kagoshima tuna. You [10 can eat] it by [7 putting] it on [6 warm] rice or [8 making] ochazuke [9 with it].",
     "2026-12-18caption": "[1 Which] kimchi [2 shall I choose]?",
     "2026-12-18N5": "I [1 went] to a kimchi shop in Ikuno. [3 There was] [2 lots of] kimchi. I [4 opened] my wallet. Which [5 should I buy]?",
-    "2026-12-18N4": "[1 Various] kinds of kimchi [3 were] [2 lined up] in Ikuno. After I [4 opened] my wallet I [6 hesitated] over which to [5 buy].",
-    "2026-12-18N3": "I [1 opened] my purse on Miyuki Street. Many kinds of [2 red] kimchi [4 were] [3 lined up]. As I [5 compared] trays I [8 became] [7 unsure] which to [6 choose].",
-    "2026-12-18N2": "I [1 opened] my purse on Miyuki Street. I [6 had] [5 thought] I would [4 decide] [3 quickly] what to [2 buy], but diced kimchi [8 was] [7 lined up] beside leafy kimchi. [9 Without thinking] I [11 ended up] [10 staring].",
-    "2026-12-18N1": "With my purse [1 open] I [2 traced] the silver trays with my eyes. Should I [3 choose] leafy kimchi or [5 go for] cubes that seemed to [4 have] a crunch? Watching the vendor [6 skillfully] [7 plate] portions, I [10 was] [8 still] [9 unable to choose] my first item.",
+    "2026-12-18N4": "[1 Various] kinds of kimchi [3 were] [2 lined up] at a shop in Ikuno. After I [4 opened] my wallet I [6 hesitated] over which to [5 buy].",
+    "2026-12-18N3": "I [1 opened] my purse at a kimchi shop on Miyuki Street. Many kinds of [2 red] kimchi [4 were] [3 lined up]. As I [5 compared] trays I [8 became] [7 unsure] which to [6 choose].",
+    "2026-12-18N2": "I [1 opened] my purse outside a shop on Miyuki Street. I [6 had] [5 thought] I would [4 decide] [3 quickly] what to [2 buy], but leafy kimchi and diced kimchi [8 were] [7 lined up] side by side. [9 Without thinking] I [11 ended up] [10 staring].",
+    "2026-12-18N1": "At a kimchi shop on Miyuki Street, with my purse [1 open] I [2 traced] the silver trays from one end with my eyes. Should I [3 choose] leafy kimchi or [5 go for] cubes that seemed to [4 have] a crunch? Glancing sideways at the vendor [6 skillfully] [7 plate] portions, I [10 was] [8 still] [9 unable to choose] my first item.",
     "2026-12-18title0": "[1 Look at] old market photos",
-    "2026-12-18guide0": "[1 Go] 50 meters north along Ichijo Street from Miyuki Street. [2 There is] the Osaka Koreatown History Museum. You [6 can see] photos from the 1960s and how the market that [3 was] in the alleys [5 gradually] [4 spread] to the main street.",
-    "2026-12-18guide1": "At Kitada in Momodani [3 there is] kimchi made [2 using] yam, [1 not] just cabbage. It [5 has] a [4 crisp] bite and a sticky texture that the spicy seasoning [6 complements].",
+    "2026-12-18guide0": "[1 Go] about 50 meters north along Ichijo Street from Miyuki Street. [2 There is] the Osaka Koreatown History Museum. In the permanent exhibition you [6 can see] photos of the Korean market from the 1960s and how the market that [3 was] in the alleys [5 gradually] [4 spread] to the main street.",
+    "2026-12-18guide1": "At Kitada Store in Momodani [3 there is] kimchi made [2 using] yam, [1 not] just cabbage. It [5 has] a [4 crisp] bite and the yam’s sticky texture that the heat of the yangnyeom seasoning [6 complements].",
     "2026-12-17caption": "Characters [2 are] [1 written] on stone",
     "2026-12-17N5": "I [1 went] to Shitennoji. [3 There were] characters on a [2 large] stone. I [4 adjusted] my glasses and [6 read] [5 slowly].",
-    "2026-12-17N4": "[4 There was] a [3 large] stone at Shitennoji’s entrance with characters that [2 were] [1 written] on it. I [5 adjusted] my glasses and [6 read]. I [8 could see] Shitennoji at the [7 very] bottom.",
-    "2026-12-17N3": "Before [1 passing under] the stone gate I [3 became curious about] the pillar [2 standing] on the right. I [4 adjusted] my glasses and [8 went on] [7 picking out] characters I [6 already] [5 knew].",
-    "2026-12-17N2": "At Shitennoji’s west gate I [3 began] [2 wanting to read] the characters [1 carved] on the pillar and [4 stopped]. I [5 put my glasses back on] and [7 kept] [6 following] the text from the top. Finally a temple name that [8 seemed familiar] [10 came] [9 into view].",
-    "2026-12-17N1": "Before the stone gate I [1 pushed up] my glasses and [3 traced] the characters [2 carved] beside the path. At first I [6 was] just [5 picking out] characters I [4 could read]. When I [7 reached] Shitennoji at the end, I [12 could read] [11 easily] the name I [10 had learned] while [9 looking at] the map on my way [8 here].",
-    "2026-12-17title0": "[1 Look up at] the west stone gate",
-    "2026-12-17guide0": "The gate [1 standing] at Shitennoji’s west entrance dates to 1294. [4 Some] beams [2 joining] the stone pillars have wooden cores [3 wrapped] in copper. [7 Look] from [5 a little] [6 farther away] and you [11 can see] the plaque [8 hanging] in the middle and the vermilion gate [10 standing] behind [9 it].",
-    "2026-12-17guide1": "The Tennoji turnip [2 is said] to originate in [1 this] area. [4 Slice] it [3 thinly] and [6 pickle] it with [5 chopped] leaves in salt. You [9 can enjoy] [7 white] root and [8 green] leaves together. After [10 walking] the temple approach I [12 want to try] [11 finding] some at a pickle shop.",
-    "2026-12-16N5": "I [1 sat] by the pond and [2 drew] the pond and trees in my notebook. It [3 was quiet] here.",
-    "2026-12-16N4": "I [1 rested] beside the pond at Keitakuen. [2 Looking] from under the roof I [4 could see] the trees across the pond [3 clearly]. I [5 opened] my notebook and [7 drew] [6 a little].",
-    "2026-12-16N3": "[1 Gazing at] the pond at Keitakuen I [2 drew] a sketch. I [5 hesitated] over [3 which] tree to [4 start] with, so I [7 tried] [6 drawing] the bank in one line first.",
-    "2026-12-16N2": "As I [3 was] [2 watching] the view [1 framed] by the window I [5 began] [4 wanting to draw] the trees across the pond. I [6 opened] my notebook on my lap and [7 first] [11 traced] the branch that [10 extended] [9 lowest] [8 of all] in pencil.",
-    "2026-12-16N1": "I [1 sat down] in the pavilion and [3 could see] the pond and pines between [2 dark] pillars. As I [5 was] [4 sketching] each branch I [11 began to] [10 see] how it [9 bent] [8 toward] the water, something I [7 hadn’t noticed] just [6 looking] through the window.",
+    "2026-12-17N4": "[4 There was] a [3 large] stone at Shitennoji’s entrance with characters that [2 were] [1 written] on it. I [5 adjusted] my glasses and [6 read]. I [8 could see] the characters for Shitennoji at the [7 very] bottom.",
+    "2026-12-17N3": "Before [1 passing under] the stone gate I [3 became curious about] the pillar [2 standing] on the right. I [4 adjusted] my glasses and [8 went on] [7 picking out] the characters I [6 already] [5 knew], one by one.",
+    "2026-12-17N2": "At Shitennoji’s west gate I [3 began] [2 wanting to read] the characters [1 carved] on the pillar and [4 stopped]. I [5 put my glasses back on] and [7 kept] [6 following] the text in order from the top. Finally a temple name that [8 seemed familiar] [10 came] [9 into view].",
+    "2026-12-17N1": "Before the stone gate I [1 pushed up] my glasses and [3 traced] the characters [2 carved] on the pillar beside the path. At first I [6 was] just [5 picking out] characters I [4 could read]. When I [7 reached] Shitennoji at the end, I [12 could read] [11 easily] the name I [10 had learned] while [9 looking at] the map on my way [8 here].",
+    "2026-12-17title0": "[1 Look up at] the stone torii at the west gate",
+    "2026-12-17guide0": "The gate [1 standing] at Shitennoji’s west entrance dates to 1294. [4 Some] beams [2 joining] the stone pillars have wooden cores [3 wrapped] in copper. [7 Look] from [5 a little] [6 farther away] and you [11 can see] the plaque [8 hanging] in the middle of the beam and the vermilion Gokuraku Gate [10 standing] behind [9 it] together.",
+    "2026-12-17guide1": "The Tennoji turnip, a traditional vegetable of Naniwa, [2 is said] to originate in [1 this] area. [4 Slice] the root [3 thinly] and [6 pickle] it with [5 chopped] leaves in salt. You [9 can enjoy] the textures of [7 white] turnip and [8 green] leaves together in one bite. After [10 walking] the approach to Shitennoji I [12 want to try] [11 finding] local turnips at a pickle shop.",
+    "2026-12-16N5": "I [1 sat] by the pond and [2 drew] a picture of the pond and trees in my notebook. It [3 was quiet] here.",
+    "2026-12-16N4": "I [1 rested] beside the pond at Keitakuen. [2 Looking] from under the roof I [4 could see] the trees across the pond [3 clearly]. I [5 opened] my notebook and [7 drew] [6 a little] sketch.",
+    "2026-12-16N3": "[1 Gazing at] the pond from the rest area at Keitakuen I [2 drew] a sketch. I [5 hesitated] over [3 which] tree to [4 start] with, so I [7 tried] [6 drawing] the bank of the pond in one line first.",
+    "2026-12-16N2": "As I [3 was] [2 watching] the view [1 framed] by the window frame of the rest area I [5 began] [4 wanting to draw] the trees across the pond. I [6 opened] my notebook on my lap and [7 first] [11 traced] the branch that [10 extended] [9 lowest] [8 of all] in pencil.",
+    "2026-12-16N1": "I [1 sat down] in the pavilion at Keitakuen and [3 could see] the pond and pines between [2 dark] pillars. As I [5 was] [4 sketching] each branch I [11 began to] [10 see] how each branch [9 bent] from the trunk [8 toward] the water, something I [7 hadn’t noticed] just [6 looking] through the window.",
     "2026-12-16title0": "[1 Gaze at] the pond from beside the pavilion",
-    "2026-12-16guide0": "[1 Walking] around the pond you [3 can view] pines and rocks from [2 different] angles. After [5 resting] in the pavilion that [4 has] windows, [7 try] [6 turning] your gaze to the stepping stones. Stones [9 resembling] mortars [11 are] [10 used] on the crossing [8 leading] to the island. The background [12 was photographed] in 2013.",
-    "2026-12-16guide1": "Bell cakes [2 are named after] Shitennoji’s [1 large] bell. [3 Smooth] bean paste [5 is] [4 enclosed] in sponge cake. After you [6 leave] the garden you [8 can look for] them at the farmers’ market [7 located] in Tenshiba.",
+    "2026-12-16guide0": "[1 Walking] around the pond at Keitakuen you [3 can view] pines and rocks from [2 different] angles. After [5 resting] in the pavilion that [4 has] windows, [7 try] [6 turning] your gaze to the stepping stones beside it. Stones [9 resembling] mortars in shape [11 are] [10 used] on the crossing [8 leading] to the island. The background of the photo [12 was photographed] in 2013.",
+    "2026-12-16guide1": "Bell cakes are sweets that [2 are named after] Shitennoji’s [1 large] bell. [3 Smooth] bean paste [5 is] [4 enclosed] in sponge cake. After you [6 leave] the garden you [8 can look for] them at the farmers’ market [7 located] in Tenshiba in Tennoji Park.",
     "2026-12-15caption": "[2 Looking up at] a [1 blue] sign",
     "2026-12-15N5": "I [1 looked] up in Janjan Yokocho. [3 There was] a picture on a [2 blue] sign. It was [4 interesting] so I [6 stopped] [5 briefly].",
-    "2026-12-15N4": "At the entrance I [2 looked up at] a [1 blue] sign. The character [4 is] [3 playing] an instrument. I [5 grew curious] about it and [7 paused] [6 briefly].",
-    "2026-12-15N3": "I [1 stopped] at the entrance. On the [2 blue] sign a tower character [4 is] [3 playing] a shamisen. Did Janjan sound [5 like this]?",
-    "2026-12-15N2": "Before [1 entering] the alley a [2 blue] sign [3 caught my eye]. [5 Seeing] the character [4 holding] a shamisen, I [7 tried] [6 playing] the sound of the name in my head.",
-    "2026-12-15N1": "I [1 happened to] [2 look up] at the entrance. On a [3 blue] sign a character [4 shaped] like Tsutenkaku [6 was] [5 playing] a shamisen. Music to [7 summon] customers once [9 echoed] through [8 this] alley. I [10 stopped] and [14 imagined] [11 what] it [13 sounded] [12 like] from the shops.",
+    "2026-12-15N4": "At the entrance to Janjan Yokocho I [2 looked up at] a [1 blue] sign. The character in the picture [4 is] [3 playing] an instrument. I [5 grew curious] about what instrument it was and [7 paused] [6 briefly].",
+    "2026-12-15N3": "I [1 stopped] at the entrance to Janjan Yokocho. On the [2 blue] sign a character resembling Tsutenkaku [4 is] [3 playing] a shamisen. Did the alley’s Janjan sound [5 like this]?",
+    "2026-12-15N2": "Before [1 entering] Janjan Yokocho a [2 blue] sign [3 caught my eye]. [5 Seeing] the character [4 holding] a shamisen, I [7 tried] [6 playing] the sound of the name Janjan in my head, wondering if it came from the instrument.",
+    "2026-12-15N1": "I [1 happened to] [2 look up] at the entrance to Janjan Yokocho. On a [3 blue] sign a character [4 shaped] like Tsutenkaku [6 was] [5 playing] a shamisen. They say shamisen music to [7 summon] customers once [9 echoed] through [8 this] alley. I [10 stopped] and [14 imagined] [11 what] it [13 sounded] [12 like] from the shops.",
     "2026-12-15title0": "The [1 blue] sign and shamisen at the north entrance",
-    "2026-12-15guide0": "The character who [2 is] [1 depicted] on the sign is Janjan Kitaro, a tower that [3 plays] shamisen. [6 This] alley [8 is] [7 said] to take its name from music [4 once] used to [5 draw in] customers. From the north entrance you [11 can see] the [9 long narrow] arcade [10 extending] south.",
-    "2026-12-15guide1": "For Shinsekai kushikatsu, [1 skewer] meat or vegetables, [2 coat] in batter and [3 deep fry]. Where people [4 use] shared sauce, [6 dip] once before [5 eating]. Bars for [7 standing] drinkers and udon shops [9 are] [8 lined up] alongside skewer shops.",
+    "2026-12-15guide0": "The character who [2 is] [1 depicted] on the sign is Janjan Kitaro, a figure of Tsutenkaku that [3 plays] shamisen. [6 This] alley [8 is] [7 said] to take its nickname from shamisen music [4 once] used to [5 draw in] customers. From under the sign at the north entrance you [11 can see] how the [9 long narrow] arcade [10 extends] south.",
+    "2026-12-15guide1": "For Shinsekai kushikatsu, [1 thread] meat or vegetables onto skewers, [2 coat] in batter and [3 deep fry]. At shops where people [4 use] shared sauce, [6 dip] once before [5 eating]. In the alley, bars for [7 standing] drinkers and udon shops [9 are] [8 lined up] alongside skewer shops.",
     "2026-12-14N5": "[1 There was] water below. One [2 big] step! My shoes [3 didn’t get wet].",
     "2026-12-14N4": "Water [2 had] [1 collected] in the market aisle. I [4 could cross] in one [3 large] step.",
-    "2026-12-14N3": "I [1 spotted] a puddle in the aisle and [3 stepped over] it so my shoes [2 wouldn’t get wet].",
+    "2026-12-14N3": "I [1 spotted] a puddle in the market aisle and [3 stepped over] it in one long stride so my shoes [2 wouldn’t get wet].",
     "2026-12-14N2": "The ceiling lights [2 were] [1 reflected] in the puddle so I [4 noticed] it before [3 stepping in] and [5 could step over] it.",
     "2026-12-14N1": "In the [1 dim] aisle, if the light [3 hadn’t reflected] [2 briefly] at my feet, I [4 might well have] [5 plunged] my foot into the puddle.",
-    "2026-12-14guide0": "Kizu Wholesale Market [2 holds] a morning market anyone [1 can enjoy]. [3 Check] the schedule before [4 heading out].",
-    "2026-12-14guide1": "[1 Heap] sashimi on rice. Next time I [2 eat] breakfast here I’ll [4 ask about] [3 that] day’s fish before [5 ordering].",
+    "2026-12-14guide0": "Kizu Wholesale Market [2 holds] a morning market anyone [1 can enjoy]. [3 Check] the schedule of the morning market before [4 heading out].",
+    "2026-12-14guide1": "[1 Heap] seafood sashimi on rice. Next time I [2 eat] breakfast at the market I’ll [4 ask about] [3 that] day’s fish before [5 ordering].",
     "2026-12-13caption": "Will it [1 fit] in the frame?",
     "2026-12-13N5": "It [1 is huge]! I [3 went] back [2 a little] and [4 took] a photo.",
     "2026-12-13N4": "I [1 wanted to photograph] even the lion’s ears so I [3 stepped back] [2 a little].",
-    "2026-12-13N3": "The ears might [1 get cut off] so I [2 stepped back] and [3 turned] my phone sideways.",
+    "2026-12-13N3": "The ears might [1 get cut off] so I [2 stepped back] one step and [3 turned] my phone sideways.",
     "2026-12-13N2": "The [1 huge] mouth [2 captured my attention]. I came [3 just] [4 short of] [6 taking a photo] [5 without including] both ears.",
-    "2026-12-13N1": "The mouth [1 absorbed my attention] so I [4 didn’t notice] the ears [2 sticking out] of the frame until just before I [3 pressed] the shutter.",
-    "2026-12-13guide0": "The lion hall’s mouth, [1 wide] [2 open], [4 has] [3 become] a stage. You [5 can see] its floor between the teeth.",
+    "2026-12-13N1": "The mouth [1 absorbed my attention] so I [4 didn’t notice] the ears [2 sticking out] past the edge of the frame until just before I [3 pressed] the shutter.",
+    "2026-12-13guide0": "On the shrine grounds, the [1 wide] [2 open] mouth of the Lion Hall [4 has] [3 become] a stage. From the front, you [5 can see] the stage floor between the upper and lower teeth.",
     "2026-12-13guide1": "[3 Place] tofu [2 simmered] in a [1 sweet and salty] sauce on udon. After [4 walking] around Namba I [6 want to savor] tofu that has [5 absorbed] broth.",
     "2026-12-12caption": "A [1 yellow] boat",
     "2026-12-12N5": "[2 There is] a [1 yellow] boat on the river. It [3 is small]!",
     "2026-12-12N4": "When I [1 looked] down by the bridge I [3 could see] a [2 yellow] boat.",
     "2026-12-12N3": "I [2 was] [1 looking at] signs but soon I [5 was] [4 following] a [3 yellow] boat with my eyes.",
     "2026-12-12N2": "Among the [1 huge] signs [2 lined up] around me, what [4 caught my attention] [3 most] was a [6 little] [7 yellow] boat [5 floating] on the river.",
-    "2026-12-12N1": "Signs [1 filled] my view [2 completely]. I [3 leaned] on the railing and [6 was] [5 following] a [4 yellow] boat with my eyes.",
+    "2026-12-12N1": "Although signs [1 filled] my view [2 completely], I ignored them and [3 leaned] on the railing and [6 was] [5 following] a [4 yellow] boat’s course with my eyes.",
     "2026-12-12title0": "[1 View] the bridge from the riverwalk",
-    "2026-12-12guide0": "You [1 can go down] to the riverwalk. [2 Look] toward the bridge. People [3 going] across it [4 overlap] the signs behind them.",
-    "2026-12-12guide1": "In Dotonbori [1 there are] stalls where cooks [2 pour] batter, [3 add] octopus and [5 cook] it into [4 round] balls. As they [6 cook] them they [7 turn] them over. I [9 want to try] [8 watching].",
+    "2026-12-12guide0": "Near Ebisu Bridge you [1 can go down] to the riverside walkway. [2 Look] from below and the signs [4 overlap] the feet of people [3 going] across the bridge.",
+    "2026-12-12guide1": "On a griddle [1 there are] hollows into which cooks [2 pour] batter, [3 add] octopus and [5 cook] it into [4 round] balls. In Dotonbori I [9 want to try] [8 watching] the cooks [7 turn] them as they [6 cook].",
     "2026-12-11caption": "A [1 little] [2 wish]",
     "2026-12-11N5": "I [1 closed] my eyes and [2 pressed together] my palms at the temple.",
-    "2026-12-11N4": "I [1 closed] my eyes and [2 joined] my hands under the lanterns.",
-    "2026-12-11N3": "I [1 joined] my hands and [4 prayed] that I [3 could walk] in [2 good health] tomorrow.",
-    "2026-12-11N2": "Hoping I [2 can walk] in [1 good health] tomorrow, I [3 closed] my eyes and [4 gently] [5 joined] my hands.",
+    "2026-12-11N4": "I [1 closed] my eyes and [2 joined] my hands under the temple lanterns.",
+    "2026-12-11N3": "I [1 joined] my hands in front of the lanterns and [4 prayed] that I [3 could walk] in [2 good health] tomorrow.",
+    "2026-12-11N2": "By the lanterns, hoping I [2 can walk] in [1 good health] tomorrow, I [3 closed] my eyes and [4 gently] [5 joined] my hands.",
     "2026-12-11N1": "[1 When the time came] to [3 try] [2 joining] my hands, what [4 came to mind] was a [9 modest] wish [8 expressed as] a prayer that I [7 might walk] [5 like this] [6 again] tomorrow.",
-    "2026-12-11guide0": "The lanterns [2 continue] around the [1 curved] corner of the building.",
-    "2026-12-11guide1": "At Hozenji they [2 cook] beans in a [1 sweet] syrup, [3 divide] one portion between two bowls and [4 serve] it.",
+    "2026-12-11guide0": "From the stone-paved alley, enter the temple grounds. The rows of lanterns [2 continue] around the [1 curved] corner of the building and beyond.",
+    "2026-12-11guide1": "For Meoto Zenzai at Hozenji they [2 cook] azuki beans into a [1 sweet] soup, [3 divide] one portion between two bowls and [4 serve] it.",
     "2026-12-10caption": "[1 Which] skewer [2 shall I choose]?",
     "2026-12-10N5": "[1 These] skewers look [2 delicious]. Which [3 should I choose]?",
-    "2026-12-10N4": "I [2 bent down] [1 a little] and [3 looked]. I [4 still] [5 can’t decide].",
-    "2026-12-10N3": "As I [2 was] [1 comparing] skewers the next one [5 began to] [4 look] [3 delicious] too.",
-    "2026-12-10N2": "Just as I [2 pointed] to the one I [1 would choose], the browning on the next skewer [4 began to] [3 catch my attention].",
-    "2026-12-10N1": "I thought I had [1 narrowed it down] to one and [2 pointed], but the [3 toasty] color of the next skewer [4 already] made me [5 waver].",
-    "2026-12-10guide0": "At Kuromon [1 skewered] seafood [3 is] [2 lined up] by kind. [5 Try] [4 comparing] the rows.",
-    "2026-12-10guide1": "[1 Place] tuna over rice. If I [2 find] a bowl I [5 want to eat] it [4 with] [3 a little] wasabi.",
-    "2026-12-09N5": "[1 Holding] a paper bag I [2 entered] the arcade. It [3 is bright].",
+    "2026-12-10N4": "In front of the shop I [2 bent down] [1 a little] and [3 looked] at the skewers one by one. I [4 still] [5 can’t decide].",
+    "2026-12-10N3": "As I [2 was] [1 comparing] skewers one by one, the next one [5 began to] [4 look] [3 delicious] too.",
+    "2026-12-10N2": "Just as I [2 pointed] my finger at the one I [1 would choose], the browning on the next skewer [4 began to] [3 catch my attention].",
+    "2026-12-10N1": "I thought I had [1 narrowed it down] to one and [2 pointed] my finger, but the [3 toasty] color of the next skewer [4 already] made me [5 waver].",
+    "2026-12-10guide0": "At a stall in Kuromon Market seafood [1 threaded] on skewers [3 is] [2 lined up] by kind. [5 Try] [4 comparing] the price tags in front with the browning farther back.",
+    "2026-12-10guide1": "[1 Place] tuna sashimi over rice. If I [2 find] a bowl at the market I [5 want to eat] it [4 with] [3 a little] wasabi.",
+    "2026-12-09N5": "[1 Holding] a paper bag I [2 entered] the arcade. The inside [3 is bright].",
     "2026-12-09N4": "[1 Carrying] a paper bag I [3 entered] the [2 bright] arcade and [6 walked] [4 a little] [5 faster].",
-    "2026-12-09N3": "When the lights [1 came into view], [2 swinging] my bag, I [3 instinctively] [4 grew] quicker.",
-    "2026-12-09N2": "[3 Drawn] by lights [2 arranged] [1 in long rows] I [5 crossed] the street [4 swinging] my paper bag.",
-    "2026-12-09N1": "While [1 crossing] the street with my bag [2 hanging from my hand] I [6 noticed] my pace [5 had] [4 become] [3 quite] brisk.",
-    "2026-12-09guide0": "Even under the arcade roof [1 there is] a slope. [4 Try] [3 comparing] the [2 heights] of the storefronts from the entrance.",
-    "2026-12-09guide1": "In Karahori [2 there is] a shop [1 selling] kombu. I’ll [3 buy] some, [4 soak] it and [6 would like to try] [5 warming] it gently.",
-    "2026-12-08N5": "I [1 came] to Osaka Station. It’s [2 full] of people and [3 very] [4 bright].",
-    "2026-12-08N4": "I [1 arrived] at Osaka Station and [3 walked] through the [2 spacious] hall. Tomorrow I [4 want to walk] around Osaka.",
-    "2026-12-08N3": "[1 Following] the crowd I [2 walked] through Osaka Station. Tomorrow I’ll [3 first] head to a shopping street. Wherever there [5 is] a [4 good] smell I [7 want to try] [6 walking].",
-    "2026-12-08N2": "I [1 arrived] at Osaka Station and [3 joined] people [2 coming and going]. In Karahori where old houses [4 remain], I’ll [6 start] by [5 looking for] a kombu shop.",
-    "2026-12-08N1": "I [1 mingled] with the crowd. The feeling that I’ve [2 arrived] may [8 begin to] [7 well up] [6 a little] tomorrow when I [3 take a wrong] turn or [4 stop] at a shop and [5 do] things like that, or so I [9 feel].",
-    "2026-12-08guide0": "The day after I [1 arrive] I [2 want to walk] from Tanimachi Rokuchome through Karahori. Fish and kombu shops [3 line] the street. [5 Go] [4 a little] farther in and [8 there are] shops [7 using] [6 old] row houses. I’ll [13 try] [12 imagining] [10 what] dishes people who [9 buy] kombu [11 use] it in.",
-    "2026-12-08guide1": "At Aizuya the batter [2 is] [1 flavored] with broth. [3 First] [5 eat] it [4 without adding] sauce to [7 recognize] [6 that] flavor. Earlier [9 there was] rajio-yaki [8 filled with] meat and konjac. I’d [12 choose] the two that [10 look] [11 alike] and [13 like to compare] fillings and batter.",
-    "2026-12-08title2": "[1 Another] day by the river in Nakanoshima",
-    "2026-12-08guide2": "Once you [1 come out] at Nakanoshima, [2 walk] between the rivers. The red brick hall was [3 completed] in 1918. From a spot [4 farther away] and then the front, [6 change] how you [5 look] to [8 photograph] how [7 close] the water and architecture are.",
-    "2026-12-07N5": "[1 Lots of] trees! I [2 waved] from the bridge.",
-    "2026-12-07N4": "Among [1 many] trees [3 there was] a [2 little] bridge. I [4 turned] and [5 waved].",
-    "2026-12-07N3": "I [1 came] to the bridge and [2 looked back]. My friend [4 was] [3 a little] behind so I [5 didn’t go on] and [6 waved].",
-    "2026-12-07N2": "[2 As] I [1 advanced] the city [5 gradually] [4 grew] [3 distant]. I [6 looked back] at my friend [7 walking] [8 toward me] and [10 waved] [9 slightly].",
-    "2026-12-07N1": "[1 Looking back] I [6 could see] the station [3 was] [2 right nearby], something I [5 had] [4 forgotten]. As I [7 waved] I [12 felt] we had [11 come] [10 quite] far in [8 just] [9 a little] time.",
-    "2026-12-07guide0": "Nunobiki Falls is [1 not] one site. The name [2 combines] four waterfalls. [3 Enter] from the mountain side of Shin-Kobe and [4 climb] from Mentaki to [6 enjoy] the changing sound of [5 falling] water. I [7 want to see] the falls next time.",
+    "2026-12-09N3": "When the lights of the arcade [1 came into view], [2 swinging] my paper bag, I [3 instinctively] [4 grew] quicker.",
+    "2026-12-09N2": "[3 Drawn] by lights under the roof [2 arranged] [1 in long rows] I [5 crossed] the crosswalk [4 swinging] my paper bag.",
+    "2026-12-09N1": "While [1 crossing] the crosswalk with my paper bag [2 hanging] from my hand I [6 noticed] from the size of its swing that my pace [5 had] [4 become] [3 quite] brisk.",
+    "2026-12-09guide0": "Even under the roof of Karahori Shopping Street [1 there is] a slope in the road. [4 Try] [3 comparing] the [2 heights] of the storefronts from the entrance.",
+    "2026-12-09guide1": "In Karahori [2 there is] a shop [1 selling] kombu. Next time I’ll [3 buy] kombu for stock, [4 soak] it in water and [6 would like to try] [5 warming] it over low heat.",
+    "2026-12-08N5": "I [1 came] to Osaka Station. It’s [2 full] of people and the inside is [3 very] [4 bright].",
+    "2026-12-08N4": "I [1 arrived] at Osaka Station and [3 walked] through the [2 spacious] hall together with other people. Tomorrow I [4 want to walk] around the city of Osaka.",
+    "2026-12-08N3": "[1 Following] the flow of people I [2 walked] through the plaza at Osaka Station. Today I finally arrived. Tomorrow I’ll [3 first] head to a shopping street. Wherever there [5 is] a [4 good] smell I [7 want to try] [6 walking] in that direction.",
+    "2026-12-08N2": "I [1 arrived] at Osaka Station and [3 joined] the flow of people [2 coming and going] in the plaza. Tomorrow in Karahori where row houses [4 remain], I’ll [6 start] by [5 looking for] a kombu shop on the shopping street.",
+    "2026-12-08N1": "I [1 mingled] with the crowd in the plaza at Osaka Station. The feeling that I’ve [2 arrived] at my destination may [8 begin to] [7 well up] [6 a little] tomorrow when I [3 take a wrong] turn in a Karahori alley or [4 stop] in front of a kombu shop and [5 do] things like that, or so I [9 feel].",
+    "2026-12-08guide0": "The day after I [1 arrive] at Osaka Station I [2 want to walk] from Tanimachi Rokuchome through Karahori Shopping Street. Stores for everyday shopping such as fishmongers and kombu shops [3 line] the street. [5 Go] [4 a little] farther in and [8 there are] shops [7 using] [6 old] row houses. From the selection at the storefront I’ll [13 try] [12 imagining] [10 what] dishes people who [9 buy] kombu [11 use] it in.",
+    "2026-12-08guide1": "At Aizuya the takoyaki batter [2 is] [1 infused] with the flavor of broth. [3 First] [5 eat] it [4 without adding] sauce to easily [7 recognize] [6 that] flavor. According to the shop’s history, earlier [9 there was] rajio-yaki [8 filled with] meat and konjac. I’d [12 choose] the two that [10 look] [11 alike] and [13 like to compare] the flavors of the fillings and batter.",
+    "2026-12-08title2": "[1 Another] day by the riverside in Nakanoshima",
+    "2026-12-08guide2": "Once you [1 come out] at Nakanoshima from Umeda, [2 walk] between the Dojima and Tosabori rivers. The Central Public Hall, a red brick building, was [3 completed] in 1918. From a spot [4 farther away] along the river and then from the front of the building, [6 change] how you [5 look] to easily [8 photograph] Osaka’s streetscape, where the waterfront and modern architecture are [7 close].",
+    "2026-12-07N5": "[1 Lots of] trees! I [2 waved] my hand to my friend from the bridge.",
+    "2026-12-07N4": "Among [1 many] trees [3 there was] a [2 little] bridge. On the bridge I [4 turned] around and [5 waved] my hand to my friend.",
+    "2026-12-07N3": "I [1 came] to the bridge in the woods and [2 looked back]. My friend [4 was] [3 a little] behind so I [5 didn’t go on] and [6 waved] my hand from the bridge.",
+    "2026-12-07N2": "[2 As] I [1 advanced] through the trees, the sounds of the city [5 gradually] [4 grew] [3 distant]. On the bridge I [6 looked back] at my friend [7 walking] [8 toward me] and [10 waved] my hand [9 slightly].",
+    "2026-12-07N1": "Until I [1 looked back] on the bridge I [5 had] [4 forgotten] the station [3 was] [2 right nearby]. I [6 could see] my friend’s figure between the trees. As I [7 waved] my hand I [12 felt] we had [11 come] [10 quite] far on [8 just] [9 a short] walk here from the city.",
+    "2026-12-07guide0": "Nunobiki Falls is [1 not] the name of one site. The collective name [2 combines] Mentaki, Tsuzumigataki, Meotodaki and Ontaki. [3 Enter] from the mountain side of Shin-Kobe Station and [4 climb] in order from the nearest falls, Mentaki, to [6 enjoy] the changing sound of [5 falling] water near the city. The photo shows a bridge in the park. I [7 want to see] the sight of the falls on my next walk.",
     "2026-12-07title1": "[1 Look for] Mimi Pie in an old church",
-    "2026-12-07guide1": "When I [1 return] to town I [4 want to look for] [3 baked] sweets at Freundlieb, which [2 is] in a former church. Mimi Pie has [5 thin] [6 stacked] layers. I’ll [8 eat] it [7 slowly].",
-    "2026-12-06N5": "The sea breeze is [1 cold]! I [2 took] a photo.",
-    "2026-12-06N4": "I [1 took] a photo at Maiko. The wind was [2 strong] so I [3 held] the camera with both hands.",
-    "2026-12-06N3": "When I [1 pointed] the camera at the sea my coat [2 ballooned]. I [4 wanted to include] the horizon [3 straight] so I [5 held] the camera [6 again].",
-    "2026-12-06N2": "When you [1 stop] you [4 can feel] the wind’s [2 strength] [3 clearly]. I [6 waited] for my coat to [5 settle] and [9 pressed] the shutter when the horizon [8 fit] [7 straight] in the frame.",
-    "2026-12-06N1": "[1 Buffeted] by wind I [2 raised] my camera. When I [3 return home] and [4 look back at] the photo, [5 this] [6 cold] in my fingers will [7 come back to me].",
-    "2026-12-06guide0": "The promenade [1 is] [2 about] 47 meters above the sea. You [3 can go up]. [4 First] [5 look up] from shore, then [7 look down] from that [6 height]. The [8 same] sea [10 looks] [9 different].",
-    "2026-12-06guide1": "[1 Extend] your trip to Akashi and [3 there is] Akashiyaki, which locals [2 call] tamagoyaki. Cooks [4 use] eggs and broth, [5 add] octopus and [6 grill] it. [7 Dip] it in broth and [8 eat]. If you [9 also eat] takoyaki in Osaka, [11 comparing] how to [10 savor] broth [12 becomes] part of the journey.",
+    "2026-12-07guide1": "When I [1 return] to town from the mountain, I’ll head to Freundlieb in Ikutacho. The shop and café [2 are] in the former Kobe Union Church building. Among the [3 baked] sweets I [4 want to look for] Mimi Pie. After the mountain trail I’ll [8 eat] one pastry with [5 thin] [6 stacked] layers [7 slowly].",
+    "2026-12-06N5": "The sea breeze is [1 cold]! I [2 took] one photo.",
+    "2026-12-06N4": "I [1 took] a photo by the sea at Maiko. The wind was [2 strong] so I [3 held] the camera with both hands.",
+    "2026-12-06N3": "When I [1 pointed] the camera at the sea my coat [2 ballooned] in the wind. I [4 wanted to include] the horizon [3 straight] so I [5 held] the camera [6 again] several times.",
+    "2026-12-06N2": "When you [1 stop] on the Maiko waterfront you [4 can feel] the wind’s [2 strength] [3 clearly]. I [6 waited] for the hem of my coat to [5 settle] and [9 pressed] the shutter when the horizon [8 fit] [7 straight] in the frame.",
+    "2026-12-06N1": "[1 Buffeted] by wind I [2 raised] my camera facing the Akashi Strait. After I [3 return home], every time I [4 look back at] the photo of the waves, the [6 cold] in my fingers at [5 this] moment will [7 come back to me].",
+    "2026-12-06guide0": "The photo shows the waterfront of Maiko Park. The Maiko Marine Promenade [1 is] on the Kobe side of the Akashi Kaikyo Bridge. You [3 can go up] to the walkway [2 about] 47 meters above sea level. [4 First] [5 look up] at the underside of the bridge from the shore, then [7 look down] at the tidal current from the [6 height] of the walkway. The [8 same] strait [10 looks] [9 different].",
+    "2026-12-06guide1": "Maiko is in Kobe. [1 Extend] your trip west to neighboring Akashi and [3 there is] Akashiyaki, which locals [2 call] tamagoyaki. Cooks [4 use] eggs and broth in the batter, [5 add] octopus and [6 grill] it. [7 Dip] it in dipping broth and [8 eat]. If you [9 also eat] takoyaki in Osaka, [11 comparing] how to [10 savor] broth [12 becomes] part of the journey.",
     "2026-12-05N5": "I [1 walked] to Himeji Castle. [3 There are] [2 many] people and the castle is [4 huge].",
-    "2026-12-05N4": "I [1 walked] with everyone. I [3 could see] the [2 white] roof behind me.",
-    "2026-12-05N3": "I [1 joined] the crowd. When I [2 looked back] I [4 could see] the [3 white] roof.",
-    "2026-12-05N2": "[1 Matching] the crowd’s pace I [2 walked] on. When I [4 moved away] [3 a little] the [5 white] roof [6 came in and out of view]. I [9 began] [8 wanting to look up] from [7 even] closer.",
-    "2026-12-05N1": "I [1 let] the crowd guide me as I [2 walked]. The [3 white] roof [4 kept appearing and disappearing]. I [6 ended up] [5 looking back] and felt [8 oddly] [9 reluctant] to [7 leave].",
+    "2026-12-05N4": "I [1 walked] along the road in front of Himeji Castle with everyone. I [3 could see] the [2 white] roof of the castle behind me.",
+    "2026-12-05N3": "I [1 joined] the flow of people in front of Himeji Castle. Every time I [2 looked back] I [4 could see] the [3 white] roof between the trees.",
+    "2026-12-05N2": "[1 Matching] the flow of people I [2 walked] in front of Himeji Castle. When I [4 moved away] [3 a little] the [5 white] roof [6 came in and out of view] between the trees. I [9 began] [8 wanting to look up] from [7 even] closer next time.",
+    "2026-12-05N1": "I [1 let] the flow of people guide me as I [2 walked] in front of Himeji Castle. The [3 white] roof [4 kept appearing and disappearing]. Each time I [6 ended up] [5 looking back]. Even on the walk away from the castle I felt [8 oddly] [9 reluctant] to [7 leave].",
     "2026-12-05title0": "The [1 whiteness] [2 is] in the walls and roof",
-    "2026-12-05guide0": "Himeji Castle [2 is called] [1 White] Heron Castle. Plaster [5 is] [4 used] [3 not] just on the [6 white] walls. [7 Look at] the keep and [8 come closer]. [11 Find] the [9 white] lines that [10 run] between tiles to [14 understand] why the castle [13 looks] [12 white].",
-    "2026-12-05guide1": "You [1 eat] Himeji oden with ginger soy. [3 Choose] daikon that [2 holds] broth. Taste it [4 as is], then [6 dip] it in [5 a little] sauce and [7 eat] to [9 tell] the difference. After I’ve [8 walked] I [11 want to order] something [10 warm]. I [13 want to keep] it [12 in mind].",
-    "2026-12-04N5": "I [2 rested] [1 briefly] and [3 looked at] the map.",
-    "2026-12-04N4": "I [1 rested] and [2 opened] my map. I [5 slowly] [6 considered] [3 which] road to [4 walk].",
-    "2026-12-04N3": "I [1 sat] and [2 spread out] the map to [3 decide] my next stop. I [6 ended up] with [5 more] streets I [4 became curious about].",
-    "2026-12-04N2": "I [1 took] a breather. When I [3 tried] [2 opening] the map, even roads where [5 going] [4 straight] [6 would mean] a detour [9 made me] [8 want to try] [7 walking] them.",
-    "2026-12-04N1": "I meant to [1 decide] where to go. My time [2 studying] the map [4 grew] [3 longer]. An [5 ordinary] turn [9 makes me wonder] [7 what kind of] streets [8 are] beyond [6 it].",
+    "2026-12-05guide0": "Himeji Castle [2 is called] White Heron Castle because of its [1 white] appearance. White plaster [5 is] [4 used] [3 not] just on the walls but also in the joints between roof tiles. [7 Look at] the [6 white] keep from the entrance and [8 come closer]. [11 Find] the [9 white] lines that [10 run] between dark tiles to [14 understand] why the whole castle [13 looks] [12 white] from afar.",
+    "2026-12-05guide1": "The hallmark of Himeji oden is that you [1 eat] the ingredients with ginger soy sauce. [3 Choose] an ingredient like daikon that [2 holds] broth. First taste it [4 as is], then [6 dip] it in [5 a little] ginger soy sauce and [7 eat] to [9 tell] the difference in flavor. After I’ve [8 walked] by the castle entrance, I [13 want to keep] it [12 in mind] for when I [11 want to order] a dish of something [10 warm].",
+    "2026-12-04N5": "I [2 rested] here [1 briefly] and [3 looked at] the map. Where next?",
+    "2026-12-04N4": "I [1 rested] outside the museum and [2 opened] my map. I [5 slowly] [6 considered] [3 which] road to [4 walk] next.",
+    "2026-12-04N3": "I [1 sat] on the steps outside the museum and [2 spread out] the map of Ako, intending only to [3 decide] my next stop. I [6 ended up] with [5 more] streets I [4 became curious about].",
+    "2026-12-04N2": "I [1 took] a breather outside the museum in Ako. When I [3 tried] [2 opening] the map, even roads where [5 going] [4 straight] [6 would mean] a detour [9 made me] [8 want to try] [7 walking] them.",
+    "2026-12-04N1": "I meant to [1 decide] my next destination. My time [2 studying] the map outside the museum [4 grew] [3 longer]. An [5 ordinary] turn on the map [9 makes me wonder] [7 what kind of] streets [8 are] beyond [6 it].",
     "2026-12-04title0": "[1 See] salt and the castle town together",
-    "2026-12-04guide0": "Ako’s museum [1 is called] the Hall of Salt and Loyal Retainers. It [2 covers] salt, the castle town, retainers and waterworks. [3 See] the exhibits then [4 walk] around the ruins. You [8 can trace] how [5 this] place [6 was] a samurai town where salt and water [7 sustained] life.",
-    "2026-12-04guide1": "Ako cakes [1 use] local salt. [6 Some] [5 wrap] bean paste in a shell [2 similar] to rakugan that [4 has] a [3 crumbly] texture. [7 Taste] it to [11 understand] [9 how] the salt [10 lingers] after the [8 sweetness].",
-    "2026-12-03N5": "[1 Lots of] boats! I [3 drank] [2 warm] tea by the water. [4 Delicious]!",
-    "2026-12-03N4": "In a [1 little] shelter I [3 drank] [2 warm] tea and [6 talked] [5 a little] while [4 watching] boats.",
-    "2026-12-03N3": "[1 Sipping] tea I [3 watched] boats [2 lined up] at the harbor. As we [5 were] [4 laughing] I [9 began] [8 wanting to stay] [7 a little] [6 longer].",
-    "2026-12-03N2": "I [2 entered] a shelter where I [1 could see] the harbor. As I [6 was] [5 drinking] [4 warm] tea and [3 watching] boats, the urge to [7 make] plans [8 completely] [9 disappeared].",
-    "2026-12-03N1": "When I [1 stop] the sea [4 feels] [2 much] [3 closer]. As we [7 were] [5 getting sidetracked] and [6 laughing together] the tea I [8 held] [11 had] [10 become] [9 lukewarm].",
-    "2026-12-03guide0": "Boats [1 come and go]. The cooperative [2 runs] Gomi Market where catches [3 change] seasonally. After you’ve [4 watched] boats, [5 stop by]. You [9 can see] what people [7 buy] [8 to take home] [6 that] day. I [10 want to look out for] oysters.",
-    "2026-12-03guide1": "For kakioko [1 add] oysters and [2 grill] the batter. When you [3 come], it’s [7 fun] to [6 find] a place where you [5 can see] oysters [4 go in]. Fried oysters [9 served with] [8 sweet] ice cream [11 are] [10 listed] too.",
+    "2026-12-04guide0": "The Ako Municipal History Museum in the photo [1 is called] the Hall of Salt and Loyal Retainers. It [2 covers] salt production, the castle town, retainers and the old waterworks. [3 See] the exhibits on salt and the town first, then [4 walk] around the castle ruins. You [8 can trace] how [5 this] place [6 was] both a samurai town and a town where salt and water [7 sustained] life.",
+    "2026-12-04guide1": "Ako’s shio-mi manju are traditional sweets that [1 use] local salt in the red bean paste. [6 Some] [5 wrap] bean paste in a shell [2 similar] to rakugan that [4 has] a [3 crumbly] texture. [7 Taste] the shell on the first bite, then the filling, to easily [11 understand] [9 how] the salt [10 lingers] amid the [8 sweetness].",
+    "2026-12-03N5": "[1 Lots of] boats! I [3 drank] [2 warm] tea by the sea. [4 Delicious]!",
+    "2026-12-03N4": "In a [1 little] shelter at the harbor I [3 drank] [2 warm] tea and [6 talked] with my friend [5 a little] while [4 watching] boats.",
+    "2026-12-03N3": "[1 Sipping] tea I [3 watched] boats [2 lined up] from the shelter at the harbor. As my friend and I [5 were] [4 laughing] I [9 began] [8 wanting to stay] here [7 a little] [6 longer].",
+    "2026-12-03N2": "At Hinase harbor I [2 entered] a shelter where I [1 could see] the sea. As I [6 was] [5 drinking] [4 warm] tea and [3 watching] boats, the urge to [7 make] plans for what’s next [8 completely] [9 disappeared].",
+    "2026-12-03N1": "At Hinase harbor when I [1 stop] under the roof, the sea [4 feels] [2 much] [3 closer]. As we [7 were] [5 getting sidetracked] from our talk about boats and [6 laughing together] the tea I [8 held] in my hand [11 had] [10 become] [9 lukewarm].",
+    "2026-12-03guide0": "Hinase is a port town where boats [1 come and go] between the islands. The Hinase fisheries cooperative [2 runs] Gomi Market, a market where local seafood [3 changes] with the seasons. After you’ve [4 watched] boats at the harbor, [5 stop by] the market. You [9 can see] what people [7 buy] [8 to take home] [6 that] day. In winter I [10 want to look out for] oysters.",
+    "2026-12-03guide1": "For kakioko, Hinase’s okonomiyaki, [1 add] oysters and [2 grill] on a griddle. When you [3 come] to the harbor in winter it’s [7 fun] to [6 find] a shop where you [5 can see] oysters [4 go into] the batter right in front of the griddle. Fried oysters [9 served with] [8 sweet] soft-serve ice cream [11 are] also [10 listed] in the visitor guide to Gomi Market.",
     "2026-12-02N5": "I [1 looked at] the pond. [2 There are] trees in the water too!",
-    "2026-12-02N4": "Trees [2 were] [1 reflected] in the pond. I [4 can see] the [3 same] trees twice.",
-    "2026-12-02N3": "As I [3 was] [2 watching] trees [1 reflected] in the pond I [4 could see] the castle.",
-    "2026-12-02N2": "I [2 directed] my gaze past trees [1 reflected] in the water. The castle [4 was] [3 peeking out] between them.",
-    "2026-12-02N1": "I [2 was] [1 absorbed in watching] the reflections. Until I [3 raised] my gaze [4 that] [5 impressive] keep [6 never entered my view].",
-    "2026-12-02guide0": "Okayama Korakuen [1 is] a historic garden. [2 Climb] Yuishinzan after you [3 walk] by the water. From a [4 different] [5 height] you [6 can see] the pond you [7 saw] earlier. [10 View] it from [8 slightly] [9 higher] up and you [12 can appreciate] the [11 appeal] of changing perspective.",
-    "2026-12-02guide1": "Bara-zushi [1 combines] rice with seafood and vegetables. Also [2 called] matsuri-zushi, it [5 has long] [4 been made] to [3 entertain] guests. [8 Look at] [6 what] toppings [7 sit on] the rice to [9 enjoy] seasonal variety.",
-    "2026-12-01N5": "The sky is [1 blue]! I [3 walked] [2 slowly] through rice fields. [4 There is] a temple ahead.",
-    "2026-12-01N4": "As I [2 was] [1 walking] I [3 could see] the pagoda. The sky was [4 blue] and I [8 began] [7 wanting to walk] [6 a little] [5 longer].",
-    "2026-12-01N3": "I [2 walked] [1 leisurely] through the fields. It was [4 fine] [3 not to hurry]. [5 That] was the [6 fun] part.",
-    "2026-12-01N2": "[2 As] I [1 passed through] the fields the tiers [5 began to] [4 appear] [3 clearly]. Without [7 setting] an arrival time for [6 getting there], I [9 wanted to walk] [8 this] path.",
-    "2026-12-01N1": "The fields [2 had] a [1 wide open] view. The pagoda [5 was] [4 floating] like a [3 tiny] shape beyond them. As I [6 approached] I [9 was] [8 watching] its shape [7 change]. My steps [13 had] [12 become] [10 much] [11 smaller].",
+    "2026-12-02N4": "Trees [2 were] [1 reflected] in the pond. I [4 can see] the [3 same] trees above and below.",
+    "2026-12-02N3": "As I [3 was] [2 watching] trees [1 reflected] in the pond I [4 could see] the castle beyond them.",
+    "2026-12-02N2": "I [2 directed] my gaze past trees [1 reflected] in the water. The castle [4 was] [3 peeking out] between the trees.",
+    "2026-12-02N1": "I [2 was] [1 absorbed in watching] the trees reflected on the water. Until I [3 raised] my head [4 that] [5 impressive] keep [6 never entered my view].",
+    "2026-12-02guide0": "Okayama Korakuen is a feudal lord’s garden from the Edo period. Sawa-no-Ike Pond [1 lies] at the center of the garden. [2 Climb] Yuishinzan after you [3 walk] by the water. From a [4 different] [5 height] you [6 can see] the lawns and the pond. After you [7 have seen] the scenery at your feet, such as the stepping stones, [10 view] the whole garden from a spot [8 slightly] [9 higher] up and you [12 can appreciate] the [11 appeal] of the route through it.",
+    "2026-12-02guide1": "Okayama bara-zushi is a local dish that [1 combines] vinegared rice with seafood and seasonal vegetables. Also [2 called] matsuri-zushi, it [5 has long] [4 been made] for festivals, celebrations and days when people [3 entertain] guests. [8 Look at] [6 what] toppings [7 sit on] the rice, such as shrimp or conger eel, to [9 enjoy] the variety across shops and seasons.",
+    "2026-12-01N5": "The sky is [1 blue]! I [3 walked] [2 slowly] along a path through rice fields. [4 There is] a temple ahead.",
+    "2026-12-01N4": "As I [2 was] [1 walking] along the path through the rice fields I [3 could see] the temple pagoda in the distance. The sky was [4 blue] and I [8 began] [7 wanting to walk] [6 a little] [5 longer].",
+    "2026-12-01N3": "Using the five-story pagoda as a landmark I [2 walked] [1 leisurely] along the path between the rice fields. On days when it’s [4 fine] [3 not to hurry], [5 that] path itself is [6 fun].",
+    "2026-12-01N2": "[2 As] I [1 passed] between the rice fields the roof tiers of the five-story pagoda [5 began to] [4 appear] [3 clearly] one by one. Today, without [7 worrying about] what time I [6 arrive], I [9 want to walk] [8 this] path to the end.",
+    "2026-12-01N1": "The fields [2 had] a [1 wide open] view. The pagoda [5 was] [4 floating] like a [3 tiny] shape beyond them. With each step as I [6 approached] I [9 was] [8 watching] its shape [7 change]. My steps [13 had] [12 become] [10 much] [11 smaller] than usual.",
     "2026-12-01title0": "[1 View] the pagoda from the rice fields",
-    "2026-12-01guide0": "The pagoda [1 stands] about 34 meters tall. Before you [2 enter] you [3 can see] it. [5 View] it from [4 far away], then [6 advance]. I [9 want to compare] [7 how] it [8 looks]. The cycle route [10 leads] to other sites.",
-    "2026-12-01guide1": "[1 Under the name] Pan World Soja, the city [3 is] [2 introducing] local bakeries. [4 There is] one at Sun Road Kibiji. Before you [6 hurry] to [7 find] a [5 big] meal, [10 choosing] a [9 favorite] bread while [8 walking] is typical of [11 this] area."
+    "2026-12-01guide0": "The five-story pagoda at Bitchu Kokubunji is about 34 meters tall. In Kibiji the tower [1 stands] beyond the rice fields, so you [3 can see] its outline before you [2 enter] the temple grounds. [5 View] it from a spot [4 far away] as in the photo. Each time I [6 advance] along the road I [9 want to compare] [7 how] the distance between the tower and the fields [8 looks]. The prefectural cycle route [10 leads] to Tsukuriyama burial mound and Kibitsu Shrine too.",
+    "2026-12-01guide1": "[1 Under the name] Pan World Soja, Soja [3 is] [2 introducing] local bakeries. Near Bitchu Kokubunji [4 there is] a bakery at Sun Road Kibiji. Before you [6 hurry] to [7 find] a [5 big] meal, [10 choosing] one [9 favorite] bread while [8 walking] is a detour typical of [11 this] area.",
+    "2026-12-22title0": "The zodiac on the ceiling of the gate",
+    "2026-12-19title0": "The stone lantern at the landing",
+    "2026-12-14title0": "Morning market at Kizu",
+    "2026-12-11title0": "Under the eaves at Hozenji",
+    "2026-12-03title0": "From the harbor market to Gomi Market",
+    "2026-12-03title1": "Hinase oyster okonomiyaki in winter",
+    "2026-12-15title1": "One freshly fried skewer",
+    "2026-12-01title1": "One piece of bread in Soja",
+    "2026-12-02title1": "Okayama's festival-day sushi"
   },
   "levels": {
     "行《い》く": "N5",
@@ -927,5 +936,192 @@ window.wordStudy = {
     "つながる": "N3",
     "紹介《しょうかい》する": "N4",
     "好《す》き": "N5"
+  },
+  "context": {
+    "2026-12-23N2": {
+      "上": "above"
+    },
+    "2026-12-23N1": {
+      "気": 5
+    },
+    "2026-12-23guide1": {
+      "一緒": "together"
+    },
+    "2026-12-22N2": {
+      "目": 4
+    },
+    "2026-12-22N1": {
+      "気": 8
+    },
+    "2026-12-22guide0": {
+      "一度": 3
+    },
+    "2026-12-21N2": {
+      "目": 2
+    },
+    "2026-12-21N1": {
+      "お腹": 8
+    },
+    "2026-12-21guide0": {
+      "上": "overhead"
+    },
+    "2026-12-20N1": {
+      "方": "side"
+    },
+    "2026-12-20guide1": {
+      "形": 4,
+      "中": 7
+    },
+    "2026-12-19N1": {
+      "足": 3,
+      "上": "across",
+      "気": 12
+    },
+    "2026-12-19guide0": {
+      "乗り降り": 3
+    },
+    "2026-12-19guide1": {
+      "鹿児島産": "Kagoshima"
+    },
+    "2026-12-18N2": {
+      "隣": "side by side"
+    },
+    "2026-12-18N1": {
+      "手際": 6,
+      "横目": "Glancing sideways",
+      "私": "I"
+    },
+    "2026-12-17N3": {
+      "気": 3
+    },
+    "2026-12-17N2": {
+      "眼鏡": 5,
+      "上": "top",
+      "見覚え": 8
+    },
+    "2026-12-17guide0": {
+      "一部": 4,
+      "一緒": "together"
+    },
+    "2026-12-17guide1": {
+      "一緒": "together"
+    },
+    "2026-12-16N1": {
+      "腰": 1,
+      "方": "how"
+    },
+    "2026-12-15N4": {
+      "気": 5
+    },
+    "2026-12-15N3": {
+      "足": 1
+    },
+    "2026-12-15N2": {
+      "目": 3
+    },
+    "2026-12-15N1": {
+      "形": 4,
+      "足": 10
+    },
+    "2026-12-15guide0": {
+      "様子": "how"
+    },
+    "2026-12-13N4": {
+      "後ろ": 3
+    },
+    "2026-12-13N2": {
+      "気": 2
+    },
+    "2026-12-13N1": {
+      "気": 1
+    },
+    "2026-12-12N2": {
+      "気": 4
+    },
+    "2026-12-12guide0": {
+      "上": "across"
+    },
+    "2026-12-10N2": {
+      "気": 3
+    },
+    "2026-12-10N1": {
+      "心": 5
+    },
+    "2026-12-09guide1": {
+      "用": "for"
+    },
+    "2026-12-08N1": {
+      "足": 4,
+      "気": 9
+    },
+    "2026-12-08guide0": {
+      "商店街": "Shopping Street",
+      "店先": "storefront",
+      "昆布屋": "kombu shops",
+      "店": "Stores"
+    },
+    "2026-12-08guide1": {
+      "先": "earlier",
+      "目": 10
+    },
+    "2026-12-08guide2": {
+      "方": "how"
+    },
+    "2026-12-07N5": {
+      "上": "from"
+    },
+    "2026-12-07N3": {
+      "先": 5,
+      "上": "from"
+    },
+    "2026-12-07N2": {
+      "間": "through",
+      "こちら": 8
+    },
+    "2026-12-07N1": {
+      "気": 12,
+      "そば": 2
+    },
+    "2026-12-07guide0": {
+      "姿": "sight"
+    },
+    "2026-12-07guide1": {
+      "カフェ": "café"
+    },
+    "2026-12-06N1": {
+      "前": "facing"
+    },
+    "2026-12-06guide1": {
+      "足": "your trip",
+      "方": "how"
+    },
+    "2026-12-06title0": {
+      "海": "water"
+    },
+    "2026-12-05N1": {
+      "身": "me"
+    },
+    "2026-12-04N3": {
+      "気": 4
+    },
+    "2026-12-04N1": {
+      "気": 9
+    },
+    "2026-12-04guide0": {
+      "同時": "both"
+    },
+    "2026-12-04guide1": {
+      "あんを": "filling"
+    },
+    "2026-12-02N1": {
+      "目": 6
+    },
+    "2026-12-02title1": {
+      "日": "day"
+    },
+    "2026-12-01N2": {
+      "間": "between",
+      "気": 7
+    }
   }
 };

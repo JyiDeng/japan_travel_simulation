@@ -27,19 +27,19 @@
   "readings": {
     "N4": {
       "ja": "お店の前で少しかがんで、一本ずつ見ました。まだ決まりません。",
-      "en": "I bent down a little and looked. I still can’t decide."
+      "en": "In front of the shop I bent down a little and looked at the skewers one by one. I still can’t decide."
     },
     "N3": {
       "ja": "串を一本ずつ見比べていたら、隣のもおいしそうに見えてきた。",
-      "en": "As I was comparing skewers the next one began to look delicious too."
+      "en": "As I was comparing skewers one by one, the next one began to look delicious too."
     },
     "N2": {
       "ja": "これにしようと指をさした途端、隣の串の焼き色が気になってきた。",
-      "en": "Just as I pointed to the one I would choose, the browning on the next skewer began to catch my attention."
+      "en": "Just as I pointed my finger at the one I would choose, the browning on the next skewer began to catch my attention."
     },
     "N1": {
       "ja": "一本に絞ったつもりで指をさしたものの、隣の串の香ばしそうな焼き色に早くも心が揺らいだ。",
-      "en": "I thought I had narrowed it down to one and pointed, but the toasty color of the next skewer already made me waver."
+      "en": "I thought I had narrowed it down to one and pointed my finger, but the toasty color of the next skewer already made me waver."
     }
   },
   "from_place_id": "osaka-karahori-shotengai",
@@ -51,7 +51,7 @@
       "title_ja": "黒門市場の串",
       "title_en": "Skewers at Kuromon",
       "ja": "黒門市場の店先には、串に刺した魚介が種類ごとに並んでいる。手前の値札と奥の焼き色を見比べてみよう。",
-      "en": "At Kuromon skewered seafood is lined up by kind. Try comparing the rows.",
+      "en": "At a stall in Kuromon Market seafood threaded on skewers is lined up by kind. Try comparing the price tags in front with the browning farther back.",
       "source_name": "Choi2451 · Wikimedia Commons",
       "source": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market%2C_Osaka_on_June_7th%2C_2017.jpg"
     },
@@ -59,7 +59,7 @@
       "title_ja": "まぐろ丼",
       "title_en": "Tuna bowl",
       "ja": "まぐろの刺身をご飯にのせる。市場で見つけたら、わさびを少し添えて食べたい。",
-      "en": "Place tuna over rice. If I find a bowl I want to eat it with a little wasabi.",
+      "en": "Place tuna sashimi over rice. If I find a bowl at the market I want to eat it with a little wasabi.",
       "source_name": "Wikipedia · 鉄火丼",
       "source": "https://ja.wikipedia.org/wiki/%E9%89%84%E7%81%AB%E4%B8%BC"
     }

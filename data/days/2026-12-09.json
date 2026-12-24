@@ -23,7 +23,7 @@
   "tag": "#商店街",
   "japanese_level": "N5",
   "text_ja": "紙のふくろを持って、商店街に入りました。中は明るいです。",
-  "text_en": "Holding a paper bag I entered the arcade. It is bright.",
+  "text_en": "Holding a paper bag I entered the arcade. The inside is bright.",
   "readings": {
     "N4": {
       "ja": "紙袋を持って、明るい商店街に入りました。少し早く歩きました。",
@@ -31,15 +31,15 @@
     },
     "N3": {
       "ja": "商店街の明かりが見えたら、紙袋を揺らしながらつい早足になった。",
-      "en": "When the lights came into view, swinging my bag, I instinctively grew quicker."
+      "en": "When the lights of the arcade came into view, swinging my paper bag, I instinctively grew quicker."
     },
     "N2": {
       "ja": "屋根の下にずらりと並ぶ明かりに誘われて、紙袋を揺らしながら横断歩道を渡った。",
-      "en": "Drawn by lights arranged in long rows I crossed the street swinging my paper bag."
+      "en": "Drawn by lights under the roof arranged in long rows I crossed the crosswalk swinging my paper bag."
     },
     "N1": {
       "ja": "横断歩道を渡るころには、手に提げた紙袋の振れ幅で、自分がずいぶん早足になっているのに気づいた。",
-      "en": "While crossing the street with my bag hanging from my hand I noticed my pace had become quite brisk."
+      "en": "While crossing the crosswalk with my paper bag hanging from my hand I noticed from the size of its swing that my pace had become quite brisk."
     }
   },
   "from_place_id": "osaka-station",
@@ -51,7 +51,7 @@
       "title_ja": "坂の商店街",
       "title_en": "A sloping arcade",
       "ja": "空堀商店街では屋根の下でも道に勾配がある。入口から店先の高さを見比べてみよう。",
-      "en": "Even under the arcade roof there is a slope. Try comparing the heights of the storefronts from the entrance.",
+      "en": "Even under the roof of Karahori Shopping Street there is a slope in the road. Try comparing the heights of the storefronts from the entrance.",
       "source_name": "OSAKA-INFO · 空堀商店街",
       "source": "https://osaka-info.jp/experience/ja/osaka/spot/520"
     },
@@ -59,7 +59,7 @@
       "title_ja": "昆布だし",
       "title_en": "Kombu stock",
       "ja": "空堀には昆布を扱う店がある。次はだし用の昆布を買って、水に浸してから弱火で温めてみたい。",
-      "en": "In Karahori there is a shop selling kombu. I’ll buy some, soak it and would like to try warming it gently.",
+      "en": "In Karahori there is a shop selling kombu. Next time I’ll buy kombu for stock, soak it in water and would like to try warming it over low heat.",
       "source_name": "Wikipedia · 昆布",
       "source": "https://ja.wikipedia.org/wiki/%E6%98%86%E5%B8%83"
     }

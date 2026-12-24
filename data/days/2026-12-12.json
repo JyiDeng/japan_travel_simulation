@@ -39,7 +39,7 @@
     },
     "N1": {
       "ja": "視界を埋め尽くす看板をよそに、手すりにもたれたまま、黄色い船の行方を追っていた。",
-      "en": "Signs filled my view completely. I leaned on the railing and was following a yellow boat with my eyes."
+      "en": "Although signs filled my view completely, I ignored them and leaned on the railing and was following a yellow boat’s course with my eyes."
     }
   },
   "from_place_id": "osaka-hozenji-yokocho",
@@ -51,7 +51,7 @@
       "title_ja": "川沿いから見る橋",
       "title_en": "View the bridge from the riverwalk",
       "ja": "戎橋の近くでは川沿いの遊歩道まで下りられる。下から見ると橋の上を行く人の足元に看板が重なる。",
-      "en": "You can go down to the riverwalk. Look toward the bridge. People going across it overlap the signs behind them.",
+      "en": "Near Ebisu Bridge you can go down to the riverside walkway. Look from below and the signs overlap the feet of people going across the bridge.",
       "source_name": "Wikipedia · 戎橋",
       "source": "https://ja.wikipedia.org/wiki/%E6%88%8E%E6%A9%8B"
     },
@@ -59,7 +59,7 @@
       "title_ja": "たこ焼き",
       "title_en": "Takoyaki",
       "ja": "くぼみのある鉄板に生地を流し、たこを入れて丸く焼く。道頓堀で焼き手が返すところを見てみたい。",
-      "en": "In Dotonbori there are stalls where cooks pour batter, add octopus and cook it into round balls. As they cook them they turn them over. I want to try watching.",
+      "en": "On a griddle there are hollows into which cooks pour batter, add octopus and cook it into round balls. In Dotonbori I want to try watching the cooks turn them as they cook.",
       "source_name": "Wikipedia · たこ焼き",
       "source": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D"
     }

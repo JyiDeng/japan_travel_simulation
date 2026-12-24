@@ -41,19 +41,19 @@
   "readings": {
     "N4": {
       "ja": "港の小さな休けい所で、あたたかいお茶を飲みました。船を見ながら、友だちと少し話しました。",
-      "en": "In a little shelter I drank warm tea and talked a little while watching boats."
+      "en": "In a little shelter at the harbor I drank warm tea and talked with my friend a little while watching boats."
     },
     "N3": {
       "ja": "港の休憩所でお茶を飲みながら、並んだ船を眺めた。友だちと笑っていたら、もう少しここにいたくなった。",
-      "en": "Sipping tea I watched boats lined up at the harbor. As we were laughing I began wanting to stay a little longer."
+      "en": "Sipping tea I watched boats lined up from the shelter at the harbor. As my friend and I were laughing I began wanting to stay here a little longer."
     },
     "N2": {
       "ja": "日生の港で、海を見渡せる休憩所に入った。船を眺めながら温かいお茶を飲んでいると、次の予定を立てる気がすっかりなくなった。",
-      "en": "I entered a shelter where I could see the harbor. As I was drinking warm tea and watching boats, the urge to make plans completely disappeared."
+      "en": "At Hinase harbor I entered a shelter where I could see the sea. As I was drinking warm tea and watching boats, the urge to make plans for what’s next completely disappeared."
     },
     "N1": {
       "ja": "日生の港では、屋根の下で立ち止まるだけで海がぐっと近くなる。船の話から脱線して笑い合っているうちに、手に持ったお茶はぬるくなっていた。",
-      "en": "When I stop the sea feels much closer. As we were getting sidetracked and laughing together the tea I held had become lukewarm."
+      "en": "At Hinase harbor when I stop under the roof, the sea feels much closer. As we were getting sidetracked from our talk about boats and laughing together the tea I held in my hand had become lukewarm."
     }
   },
   "guide": [
@@ -62,19 +62,19 @@
       "ja": "日生は島の間に船が出入りする港町。五味の市は日生町漁協が営む市場で、地元の魚介が季節で入れ替わる。港の船を見たあとに市場へ寄ると、その日に人が買っていくものまで見られる。冬はカキに注目したい。",
       "source_name": "備前観光協会・五味の市",
       "source": "https://bizen-kanko.com/member/gominoichi/",
-      "title_en": "From the boats to Gomi Market",
-      "en": "Boats come and go. The cooperative runs Gomi Market where catches change seasonally. After you’ve watched boats, stop by. You can see what people buy to take home that day. I want to look out for oysters."
+      "title_en": "From the harbor market to Gomi Market",
+      "en": "Hinase is a port town where boats come and go between the islands. The Hinase fisheries cooperative runs Gomi Market, a market where local seafood changes with the seasons. After you’ve watched boats at the harbor, stop by the market. You can see what people buy to take home that day. In winter I want to look out for oysters."
     },
     {
       "title_ja": "冬の日生カキオコ",
       "ja": "カキオコはカキを入れて鉄板で焼く日生のお好み焼き。冬に港へ来たら、鉄板の前でカキが生地に入るところを見られる店を探すと楽しい。甘いものなら、五味の市の観光案内にカキフライを添えたソフトクリームも載っている。",
       "source_name": "備前観光協会・日生の食",
       "source": "https://bizen-kanko.com/course-hinasefood/",
-      "title_en": "Oyster okonomiyaki in winter",
-      "en": "For kakioko add oysters and grill the batter. When you come, it’s fun to find a place where you can see oysters go in. Fried oysters served with sweet ice cream are listed too."
+      "title_en": "Hinase oyster okonomiyaki in winter",
+      "en": "For kakioko, Hinase’s okonomiyaki, add oysters and grill on a griddle. When you come to the harbor in winter it’s fun to find a shop where you can see oysters go into the batter right in front of the griddle. Fried oysters served with sweet soft-serve ice cream are also listed in the visitor guide to Gomi Market."
     }
   ],
-  "text_en": "Lots of boats! I drank warm tea by the water. Delicious!",
+  "text_en": "Lots of boats! I drank warm tea by the sea. Delicious!",
   "theme": {
     "icon": "setouchi",
     "region": "瀬戸内",

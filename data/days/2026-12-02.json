@@ -25,19 +25,19 @@
   "readings": {
     "N4": {
       "ja": "池に木が映っていました。上と下に同じ木が見えます。",
-      "en": "Trees were reflected in the pond. I can see the same trees twice."
+      "en": "Trees were reflected in the pond. I can see the same trees above and below."
     },
     "N3": {
       "ja": "池に映った木を見ていたら、向こうにお城が見えた。",
-      "en": "As I was watching trees reflected in the pond I could see the castle."
+      "en": "As I was watching trees reflected in the pond I could see the castle beyond them."
     },
     "N2": {
       "ja": "水面に映る木の先まで目をやると、木々の間からお城がのぞいていた。",
-      "en": "I directed my gaze past trees reflected in the water. The castle was peeking out between them."
+      "en": "I directed my gaze past trees reflected in the water. The castle was peeking out between the trees."
     },
     "N1": {
       "ja": "水面の木々に見入っていたせいか、顔を上げるまで、あの立派な天守が目に入らなかった。",
-      "en": "I was absorbed in watching the reflections. Until I raised my gaze that impressive keep never entered my view."
+      "en": "I was absorbed in watching the trees reflected on the water. Until I raised my head that impressive keep never entered my view."
     }
   },
   "guide": [
@@ -47,15 +47,15 @@
       "source_name": "岡山後楽園・園内のみどころ",
       "source": "https://okayama-korakuen.jp/midokoro/midokoro.html",
       "title_en": "Sawa-no-Ike Pond and Yūishinzan Hill",
-      "en": "Okayama Korakuen is a historic garden. Climb Yuishinzan after you walk by the water. From a different height you can see the pond you saw earlier. View it from slightly higher up and you can appreciate the appeal of changing perspective."
+      "en": "Okayama Korakuen is a feudal lord’s garden from the Edo period. Sawa-no-Ike Pond lies at the center of the garden. Climb Yuishinzan after you walk by the water. From a different height you can see the lawns and the pond. After you have seen the scenery at your feet, such as the stepping stones, view the whole garden from a spot slightly higher up and you can appreciate the appeal of the route through it."
     },
     {
       "title_ja": "祝いの日の岡山ばらずし",
       "ja": "岡山ばらずしは、魚介や季節の野菜をすし飯に合わせる郷土料理。「まつりずし」とも呼ばれ、祭りや祝い事、来客をもてなす日に作られてきた。海老や穴子など、店や季節ごとにどんな具が乗るかを見るところから楽しめる。",
       "source_name": "農林水産省・岡山ばらずし",
       "source": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_1_okayama.html",
-      "title_en": "Okayama's festival sushi",
-      "en": "Bara-zushi combines rice with seafood and vegetables. Also called matsuri-zushi, it has long been made to entertain guests. Look at what toppings sit on the rice to enjoy seasonal variety."
+      "title_en": "Okayama's festival-day sushi",
+      "en": "Okayama bara-zushi is a local dish that combines vinegared rice with seafood and seasonal vegetables. Also called matsuri-zushi, it has long been made for festivals, celebrations and days when people entertain guests. Look at what toppings sit on the rice, such as shrimp or conger eel, to enjoy the variety across shops and seasons."
     }
   ],
   "text_en": "I looked at the pond. There are trees in the water too!",

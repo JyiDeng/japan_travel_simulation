@@ -31,7 +31,7 @@
     },
     "N3": {
       "ja": "耳が切れそうだったので、一歩下がってスマホを横にした。",
-      "en": "The ears might get cut off so I stepped back and turned my phone sideways."
+      "en": "The ears might get cut off so I stepped back one step and turned my phone sideways."
     },
     "N2": {
       "ja": "大きな口に気を取られて、もう少しで両耳を入れずに撮るところだった。",
@@ -39,7 +39,7 @@
     },
     "N1": {
       "ja": "口元に気を取られるあまり、画面の端からはみ出した耳に、シャッターを切る寸前まで気づかなかった。",
-      "en": "The mouth absorbed my attention so I didn’t notice the ears sticking out of the frame until just before I pressed the shutter."
+      "en": "The mouth absorbed my attention so I didn’t notice the ears sticking out past the edge of the frame until just before I pressed the shutter."
     }
   },
   "from_place_id": "osaka-dotonbori-ebisubashi",
@@ -49,9 +49,9 @@
   "guide": [
     {
       "title_ja": "獅子殿",
-      "title_en": "The lion stage",
+      "title_en": "The Lion Hall",
       "ja": "境内の獅子殿は大きく開いた口が舞台になっている。正面からは上下の歯の間に舞台の床が見える。",
-      "en": "The lion hall’s mouth, wide open, has become a stage. You can see its floor between the teeth.",
+      "en": "On the shrine grounds, the wide open mouth of the Lion Hall has become a stage. From the front, you can see the stage floor between the upper and lower teeth.",
       "source_name": "Wikipedia · 難波八阪神社",
       "source": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE"
     },

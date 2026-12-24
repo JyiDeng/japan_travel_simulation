@@ -25,19 +25,19 @@
   "readings": {
     "N4": {
       "ja": "ジャンジャン横丁の入り口で、青い看板を見上げました。絵の中のキャラクターが楽器をひいています。何の楽器か気になって、少し立ち止まりました。",
-      "en": "At the entrance I looked up at a blue sign. The character is playing an instrument. I grew curious about it and paused briefly."
+      "en": "At the entrance to Janjan Yokocho I looked up at a blue sign. The character in the picture is playing an instrument. I grew curious about what instrument it was and paused briefly."
     },
     "N3": {
       "ja": "ジャンジャン横丁の入り口で足を止めた。青い看板では、通天閣みたいなキャラクターが三味線を弾いている。横丁の「ジャンジャン」って、こんな音だったのかな。",
-      "en": "I stopped at the entrance. On the blue sign a tower character is playing a shamisen. Did Janjan sound like this?"
+      "en": "I stopped at the entrance to Janjan Yokocho. On the blue sign a character resembling Tsutenkaku is playing a shamisen. Did the alley’s Janjan sound like this?"
     },
     "N2": {
       "ja": "ジャンジャン横丁に入る手前で、青い看板に目が留まった。三味線を構えたキャラクターを見て、名前の「ジャンジャン」は楽器の音なのかも、と頭の中で鳴らしてみた。",
-      "en": "Before entering the alley a blue sign caught my eye. Seeing the character holding a shamisen, I tried playing the sound of the name in my head."
+      "en": "Before entering Janjan Yokocho a blue sign caught my eye. Seeing the character holding a shamisen, I tried playing the sound of the name Janjan in my head, wondering if it came from the instrument."
     },
     "N1": {
       "ja": "ジャンジャン横丁の入り口でふと見上げると、青い看板で通天閣の形をしたキャラクターが三味線を弾いていた。昔は客を呼ぶ三味線の音がこの路地に響いたそうだ。足を止めて、店先からどんなふうに聞こえたのか想像した。",
-      "en": "I happened to look up at the entrance. On a blue sign a character shaped like Tsutenkaku was playing a shamisen. Music to summon customers once echoed through this alley. I stopped and imagined what it sounded like from the shops."
+      "en": "I happened to look up at the entrance to Janjan Yokocho. On a blue sign a character shaped like Tsutenkaku was playing a shamisen. They say shamisen music to summon customers once echoed through this alley. I stopped and imagined what it sounded like from the shops."
     }
   },
   "guide": [
@@ -45,15 +45,15 @@
       "title_ja": "北口の青い看板と三味線",
       "ja": "看板に描かれているのは、通天閣が三味線を弾くキャラクター、ジャンジャン来太郎。かつて客を呼び込む三味線の音がこの横丁の通称の由来といわれている。北口では看板の下から、細長いアーケードが南へ続く様子を見渡せる。",
       "title_en": "The blue sign and shamisen at the north entrance",
-      "en": "The character who is depicted on the sign is Janjan Kitaro, a tower that plays shamisen. This alley is said to take its name from music once used to draw in customers. From the north entrance you can see the long narrow arcade extending south.",
+      "en": "The character who is depicted on the sign is Janjan Kitaro, a figure of Tsutenkaku that plays shamisen. This alley is said to take its nickname from shamisen music once used to draw in customers. From under the sign at the north entrance you can see how the long narrow arcade extends south.",
       "source": "https://osaka-info.jp/experience/ja/osaka/spot/331",
       "source_name": "大阪観光局 OSAKA-INFO"
     },
     {
       "title_ja": "揚げたての串カツを一本",
       "ja": "新世界の串カツは、肉や野菜などを串に刺し、衣をつけて揚げたもの。ソースをみんなで使う店では、食べる前に一度だけつける。横丁には串カツ店のほか、立ち飲み屋やうどん店も並んでいる。",
-      "title_en": "Try a freshly fried skewer",
-      "en": "For Shinsekai kushikatsu, skewer meat or vegetables, coat in batter and deep fry. Where people use shared sauce, dip once before eating. Bars for standing drinkers and udon shops are lined up alongside skewer shops.",
+      "title_en": "One freshly fried skewer",
+      "en": "For Shinsekai kushikatsu, thread meat or vegetables onto skewers, coat in batter and deep fry. At shops where people use shared sauce, dip once before eating. In the alley, bars for standing drinkers and udon shops are lined up alongside skewer shops.",
       "source": "https://osaka-info.jp/spot/janjan-yokocho-alley/",
       "source_name": "大阪観光局 OSAKA-INFO"
     }
