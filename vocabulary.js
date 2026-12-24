@@ -24,20 +24,21 @@ const showWords = (() => {
 
   function source(day, key) {
     if (key === "caption") return {ja: day.caption};
-    if (key === day.japanese_level) return {ja: day.text_ja, en: day.text_en};
+    if (key === day.japanese_level) return {ja: day.text_ja};
     if (day.readings[key]) return day.readings[key];
     const note = day.guide[Number(key.match(/\d+$/)[0])];
-    return key.startsWith("title") ? {ja: note.title_ja, en: note.title_en} : note;
+    return key.startsWith("title") ? {ja: note.title_ja} : note;
   }
 
   function collect(days) {
     const index = new Map();
     for (const day of days) {
       for (const [key, rows] of Object.entries(day.vocabulary || {})) {
-        for (const [group, term, form, start] of rows) {
+        for (const [position, [category, term, form, start]] of rows.entries()) {
+          const group = term === "あの" && day.date === "2026-12-22" && key === "N1" ? "prenominal" : category;
           const id = group + "/" + term;
           if (!index.has(id)) index.set(id, {group, term, id, uses: []});
-          index.get(id).uses.push({day, key, form, start});
+          index.get(id).uses.push({day, key, form, start, number: position + 1});
         }
       }
     }
@@ -49,12 +50,19 @@ const showWords = (() => {
     button.setAttribute("aria-pressed", "true");
     selected = word.id;
     examples.replaceChildren(node("small", groups[word.group]), node("h2", word.term));
-    const shown = new Set();
-    for (const {day, key, form, start} of word.uses) {
-      const id = day.date + key;
-      if (shown.has(id)) continue;
-      shown.add(id);
-      const {ja, en} = source(day, key);
+    const gloss = window.wordStudy.gloss[word.term];
+    if (gloss) {
+      const meanings = document.createElement("ol");
+      meanings.lang = "en";
+      for (const sense of gloss.split("|")) {
+        const item = document.createElement("li");
+        item.textContent = sense;
+        meanings.append(item);
+      }
+      examples.append(meanings);
+    }
+    for (const {day, key, form, start, number} of word.uses) {
+      const {ja} = source(day, key);
       const block = node("article");
       const label = key === "caption" ? "タイトル" : key.startsWith("N") ? key : "メモ";
       const link = node("a", day.date.replaceAll("-", ".") + "  ·  " + label + "  ↗");
@@ -75,10 +83,23 @@ const showWords = (() => {
         offset += base.length;
       }
       block.append(link, sentence);
-      if (en) {
-        const translation = node("p", en);
-        translation.lang = "en";
-        block.append(translation);
+      const study = window.wordStudy.texts[day.date + key];
+      if (study) {
+        const line = document.createElement("p");
+        line.lang = "en";
+        let cursor = 0;
+        for (const match of study.matchAll(/\[(\d+) ([^\]]+)\]/g)) {
+          line.append(study.slice(cursor, match.index));
+          const [, index, phrase] = match;
+          if (Number(index) === number) {
+            const mark = document.createElement("mark");
+            mark.textContent = phrase;
+            line.append(mark);
+          } else line.append(phrase);
+          cursor = match.index + match[0].length;
+        }
+        line.append(study.slice(cursor));
+        block.append(line);
       }
       examples.append(block);
     }
@@ -90,7 +111,8 @@ const showWords = (() => {
     const matches = [];
     const counts = {all: 0};
     for (const word of words) {
-      const termMatch = plain(word.term).includes(query) || reading(word.term).includes(query);
+      const termMatch = plain(word.term).includes(query) || reading(word.term).includes(query) ||
+        window.wordStudy.gloss[word.term]?.toLowerCase().includes(query.toLowerCase());
       const uses = word.uses.filter(({key, form}) =>
         (termMatch || form.includes(query)) &&
         (!level.value || (level.value === "guide" ? /^(guide|title)/.test(key) : key === level.value)));

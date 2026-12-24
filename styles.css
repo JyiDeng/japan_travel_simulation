@@ -492,3 +492,4 @@ rt { font: 500 .56em/1.1 var(--sans); letter-spacing: 0; }
   #word-examples { padding: 12px; }
   #word-examples h2 { font-size: 21px; }
 }
+#word-examples ol { padding-left: 1.6em; line-height: 1.65; margin-bottom: 20px; }
