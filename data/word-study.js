@@ -375,7 +375,17 @@ window.wordStudy = {
     "初《はじ》めて": "for the first time|only then",
     "ぶつかる": "hit|bump into",
     "泡立《あわだ》つ": "foam|froth",
-    "さまざま": "various|diverse"
+    "さまざま": "various|diverse",
+    "あ": "oh",
+    "やっと": "finally",
+    "なかなか": "not easily|quite",
+    "ふわふわ": "fluffy|soft",
+    "ちょっと": "a little",
+    "隠《かく》れる": "hide|be hidden",
+    "思《おも》い浮《う》かべる": "picture|imagine",
+    "黒《くろ》い": "black",
+    "表《あらわ》す": "represent|express",
+    "試《ため》す": "try|test"
   },
   "texts": {
     "2026-12-23N5": "I [1 went] to Nakanoshima. I [3 took] a photo of a [2 red] building. The [4 blue] sky [5 was beautiful] too.",
@@ -582,7 +592,25 @@ window.wordStudy = {
     "2026-12-24title0": "The stream in the rose garden",
     "2026-12-24guide0": "In the stream, water [3 foams] [2 white] between the [1 round] stones. About 190 varieties of roses from [4 different] regions of the world [6 are] [5 gathered] in the rose garden at Utsubo Park.",
     "2026-12-24title1": "French toast in Kyomachibori",
-    "2026-12-24guide1": "At Pan to Espresso to in Kyomachibori, which [1 lies] north of the park, French toast [3 made with] a loaf [2 called] Mou was popular. Next time I [4 want to buy] Mou and [5 eat it] in the park."
+    "2026-12-24guide1": "At Pan to Espresso to in Kyomachibori, which [1 lies] north of the park, French toast [3 made with] a loaf [2 called] Mou was popular. Next time I [4 want to buy] Mou and [5 eat it] in the park.",
+    "2026-12-25N5": "I [1 looked at] the map at Hamayashiki. Where am I? [2 Oh], right here!",
+    "2026-12-25N4": "On the map at Hamayashiki I [2 looked for] the spot where I [1 was] now. [4 There was] a [3 red] dot near the bottom.",
+    "2026-12-25N3": "I [1 looked at] the map of Hamayashiki and [2 finally] [4 found] the [3 red] dot. The courtyard is [5 very close] to here.",
+    "2026-12-25N2": "Before [1 looking for] the courtyard, it [4 took] time to [3 find] where I [2 was]. The [5 red] dot [6 was] at the bottom of the map.",
+    "2026-12-25N1": "I [2 immediately] [3 knew] where the courtyard [1 was] on the map, yet the [5 red] dot [4 indicating] my location [6 took quite a while] to [7 catch my eye].",
+    "2026-12-25title0": "The stove in the main house",
+    "2026-12-25guide0": "On the map of Hamayashiki [1 there is] a drawing of a stove in the earthen-floored room of the main house. Here they [2 call] the stove a hettsui.",
+    "2026-12-25title1": "Walnut mochi in Suita",
+    "2026-12-25guide1": "In the walnut mochi at Tsumuraya in Suita, I [3 want to enjoy] [1 fragrant] walnuts and [2 fluffy] rice cake together.",
+    "2026-12-26N5": "I [1 went] to Expo Memorial Park. I [2 could see] the Tower of the Sun above the trees. I [3 spread] my arms too.",
+    "2026-12-26N4": "I [1 could see] the Tower of the Sun through the trees, so I [3 tried] [2 spreading] my arms too.",
+    "2026-12-26N3": "I [1 stopped] on the path and [2 imitated] the Tower of the Sun by [3 spreading] my arms. It was [4 a little] [5 fun].",
+    "2026-12-26N2": "The moment I [1 caught sight of] the Tower of the Sun beyond the trees, I [2 instinctively] [4 found myself] [3 spreading] both arms.",
+    "2026-12-26N1": "The arms of the Tower of the Sun [1 are hidden] by the trees and I [2 cannot see] them. Even so, I [4 pictured] [3 that] shape and [7 found myself] [6 spreading] my arms [5 as wide as possible].",
+    "2026-12-26title0": "Three faces",
+    "2026-12-26guide0": "The face on top of the Tower of the Sun [2 represents] the future, the front face the present, and the [1 black] face on its back the past.",
+    "2026-12-26title1": "Takoyaki with salted kelp and mayo",
+    "2026-12-26guide1": "At Yoshitako by the Central Gate, they [1 pair] takoyaki with salted kelp and mayonnaise. Next time I [3 want to try] [2 this] flavor."
   },
   "levels": {
     "行《い》く": "N5",
@@ -960,7 +988,17 @@ window.wordStudy = {
     "初《はじ》めて": "N5",
     "ぶつかる": "N3",
     "泡立《あわだ》つ": "N1",
-    "さまざま": "N3"
+    "さまざま": "N3",
+    "あ": "N5",
+    "やっと": "N4",
+    "なかなか": "N4",
+    "ふわふわ": "N3",
+    "ちょっと": "N5",
+    "隠《かく》れる": "N3",
+    "思《おも》い浮《う》かべる": "N2",
+    "黒《くろ》い": "N5",
+    "表《あらわ》す": "N3",
+    "試《ため》す": "N3"
   },
   "context": {
     "2026-12-23N2": {
@@ -1202,6 +1240,116 @@ window.wordStudy = {
       "ムー": "Mou",
       "人気": "popular",
       "ムーを": 4
+    },
+    "2026-12-25N5": {
+      "浜屋敷": "Hamayashiki"
+    },
+    "2026-12-25N4": {
+      "浜屋敷": "Hamayashiki",
+      "点": "dot",
+      "場所": "spot",
+      "今": "now"
+    },
+    "2026-12-25N3": {
+      "浜屋敷": "Hamayashiki",
+      "案内図": "map",
+      "中庭": "courtyard",
+      "点": "dot"
+    },
+    "2026-12-25guide0": {
+      "浜屋敷": "Hamayashiki",
+      "案内図": "map",
+      "中庭": "courtyard",
+      "主屋": "main house",
+      "かまど": "stove",
+      "土間": "earthen-floored room",
+      "絵": "drawing"
+    },
+    "2026-12-26N5": {
+      "太陽の塔": "Tower of the Sun",
+      "万博記念公園": "Expo Memorial Park",
+      "上": "above",
+      "両手": "arms"
+    },
+    "2026-12-26N4": {
+      "太陽の塔": "Tower of the Sun",
+      "両手": "arms",
+      "間": "through"
+    },
+    "2026-12-26N3": {
+      "太陽の塔": "Tower of the Sun",
+      "両手": "arms",
+      "小道": "path",
+      "足": 1
+    },
+    "2026-12-26N2": {
+      "太陽の塔": "Tower of the Sun",
+      "向こう": "beyond",
+      "両腕": "both arms"
+    },
+    "2026-12-26N1": {
+      "太陽の塔": "Tower of the Sun",
+      "木々": "trees",
+      "腕": "arms",
+      "両腕": 6,
+      "形": "shape"
+    },
+    "2026-12-26guide0": {
+      "太陽の塔": "Tower of the Sun",
+      "上の顔": "face on top",
+      "未来": "future",
+      "正面の顔": "front face",
+      "現在": "the present",
+      "背中": "back",
+      "顔": "face on its",
+      "過去": "past"
+    },
+    "2026-12-25N2": {
+      "案内図": "map",
+      "中庭": "courtyard",
+      "点": "dot",
+      "場所": 3,
+      "自分": "I"
+    },
+    "2026-12-25N1": {
+      "案内図": "map",
+      "中庭": "courtyard",
+      "点": "dot",
+      "現在地": "location",
+      "目": 7,
+      "自分": "my"
+    },
+    "2026-12-25title0": {
+      "主屋": "main house",
+      "かまど": "stove"
+    },
+    "2026-12-25title1": {
+      "吹田": "Suita",
+      "くるみもち": "Walnut mochi"
+    },
+    "2026-12-25guide1": {
+      "吹田": "Suita",
+      "くるみもち": "walnut mochi",
+      "津村屋": "Tsumuraya",
+      "餅": "rice cake",
+      "くるみ": "walnuts"
+    },
+    "2026-12-26title0": {
+      "三つ": "Three",
+      "顔": "faces"
+    },
+    "2026-12-26title1": {
+      "塩こんぶ": "salted kelp",
+      "たこ焼き": "Takoyaki",
+      "マヨ": "mayo"
+    },
+    "2026-12-26guide1": {
+      "塩こんぶ": "salted kelp",
+      "たこ焼き": "takoyaki",
+      "吉たこ": "Yoshitako",
+      "中央口": "Central Gate",
+      "マヨネーズ": "mayonnaise",
+      "味": "flavor"
     }
   }
 };

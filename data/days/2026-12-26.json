@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-26",
+  "place_id": "suita-expo-park-tower",
+  "place": "万博記念公園・太陽の塔",
+  "coordinates": [
+    34.809522,
+    135.532408
+  ],
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "北摂・吹田",
+    "lens": "公園と万博の記憶"
+  },
+  "scene": {
+    "crop_y": 0.5,
+    "context": [
+      430,
+      56,
+      1454,
+      1080
+    ],
+    "edit": [
+      190,
+      340,
+      790,
+      1016
+    ],
+    "feather": 10
+  },
+  "japanese_level": "N5",
+  "guide": [
+    {
+      "title_ja": "三つの顔",
+      "title_en": "Three faces",
+      "ja": "太陽の塔の上の顔は未来を、正面の顔は現在を、背中の黒い顔は過去を表す。",
+      "en": "The face on top of the Tower of the Sun represents the future, the front face the present, and the black face on its back the past.",
+      "source": "https://www.expo70-park.jp/cause/expo/tower-of-sun/",
+      "source_name": "万博記念公園"
+    },
+    {
+      "title_ja": "塩こんぶマヨのたこ焼き",
+      "title_en": "Takoyaki with salted kelp and mayo",
+      "ja": "中央口の「吉たこ」では、たこ焼きに塩こんぶとマヨネーズを合わせる。今度はこの味を試したい。",
+      "en": "At Yoshitako by the Central Gate, they pair takoyaki with salted kelp and mayonnaise. Next time I want to try this flavor.",
+      "source": "https://www.expo70-park.jp/facility/buy_eat/yoshitako/",
+      "source_name": "万博記念公園 吉たこ"
+    }
+  ],
+  "tag": "#太陽の塔",
+  "caption": "私も両手を広げて",
+  "alt": "万博記念公園の小道で、みのりが木々の向こうの太陽の塔を見ながら両腕を横に広げています。",
+  "source": "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan06s3.jpg",
+  "author": "663highland",
+  "license": "CC BY 2.5",
+  "from_place_id": "suita-hamayashiki",
+  "distance_km": 7.1,
+  "route": "浜屋敷から緑の遊歩道を北へ歩き、中央橋を渡って万博記念公園の太陽の塔が見える小道へ",
+  "action": "小道で足をそろえ、太陽の塔を見ながら両腕を左右に広げる。",
+  "outfit": "sage-jacket-mini-boots",
+  "expression": "surprised",
+  "readings": {
+    "N4": {
+      "ja": "木の間から太陽の塔が見えたので、私も両手を広げてみました。",
+      "en": "I could see the Tower of the Sun through the trees, so I tried spreading my arms too."
+    },
+    "N3": {
+      "ja": "小道で足を止めて、太陽の塔のまねをして両手を広げた。ちょっと楽しかった。",
+      "en": "I stopped on the path and imitated the Tower of the Sun by spreading my arms. It was a little fun."
+    },
+    "N2": {
+      "ja": "木の向こうに太陽の塔が見えたとたん、つい両腕を広げていた。",
+      "en": "The moment I caught sight of the Tower of the Sun beyond the trees, I instinctively found myself spreading both arms."
+    },
+    "N1": {
+      "ja": "木々に隠れて太陽の塔の腕は見えない。それなのに、私はその形を思い浮かべて、両腕をいっぱいに広げていた。",
+      "en": "The arms of the Tower of the Sun are hidden by the trees and I cannot see them. Even so, I pictured that shape and found myself spreading my arms as wide as possible."
+    }
+  },
+  "text_ja": "万博記念公園へ行きました。木の上に太陽の塔が見えました。私も両手を広げました。",
+  "text_en": "I went to Expo Memorial Park. I could see the Tower of the Sun above the trees. I spread my arms too.",
+  "route_source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/135.5279,34.75686;135.532408,34.809522?overview=false&steps=true",
+  "furigana": [
+    "関西《かんさい》 / 北摂《ほくせつ》・吹田《すいた》",
+    "公園《こうえん》と万博《ばんぱく》の記憶《きおく》",
+    "万博《ばんぱく》記念《きねん》公園《こうえん》・太陽《たいよう》の塔《とう》",
+    "#太陽《たいよう》の塔《とう》",
+    "私《わたし》も両手《りょうて》を広《ひろ》げて",
+    "万博《ばんぱく》記念《きねん》公園《こうえん》へ行《い》きました。木《き》の上《うえ》に太陽《たいよう》の塔《とう》が見《み》えました。私《わたし》も両手《りょうて》を広《ひろ》げました。",
+    "木《き》の間《あいだ》から太陽《たいよう》の塔《とう》が見《み》えたので、私《わたし》も両手《りょうて》を広《ひろ》げてみました。",
+    "小道《こみち》で足《あし》を止《と》めて、太陽《たいよう》の塔《とう》のまねをして両手《りょうて》を広《ひろ》げた。ちょっと楽《たの》しかった。",
+    "木《き》の向《む》こうに太陽《たいよう》の塔《とう》が見《み》えたとたん、つい両腕《りょううで》を広《ひろ》げていた。",
+    "木々《きぎ》に隠《かく》れて太陽《たいよう》の塔《とう》の腕《うで》は見《み》えない。それなのに、私《わたし》はその形《かたち》を思《おも》い浮《う》かべて、両腕《りょううで》をいっぱいに広《ひろ》げていた。",
+    "三《みっ》つの顔《かお》",
+    "太陽《たいよう》の塔《とう》の上《うえ》の顔《かお》は未来《みらい》を、正面《しょうめん》の顔《かお》は現在《げんざい》を、背中《せなか》の黒《くろ》い顔《かお》は過去《かこ》を表《あらわ》す。",
+    "万博《ばんぱく》記念《きねん》公園《こうえん》",
+    "塩《しお》こんぶマヨのたこ焼《や》き",
+    "中央口《ちゅうおうぐち》の「吉《よし》たこ」では、たこ焼《や》きに塩《しお》こんぶとマヨネーズを合《あ》わせる。今度《こんど》はこの味《あじ》を試《ため》したい。",
+    "万博《ばんぱく》記念《きねん》公園《こうえん》 吉《よし》たこ"
+  ],
+  "original_hash": "8ad2383749a5383ff25ed10d3857181324ef871343dac9dd2b3765b06f8cf21d"
+}

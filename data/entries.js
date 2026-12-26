@@ -1,5 +1,547 @@
 window.TRAVEL_DAYS = [
   {
+    "date": "2026-12-26",
+    "place": "万博記念公園・太陽の塔",
+    "caption": "私も両手を広げて",
+    "alt": "万博記念公園の小道で、みのりが木々の向こうの太陽の塔を見ながら両腕を横に広げています。",
+    "tag": "#太陽の塔",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan06s3.jpg",
+    "text_ja": "万博記念公園へ行きました。木の上に太陽の塔が見えました。私も両手を広げました。",
+    "text_en": "I went to Expo Memorial Park. I could see the Tower of the Sun above the trees. I spread my arms too.",
+    "japanese_level": "N5",
+    "furigana": [
+      "関西《かんさい》 / 北摂《ほくせつ》・吹田《すいた》",
+      "公園《こうえん》と万博《ばんぱく》の記憶《きおく》",
+      "万博《ばんぱく》記念《きねん》公園《こうえん》・太陽《たいよう》の塔《とう》",
+      "#太陽《たいよう》の塔《とう》",
+      "私《わたし》も両手《りょうて》を広《ひろ》げて",
+      "万博《ばんぱく》記念《きねん》公園《こうえん》へ行《い》きました。木《き》の上《うえ》に太陽《たいよう》の塔《とう》が見《み》えました。私《わたし》も両手《りょうて》を広《ひろ》げました。",
+      "木《き》の間《あいだ》から太陽《たいよう》の塔《とう》が見《み》えたので、私《わたし》も両手《りょうて》を広《ひろ》げてみました。",
+      "小道《こみち》で足《あし》を止《と》めて、太陽《たいよう》の塔《とう》のまねをして両手《りょうて》を広《ひろ》げた。ちょっと楽《たの》しかった。",
+      "木《き》の向《む》こうに太陽《たいよう》の塔《とう》が見《み》えたとたん、つい両腕《りょううで》を広《ひろ》げていた。",
+      "木々《きぎ》に隠《かく》れて太陽《たいよう》の塔《とう》の腕《うで》は見《み》えない。それなのに、私《わたし》はその形《かたち》を思《おも》い浮《う》かべて、両腕《りょううで》をいっぱいに広《ひろ》げていた。",
+      "三《みっ》つの顔《かお》",
+      "太陽《たいよう》の塔《とう》の上《うえ》の顔《かお》は未来《みらい》を、正面《しょうめん》の顔《かお》は現在《げんざい》を、背中《せなか》の黒《くろ》い顔《かお》は過去《かこ》を表《あらわ》す。",
+      "万博《ばんぱく》記念《きねん》公園《こうえん》",
+      "塩《しお》こんぶマヨのたこ焼《や》き",
+      "中央口《ちゅうおうぐち》の「吉《よし》たこ」では、たこ焼《や》きに塩《しお》こんぶとマヨネーズを合《あ》わせる。今度《こんど》はこの味《あじ》を試《ため》したい。",
+      "万博《ばんぱく》記念《きねん》公園《こうえん》 吉《よし》たこ"
+    ],
+    "readings": {
+      "N4": {
+        "ja": "木の間から太陽の塔が見えたので、私も両手を広げてみました。",
+        "en": "I could see the Tower of the Sun through the trees, so I tried spreading my arms too."
+      },
+      "N3": {
+        "ja": "小道で足を止めて、太陽の塔のまねをして両手を広げた。ちょっと楽しかった。",
+        "en": "I stopped on the path and imitated the Tower of the Sun by spreading my arms. It was a little fun."
+      },
+      "N2": {
+        "ja": "木の向こうに太陽の塔が見えたとたん、つい両腕を広げていた。",
+        "en": "The moment I caught sight of the Tower of the Sun beyond the trees, I instinctively found myself spreading both arms."
+      },
+      "N1": {
+        "ja": "木々に隠れて太陽の塔の腕は見えない。それなのに、私はその形を思い浮かべて、両腕をいっぱいに広げていた。",
+        "en": "The arms of the Tower of the Sun are hidden by the trees and I cannot see them. Even so, I pictured that shape and found myself spreading my arms as wide as possible."
+      }
+    },
+    "coordinates": [
+      34.809522,
+      135.532408
+    ],
+    "guide": [
+      {
+        "title_ja": "三つの顔",
+        "title_en": "Three faces",
+        "ja": "太陽の塔の上の顔は未来を、正面の顔は現在を、背中の黒い顔は過去を表す。",
+        "en": "The face on top of the Tower of the Sun represents the future, the front face the present, and the black face on its back the past.",
+        "source": "https://www.expo70-park.jp/cause/expo/tower-of-sun/",
+        "source_name": "万博記念公園"
+      },
+      {
+        "title_ja": "塩こんぶマヨのたこ焼き",
+        "title_en": "Takoyaki with salted kelp and mayo",
+        "ja": "中央口の「吉たこ」では、たこ焼きに塩こんぶとマヨネーズを合わせる。今度はこの味を試したい。",
+        "en": "At Yoshitako by the Central Gate, they pair takoyaki with salted kelp and mayonnaise. Next time I want to try this flavor.",
+        "source": "https://www.expo70-park.jp/facility/buy_eat/yoshitako/",
+        "source_name": "万博記念公園 吉たこ"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "北摂・吹田",
+      "lens": "公園と万博の記憶"
+    },
+    "image": "assets/photos/2026-12-26-scene.jpg",
+    "thumb": "assets/photos/2026-12-26-scene-thumb.webp",
+    "vocabulary": {
+      "caption": [
+        [
+          "ichidan",
+          "広《ひろ》げる",
+          "広げて",
+          5
+        ]
+      ],
+      "N5": [
+        [
+          "godan",
+          "行《い》く",
+          "行きました",
+          7
+        ],
+        [
+          "ichidan",
+          "見《み》える",
+          "見えました",
+          22
+        ],
+        [
+          "ichidan",
+          "広《ひろ》げる",
+          "広げました",
+          33
+        ]
+      ],
+      "N4": [
+        [
+          "ichidan",
+          "見《み》える",
+          "見えた",
+          10
+        ],
+        [
+          "ichidan",
+          "広《ひろ》げる",
+          "広げて",
+          21
+        ],
+        [
+          "ichidan",
+          "みる",
+          "みました",
+          24
+        ]
+      ],
+      "N3": [
+        [
+          "ichidan",
+          "止《と》める",
+          "止めて",
+          5
+        ],
+        [
+          "irregular",
+          "する",
+          "して",
+          17
+        ],
+        [
+          "ichidan",
+          "広《ひろ》げる",
+          "広げた",
+          22
+        ],
+        [
+          "adv",
+          "ちょっと",
+          "ちょっと",
+          26
+        ],
+        [
+          "i",
+          "楽《たの》しい",
+          "楽しかった",
+          30
+        ]
+      ],
+      "N2": [
+        [
+          "ichidan",
+          "見《み》える",
+          "見えた",
+          11
+        ],
+        [
+          "adv",
+          "つい",
+          "つい",
+          18
+        ],
+        [
+          "ichidan",
+          "広《ひろ》げる",
+          "広げて",
+          23
+        ],
+        [
+          "ichidan",
+          "いる",
+          "いた",
+          26
+        ]
+      ],
+      "N1": [
+        [
+          "ichidan",
+          "隠《かく》れる",
+          "隠れて",
+          3
+        ],
+        [
+          "ichidan",
+          "見《み》える",
+          "見えない",
+          13
+        ],
+        [
+          "prenominal",
+          "その",
+          "その",
+          26
+        ],
+        [
+          "ichidan",
+          "思《おも》い浮《う》かべる",
+          "思い浮かべて",
+          30
+        ],
+        [
+          "na",
+          "いっぱい",
+          "いっぱいに",
+          40
+        ],
+        [
+          "ichidan",
+          "広《ひろ》げる",
+          "広げて",
+          45
+        ],
+        [
+          "ichidan",
+          "いる",
+          "いた",
+          48
+        ]
+      ],
+      "guide0": [
+        [
+          "i",
+          "黒《くろ》い",
+          "黒い",
+          25
+        ],
+        [
+          "godan",
+          "表《あらわ》す",
+          "表す",
+          32
+        ]
+      ],
+      "guide1": [
+        [
+          "ichidan",
+          "合《あ》わせる",
+          "合わせる",
+          28
+        ],
+        [
+          "prenominal",
+          "この",
+          "この",
+          36
+        ],
+        [
+          "godan",
+          "試《ため》す",
+          "試したい",
+          40
+        ]
+      ]
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "place": "吹田・浜屋敷",
+    "caption": "赤い点",
+    "alt": "吹田の浜屋敷で、黒いベレー帽をかぶったみのりが案内図を見ています。",
+    "tag": "#浜屋敷",
+    "author": "Holy Sugar",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85%E5%9B%B3_%E6%B5%9C%E5%B1%8B%E6%95%B7.jpg",
+    "text_ja": "浜屋敷で地図を見ました。私はどこですか。あ、ここです！",
+    "text_en": "I looked at the map at Hamayashiki. Where am I? Oh, right here!",
+    "japanese_level": "N5",
+    "furigana": [
+      "関西《かんさい》 / 北摂《ほくせつ》・吹田《すいた》",
+      "庄屋《しょうや》屋敷《やしき》と旧街道《きゅうかいどう》",
+      "吹田《すいた》・浜屋敷《はまやしき》",
+      "#浜屋敷《はまやしき》",
+      "赤《あか》い点《てん》",
+      "浜屋敷《はまやしき》で地図《ちず》を見《み》ました。私《わたし》はどこですか。あ、ここです！",
+      "浜屋敷《はまやしき》の地図《ちず》で、今《いま》いる場所《ばしょ》を探《さが》しました。下《した》に赤《あか》い点《てん》がありました。",
+      "浜屋敷《はまやしき》の案内図《あんないず》を見《み》て、やっと赤《あか》い点《てん》を見《み》つけた。ここから中庭《なかにわ》まで、すぐだ。",
+      "中庭《なかにわ》を探《さが》す前《まえ》に、自分《じぶん》のいる場所《ばしょ》を探《さが》すのに時間《じかん》がかかった。赤《あか》い点《てん》は案内図《あんないず》の下《した》にあった。",
+      "案内図《あんないず》のどこに中庭《なかにわ》があるかはすぐに分《わ》かったのに、自分《じぶん》の現在地《げんざいち》を示《しめ》す赤《あか》い点《てん》はなかなか目《め》に入《はい》らなかった。",
+      "主屋《おもや》のかまど",
+      "浜屋敷《はまやしき》の案内図《あんないず》では、主屋《おもや》の土間《どま》にかまどの絵《え》がある。ここではかまどを「へっつい」と呼《よ》ぶ。",
+      "浜屋敷《はまやしき》",
+      "吹田《すいた》のくるみもち",
+      "吹田《すいた》の津村屋《つむらや》のくるみもちは、香《こう》ばしいくるみとふわふわのお餅《もち》を一緒《いっしょ》に味《あじ》わいたい。",
+      "すいたうん 津村屋《つむらや》"
+    ],
+    "readings": {
+      "N4": {
+        "ja": "浜屋敷の地図で、今いる場所を探しました。下に赤い点がありました。",
+        "en": "On the map at Hamayashiki I looked for the spot where I was now. There was a red dot near the bottom."
+      },
+      "N3": {
+        "ja": "浜屋敷の案内図を見て、やっと赤い点を見つけた。ここから中庭まで、すぐだ。",
+        "en": "I looked at the map of Hamayashiki and finally found the red dot. The courtyard is very close to here."
+      },
+      "N2": {
+        "ja": "中庭を探す前に、自分のいる場所を探すのに時間がかかった。赤い点は案内図の下にあった。",
+        "en": "Before looking for the courtyard, it took time to find where I was. The red dot was at the bottom of the map."
+      },
+      "N1": {
+        "ja": "案内図のどこに中庭があるかはすぐに分かったのに、自分の現在地を示す赤い点はなかなか目に入らなかった。",
+        "en": "I immediately knew where the courtyard was on the map, yet the red dot indicating my location took quite a while to catch my eye."
+      }
+    },
+    "coordinates": [
+      34.75686,
+      135.5279
+    ],
+    "guide": [
+      {
+        "title_ja": "主屋のかまど",
+        "title_en": "The stove in the main house",
+        "ja": "浜屋敷の案内図では、主屋の土間にかまどの絵がある。ここではかまどを「へっつい」と呼ぶ。",
+        "en": "On the map of Hamayashiki there is a drawing of a stove in the earthen-floored room of the main house. Here they call the stove a hettsui.",
+        "source": "https://hamayashiki.com/about/",
+        "source_name": "浜屋敷"
+      },
+      {
+        "title_ja": "吹田のくるみもち",
+        "title_en": "Walnut mochi in Suita",
+        "ja": "吹田の津村屋のくるみもちは、香ばしいくるみとふわふわのお餅を一緒に味わいたい。",
+        "en": "In the walnut mochi at Tsumuraya in Suita, I want to enjoy fragrant walnuts and fluffy rice cake together.",
+        "source": "https://sui-town.com/archives/shuhentempo/tsumuraya",
+        "source_name": "すいたうん 津村屋"
+      }
+    ],
+    "theme": {
+      "icon": "osaka",
+      "region": "関西",
+      "area": "北摂・吹田",
+      "lens": "庄屋屋敷と旧街道"
+    },
+    "image": "assets/photos/2026-12-25-scene.jpg",
+    "thumb": "assets/photos/2026-12-25-scene-thumb.webp",
+    "vocabulary": {
+      "caption": [
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          0
+        ]
+      ],
+      "N5": [
+        [
+          "ichidan",
+          "見《み》る",
+          "見ました",
+          7
+        ],
+        [
+          "interjection",
+          "あ",
+          "あ",
+          20
+        ]
+      ],
+      "N4": [
+        [
+          "ichidan",
+          "いる",
+          "いる",
+          9
+        ],
+        [
+          "godan",
+          "探《さが》す",
+          "探しました",
+          14
+        ],
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          22
+        ],
+        [
+          "godan",
+          "ある",
+          "ありました",
+          26
+        ]
+      ],
+      "N3": [
+        [
+          "ichidan",
+          "見《み》る",
+          "見て",
+          8
+        ],
+        [
+          "adv",
+          "やっと",
+          "やっと",
+          11
+        ],
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          14
+        ],
+        [
+          "ichidan",
+          "見《み》つける",
+          "見つけた",
+          18
+        ],
+        [
+          "adv",
+          "すぐ",
+          "すぐだ",
+          32
+        ]
+      ],
+      "N2": [
+        [
+          "godan",
+          "探《さが》す",
+          "探す",
+          3
+        ],
+        [
+          "ichidan",
+          "いる",
+          "いる",
+          11
+        ],
+        [
+          "godan",
+          "探《さが》す",
+          "探す",
+          16
+        ],
+        [
+          "godan",
+          "かかる",
+          "かかった",
+          23
+        ],
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          28
+        ],
+        [
+          "godan",
+          "ある",
+          "あった",
+          38
+        ]
+      ],
+      "N1": [
+        [
+          "godan",
+          "ある",
+          "ある",
+          10
+        ],
+        [
+          "adv",
+          "すぐ",
+          "すぐ",
+          14
+        ],
+        [
+          "godan",
+          "分《わ》かる",
+          "分かった",
+          17
+        ],
+        [
+          "godan",
+          "示《しめ》す",
+          "示す",
+          31
+        ],
+        [
+          "i",
+          "赤《あか》い",
+          "赤い",
+          33
+        ],
+        [
+          "adv",
+          "なかなか",
+          "なかなか",
+          37
+        ],
+        [
+          "godan",
+          "入《はい》る",
+          "入らなかった",
+          43
+        ]
+      ],
+      "guide0": [
+        [
+          "godan",
+          "ある",
+          "ある",
+          22
+        ],
+        [
+          "godan",
+          "呼《よ》ぶ",
+          "呼ぶ",
+          40
+        ]
+      ],
+      "guide1": [
+        [
+          "i",
+          "香《こう》ばしい",
+          "香ばしい",
+          14
+        ],
+        [
+          "adv",
+          "ふわふわ",
+          "ふわふわ",
+          22
+        ],
+        [
+          "godan",
+          "味《あじ》わう",
+          "味わいたい",
+          33
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-24",
     "place": "靱公園",
     "caption": "水の音",

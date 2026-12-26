@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-25",
+  "place_id": "suita-hamayashiki",
+  "place": "吹田・浜屋敷",
+  "coordinates": [
+    34.75686,
+    135.5279
+  ],
+  "theme": {
+    "icon": "osaka",
+    "region": "関西",
+    "area": "北摂・吹田",
+    "lens": "庄屋屋敷と旧街道"
+  },
+  "scene": {
+    "crop_y": 0.12,
+    "context": [
+      896,
+      56,
+      1920,
+      1080
+    ],
+    "edit": [
+      542,
+      0,
+      1024,
+      1024
+    ],
+    "feather": 0
+  },
+  "japanese_level": "N5",
+  "guide": [
+    {
+      "title_ja": "主屋のかまど",
+      "title_en": "The stove in the main house",
+      "ja": "浜屋敷の案内図では、主屋の土間にかまどの絵がある。ここではかまどを「へっつい」と呼ぶ。",
+      "en": "On the map of Hamayashiki there is a drawing of a stove in the earthen-floored room of the main house. Here they call the stove a hettsui.",
+      "source": "https://hamayashiki.com/about/",
+      "source_name": "浜屋敷"
+    },
+    {
+      "title_ja": "吹田のくるみもち",
+      "title_en": "Walnut mochi in Suita",
+      "ja": "吹田の津村屋のくるみもちは、香ばしいくるみとふわふわのお餅を一緒に味わいたい。",
+      "en": "In the walnut mochi at Tsumuraya in Suita, I want to enjoy fragrant walnuts and fluffy rice cake together.",
+      "source": "https://sui-town.com/archives/shuhentempo/tsumuraya",
+      "source_name": "すいたうん 津村屋"
+    }
+  ],
+  "tag": "#浜屋敷",
+  "caption": "赤い点",
+  "alt": "吹田の浜屋敷で、黒いベレー帽をかぶったみのりが案内図を見ています。",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85%E5%9B%B3_%E6%B5%9C%E5%B1%8B%E6%95%B7.jpg",
+  "author": "Holy Sugar",
+  "license": "CC BY-SA 4.0",
+  "from_place_id": "osaka-utsubo-park",
+  "distance_km": 9.74,
+  "route": "靱公園から中之島遊歩道を経て北へ歩き、高浜小橋を渡って浜屋敷の案内図へ",
+  "action": "案内図に顔を近づけて現在地を探す。",
+  "outfit": "polka-dot-beret",
+  "expression": "curious",
+  "readings": {
+    "N4": {
+      "ja": "浜屋敷の地図で、今いる場所を探しました。下に赤い点がありました。",
+      "en": "On the map at Hamayashiki I looked for the spot where I was now. There was a red dot near the bottom."
+    },
+    "N3": {
+      "ja": "浜屋敷の案内図を見て、やっと赤い点を見つけた。ここから中庭まで、すぐだ。",
+      "en": "I looked at the map of Hamayashiki and finally found the red dot. The courtyard is very close to here."
+    },
+    "N2": {
+      "ja": "中庭を探す前に、自分のいる場所を探すのに時間がかかった。赤い点は案内図の下にあった。",
+      "en": "Before looking for the courtyard, it took time to find where I was. The red dot was at the bottom of the map."
+    },
+    "N1": {
+      "ja": "案内図のどこに中庭があるかはすぐに分かったのに、自分の現在地を示す赤い点はなかなか目に入らなかった。",
+      "en": "I immediately knew where the courtyard was on the map, yet the red dot indicating my location took quite a while to catch my eye."
+    }
+  },
+  "text_ja": "浜屋敷で地図を見ました。私はどこですか。あ、ここです！",
+  "text_en": "I looked at the map at Hamayashiki. Where am I? Oh, right here!",
+  "route_source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/135.494707,34.685864;135.5279,34.75686?overview=false&steps=true",
+  "furigana": [
+    "関西《かんさい》 / 北摂《ほくせつ》・吹田《すいた》",
+    "庄屋《しょうや》屋敷《やしき》と旧街道《きゅうかいどう》",
+    "吹田《すいた》・浜屋敷《はまやしき》",
+    "#浜屋敷《はまやしき》",
+    "赤《あか》い点《てん》",
+    "浜屋敷《はまやしき》で地図《ちず》を見《み》ました。私《わたし》はどこですか。あ、ここです！",
+    "浜屋敷《はまやしき》の地図《ちず》で、今《いま》いる場所《ばしょ》を探《さが》しました。下《した》に赤《あか》い点《てん》がありました。",
+    "浜屋敷《はまやしき》の案内図《あんないず》を見《み》て、やっと赤《あか》い点《てん》を見《み》つけた。ここから中庭《なかにわ》まで、すぐだ。",
+    "中庭《なかにわ》を探《さが》す前《まえ》に、自分《じぶん》のいる場所《ばしょ》を探《さが》すのに時間《じかん》がかかった。赤《あか》い点《てん》は案内図《あんないず》の下《した》にあった。",
+    "案内図《あんないず》のどこに中庭《なかにわ》があるかはすぐに分《わ》かったのに、自分《じぶん》の現在地《げんざいち》を示《しめ》す赤《あか》い点《てん》はなかなか目《め》に入《はい》らなかった。",
+    "主屋《おもや》のかまど",
+    "浜屋敷《はまやしき》の案内図《あんないず》では、主屋《おもや》の土間《どま》にかまどの絵《え》がある。ここではかまどを「へっつい」と呼《よ》ぶ。",
+    "浜屋敷《はまやしき》",
+    "吹田《すいた》のくるみもち",
+    "吹田《すいた》の津村屋《つむらや》のくるみもちは、香《こう》ばしいくるみとふわふわのお餅《もち》を一緒《いっしょ》に味《あじ》わいたい。",
+    "すいたうん 津村屋《つむらや》"
+  ],
+  "original_hash": "480864810be9d6207be12e8f7d1f06447c98989745f5b91211fc4e187d9377e6"
+}
